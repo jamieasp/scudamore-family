@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>The Scudamore &amp; Whittern Family — Ancestral Places</name>
+    <description>9 ancestral locations across Gloucestershire, Bristol, and Wiltshire traced across 5 generations (plus Upton Scudamore, 1086).</description>
+    <Style id="style-eva"><IconStyle><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon></IconStyle></Style>
+    <Style id="style-scudamore"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon></IconStyle></Style>
+    <Style id="style-haskins"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ltblu-circle.png</href></Icon></IconStyle></Style>
+    <Style id="style-werrett"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon></IconStyle></Style>
+    <Style id="style-whittern"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon></IconStyle></Style>
+    <Folder>
+      <name>Eva &amp; Parents — Hambrook &amp; Downend (1907–2006)</name>
+      <Placemark>
+        <name>The Old Mill, Hambrook</name>
+        <styleUrl>#style-eva</styleUrl>
+        <description>1941–1960s — Hambrook, South Gloucestershire (near Downend, Bristol). Family home of Godfrey William Richard Scudamore and Josephine Elizabeth “Squiff” Whittern after their 1941 marriage — less than 3 miles from Downend and Bromley Farm — where Eva (1942) and Nicholas (1944) grew up.</description>
+        <Point><coordinates>-2.5178,51.5096,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Scudamore — Downend, Chipping Sodbury &amp; Upton Scudamore</name>
+      <Placemark>
+        <name>The Laurels, Dial Lane, Mangotsfield</name>
+        <styleUrl>#style-scudamore</styleUrl>
+        <description>1911–1940s — No. 2 &amp; 3 The Laurels, Dial Lane, Mangotsfield / Downend, Bristol. Large Scudamore family home (earlier called “Fir Shade”) recorded in the 1939 Register with widowed Edith Clara Scudamore (67) and six sons — Norman, Alex, Rollo, Godfrey, Curly, and Adrian — where the brothers launched their market garden.</description>
+        <Point><coordinates>-2.495,51.491,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bromley Farm (Bromley Heath), Downend</name>
+        <styleUrl>#style-scudamore</styleUrl>
+        <description>1944–1990s+ — Bromley Heath, Downend, Bristol. Historic farm (parts dating back to the 11th century) taken over in 1944 by Godfrey’s younger brothers William Cuthella (“Curly”) and John William Adrian Scudamore, who ran the beloved Scudamore Market Garden there for over 50 years.</description>
+        <Point><coordinates>-2.5028,51.5015,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St Mary’s Church, Yate</name>
+        <styleUrl>#style-scudamore</styleUrl>
+        <description>1928 — Church Road, Yate, South Gloucestershire. Parish church where Godfrey’s father, tailor Albert William Scudamore (1870–1928), was buried on 13 August 1928.</description>
+        <Point><coordinates>-2.4163,51.5408,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St Peter’s, Frampton Cotterell</name>
+        <styleUrl>#style-scudamore</styleUrl>
+        <description>1680s–1860s — Frampton Cotterell, South Gloucestershire. South Gloucestershire parish where the Scudamore / Skidmore clan of feltmakers, hatters, and tailors is documented from the 1680s–1690s (recorded as Scudamore at St Peter’s until 1841), home of William Scudamore (FCL [91]).</description>
+        <Point><coordinates>-2.4876,51.5416,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Upton Scudamore, Wiltshire</name>
+        <styleUrl>#style-scudamore</styleUrl>
+        <description>1086 &amp; Aug 1935 — St Mary the Virgin Church, Upton Scudamore, Warminster, Wiltshire. Ancient Norman manor held by Ralph in the 1086 Domesday Book under William the Conqueror — the medieval origin of the Scudamore name and probable root of the Westerleigh &amp; Frampton Cotterell branch. Visited and photographed by Uncle Alex Scudamore in August 1935!</description>
+        <Point><coordinates>-2.2015,51.2335,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Haskins — Highworth &amp; Wiltshire (1871–1974)</name>
+      <Placemark>
+        <name>Highworth, Wiltshire</name>
+        <styleUrl>#style-haskins</styleUrl>
+        <description>1895 — Highworth, Wiltshire. Wiltshire market town where Albert William Scudamore married Edith Clara Haskins in Q4 1895 (FreeBMD Vol 5a, p. 40).</description>
+        <Point><coordinates>-1.7115,51.6305,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Werrett — Chipping Sodbury (c. 1844)</name>
+      <Placemark>
+        <name>Chipping Sodbury</name>
+        <styleUrl>#style-werrett</styleUrl>
+        <description>1844–1898 — Chipping Sodbury, South Gloucestershire. Historic market town where Hannah Werrett was born (c. 1844, daughter of Richard Werrett), where William Scudamore married Hannah in Q3 1863, and where Albert William Scudamore was born in April 1870.</description>
+        <Point><coordinates>-2.3935,51.5378,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Whittern — Tetbury &amp; Gloucestershire</name>
+      <Placemark>
+        <name>Tetbury, Gloucestershire</name>
+        <styleUrl>#style-whittern</styleUrl>
+        <description>1800s–1910s — Tetbury, Cotswolds, Gloucestershire. Cotswold market town remembered by Eva as the ancestral home of her maternal grandfather William Whittern’s family — right beside Hawkesbury in the historic heartland of the Whittern surname.</description>
+        <Point><coordinates>-2.1592,51.6366,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Migration Paths</name>
+      <Placemark>
+        <name>Medieval Scudamore lands: Upton Scudamore (1086) → Westerleigh &amp; Frampton Cotterell (14th–17th c.)</name>
+        <styleUrl>#style-scudamore</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-2.2015,51.2335,0 -2.4876,51.5416,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>William Scudamore: Frampton Cotterell → Chipping Sodbury (m. Hannah Werrett 1863)</name>
+        <styleUrl>#style-scudamore</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-2.4876,51.5416,0 -2.3935,51.5378,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Albert William Scudamore: Chipping Sodbury (1870) → Mangotsfield &amp; Downend (1907–1928)</name>
+        <styleUrl>#style-scudamore</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-2.3935,51.5378,0 -2.495,51.491,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Edith Clara Haskins: Highworth, Wilts (m. 1895) → Mangotsfield, Bristol</name>
+        <styleUrl>#style-haskins</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-1.7115,51.6305,0 -2.495,51.491,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Whittern family: Tetbury → Keynsham (1909) &amp; The Old Mill, Hambrook (1941)</name>
+        <styleUrl>#style-whittern</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-2.1592,51.6366,0 -2.5178,51.5096,0</coordinates></LineString>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

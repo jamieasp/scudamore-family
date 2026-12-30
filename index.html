@@ -1,0 +1,3026 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scudamore &amp; Whittern Family</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23e6f4ea'/%3E%3Ccircle cx='32' cy='19' r='11' fill='%23188038'/%3E%3Ccircle cx='21' cy='28' r='10' fill='%23188038'/%3E%3Ccircle cx='43' cy='28' r='10' fill='%23188038'/%3E%3Ccircle cx='26' cy='33' r='8' fill='%23188038'/%3E%3Ccircle cx='38' cy='33' r='8' fill='%23188038'/%3E%3Ccircle cx='32' cy='27' r='10' fill='%2334a853'/%3E%3Ccircle cx='26' cy='22' r='7' fill='%2334a853'/%3E%3Cpath d='M27.5 55c1.5-5 1.8-12 1.8-21h5.4c0 9 .3 16 1.8 21h-9z' fill='%236d4c41'/%3E%3Cpath d='M32 39l-6-6M32 36l6-6' stroke='%236d4c41' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="manifest" href="manifest.webmanifest?v=1" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#131314" media="(prefers-color-scheme: dark)" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Scudamore Family" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <style>
+*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.pointer-events-none{pointer-events:none}.\!visible{visibility:visible!important}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.bottom-0{bottom:0}.bottom-3{bottom:.75rem}.left-0{left:0}.left-3{left:.75rem}.right-0{right:0}.right-3{right:.75rem}.top-0{top:0}.top-14{top:3.5rem}.z-0{z-index:0}.z-10{z-index:10}.z-20{z-index:20}.z-30{z-index:30}.z-50{z-index:50}.z-\[60\]{z-index:60}.m-0{margin:0}.mx-0\.5{margin-left:.125rem;margin-right:.125rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.ml-1{margin-left:.25rem}.ml-auto{margin-left:auto}.mr-1{margin-right:.25rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.block{display:block}.inline{display:inline}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-1\.5{height:.375rem}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-3{height:.75rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-\[3px\]{height:3px}.h-\[420px\]{height:420px}.h-auto{height:auto}.h-full{height:100%}.max-h-56{max-height:14rem}.max-h-\[64vh\]{max-height:64vh}.max-h-\[92vh\]{max-height:92vh}.w-1{width:.25rem}.w-10{width:2.5rem}.w-12{width:3rem}.w-3{width:.75rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-auto{width:auto}.w-full{width:100%}.w-px{width:1px}.min-w-0{min-width:0}.min-w-\[44px\]{min-width:44px}.min-w-\[58px\]{min-width:58px}.min-w-\[820px\]{min-width:820px}.min-w-\[8px\]{min-width:8px}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.max-w-\[130px\]{max-width:130px}.max-w-\[140px\]{max-width:140px}.max-w-\[160px\]{max-width:160px}.max-w-\[90px\]{max-width:90px}.max-w-full{max-width:100%}.max-w-none{max-width:none}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.origin-top-left{transform-origin:top left}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-grab{cursor:grab}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.resize{resize:both}.list-disc{list-style-type:disc}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:.125rem}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-3\.5{gap:.875rem}.gap-x-4{-moz-column-gap:1rem;column-gap:1rem}.gap-y-1\.5{row-gap:.375rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-3\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.875rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.875rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-\[var\(--border\)\]>:not([hidden])~:not([hidden]){border-color:var(--border)}.overflow-auto{overflow:auto}.overflow-hidden{overflow:hidden}.overflow-visible{overflow:visible}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.overflow-x-hidden{overflow-x:hidden}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-none{border-radius:0}.rounded-sm{border-radius:.125rem}.rounded-xl{border-radius:.75rem}.rounded-t-full{border-top-left-radius:9999px;border-top-right-radius:9999px}.border{border-width:1px}.border-y{border-top-width:1px}.border-b,.border-y{border-bottom-width:1px}.border-l-2{border-left-width:2px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-\[var\(--border\)\]{border-color:var(--border)}.border-\[var\(--error\)\]{border-color:var(--error)}.border-\[var\(--primary\)\]{border-color:var(--primary)}.bg-\[var\(--background\)\]{background-color:var(--background)}.bg-\[var\(--border\)\]{background-color:var(--border)}.bg-\[var\(--card\)\]{background-color:var(--card)}.bg-\[var\(--primary\)\]{background-color:var(--primary)}.bg-\[var\(--secondary\)\]{background-color:var(--secondary)}.bg-transparent{background-color:transparent}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.object-contain{-o-object-fit:contain;object-fit:contain}.object-cover{-o-object-fit:cover;object-fit:cover}.p-0{padding:0}.p-0\.5{padding:.125rem}.p-1{padding:.25rem}.p-1\.5{padding:.375rem}.p-2{padding:.5rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-0\.5{padding-bottom:.125rem}.pb-3{padding-bottom:.75rem}.pb-\[max\(0\.5rem\2c env\(safe-area-inset-bottom\)\)\]{padding-bottom:max(.5rem,env(safe-area-inset-bottom))}.pl-2\.5{padding-left:.625rem}.pl-3{padding-left:.75rem}.pl-3\.5{padding-left:.875rem}.pl-5{padding-left:1.25rem}.pr-1{padding-right:.25rem}.pr-2{padding-right:.5rem}.pt-0\.5{padding-top:.125rem}.pt-1{padding-top:.25rem}.pt-1\.5{padding-top:.375rem}.pt-2{padding-top:.5rem}.pt-3{padding-top:.75rem}.text-left{text-align:left}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[13px\]{font-size:13px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.not-italic{font-style:normal}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-\[\#5f6368\]{--tw-text-opacity:1;color:rgb(95 99 104/var(--tw-text-opacity,1))}.text-\[var\(--error\)\]{color:var(--error)}.text-\[var\(--foreground\)\]{color:var(--foreground)}.text-\[var\(--link\)\]{color:var(--link)}.text-\[var\(--muted-foreground\)\]{color:var(--muted-foreground)}.text-\[var\(--placeholder\)\]{color:var(--placeholder)}.text-\[var\(--primary\)\]{color:var(--primary)}.text-\[var\(--primary-foreground\)\]{color:var(--primary-foreground)}.text-\[var\(--secondary-foreground\)\]{color:var(--secondary-foreground)}.text-\[var\(--success\)\]{color:var(--success)}.text-\[var\(--warning\)\]{color:var(--warning)}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-100{opacity:1}.opacity-45{opacity:.45}.opacity-60{opacity:.6}.opacity-70{opacity:.7}.ring-1{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.invert{--tw-invert:invert(100%)}.filter,.invert{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px)}.backdrop-blur-md,.backdrop-blur-sm{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.will-change-transform{will-change:transform}.hover\:border-\[var\(--primary\)\]:hover{border-color:var(--primary)}.hover\:bg-\[var\(--background\)\]:hover{background-color:var(--background)}.hover\:bg-\[var\(--error-container\)\]:hover{background-color:var(--error-container)}.hover\:bg-black\/10:hover{background-color:rgba(0,0,0,.1)}.hover\:text-\[var\(--foreground\)\]:hover{color:var(--foreground)}.hover\:text-\[var\(--primary\)\]:hover{color:var(--primary)}.hover\:underline:hover{text-decoration-line:underline}.hover\:opacity-90:hover{opacity:.9}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:cursor-grabbing:active{cursor:grabbing}.active\:opacity-75:active{opacity:.75}.group:hover .group-hover\:text-\[var\(--primary\)\]{color:var(--primary)}.group:hover .group-hover\:underline{text-decoration-line:underline}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width:640px){.sm\:right-auto{right:auto}.sm\:inline{display:inline}.sm\:flex{display:flex}.sm\:inline-flex{display:inline-flex}.sm\:hidden{display:none}.sm\:h-\[500px\]{height:500px}.sm\:h-auto{height:auto}.sm\:max-h-\[88vh\]{max-height:88vh}.sm\:w-32{width:8rem}.sm\:w-40{width:10rem}.sm\:w-80{width:20rem}.sm\:max-w-\[165px\]{max-width:165px}.sm\:max-w-\[180px\]{max-width:180px}.sm\:max-w-xl{max-width:36rem}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:gap-4{gap:1rem}.sm\:rounded-3xl{border-radius:1.5rem}.sm\:border{border-width:1px}.sm\:p-4{padding:1rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-3{padding-left:.75rem;padding-right:.75rem}.sm\:px-4{padding-left:1rem;padding-right:1rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}.sm\:opacity-0{opacity:0}}
+    :root {
+      --background: #f6f8fc;
+      --card: #ffffff;
+      --foreground: #1f1f1f;
+      --muted-foreground: #5f6368;
+      --placeholder: #80868b;
+      --border: #e0e3eb;
+      --primary: #0b57d0;
+      --primary-foreground: #ffffff;
+      --secondary: #d3e3fd;
+      --secondary-foreground: #041e49;
+      --link: #0b57d0;
+      --success: #146c2e;
+      --warning: #b06000;
+      --error: #b3261e;
+      --error-container: #fce8e6;
+      --chart-1: #1a73e8;
+      --chart-2: #188038;
+      --chart-3: #e37400;
+      --chart-4: #d93025;
+      --chart-5: #8430ce;
+      --chart-6: #00796b;
+      --chart-7: #c27803;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #131314;
+        --card: #1e1f20;
+        --foreground: #e3e3e3;
+        --muted-foreground: #9aa0a6;
+        --placeholder: #80868b;
+        --border: #333537;
+        --primary: #a8c7fa;
+        --primary-foreground: #062e6f;
+        --secondary: #004a77;
+        --secondary-foreground: #c2e7ff;
+        --link: #a8c7fa;
+        --success: #6dd58c;
+        --warning: #fdd663;
+        --error: #f2b8b5;
+        --error-container: #5c1917;
+        --chart-1: #8ab4f8;
+        --chart-2: #81c995;
+        --chart-3: #fcad70;
+        --chart-4: #f28b82;
+        --chart-5: #c58af9;
+        --chart-6: #4db6ac;
+        --chart-7: #fcd34d;
+      }
+      .leaflet-tile-pane {
+        filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(90%);
+      }
+    }
+    body { font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .md-elev-1 { box-shadow: 0 1px 2px rgba(0,0,0,0.08), 0 1px 3px rgba(0,0,0,0.06); }
+    .md-elev-2 { box-shadow: 0 2px 6px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.08); }
+    .md-row:active { opacity: 0.75; }
+    .branch-bg-eva { background-color: var(--chart-3); }
+    .branch-bg-scudamore { background-color: var(--chart-1); }
+    .branch-bg-haskins { background-color: var(--chart-6); }
+    .branch-bg-werrett { background-color: var(--chart-5); }
+    .branch-bg-whittern { background-color: var(--chart-2); }
+    .prose-story p { margin-bottom: 1rem; line-height: 1.7; font-size: 15px; }
+    .prose-story a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+    .prose-story a.cite-link { font-size: 12px; font-weight: 500; text-decoration: none; opacity: 0.9; margin-left: 2px; }
+    .prose-story a.cite-link:hover { text-decoration: underline; opacity: 1; }
+    .tree-workspace {
+      height: calc(100dvh - 106px);
+      min-height: 460px;
+    }
+    .tree-fs {
+      position: fixed !important;
+      inset: 0 !important;
+      z-index: 40 !important;
+      height: 100dvh !important;
+      max-width: none !important;
+    }
+    .tree-dimming .t-node,
+    .tree-dimming .t-edge,
+    .tree-dimming .f-wedge {
+      opacity: 0.24 !important;
+      transition: opacity 0.14s ease;
+    }
+    .tree-dimming .t-node[data-hi="1"],
+    .tree-dimming .t-edge[data-hi="1"],
+    .tree-dimming .f-wedge[data-hi="1"] {
+      opacity: 1 !important;
+    }
+    .t-node-card:hover .t-focus-btn,
+    .t-node-card:focus-within .t-focus-btn {
+      opacity: 1;
+    }
+    .f-wedge {
+      cursor: pointer;
+      transition: opacity 0.14s ease, filter 0.14s ease;
+    }
+    .f-wedge:hover {
+      filter: brightness(1.06);
+    }
+    .leaflet-container {
+      font-family: 'Roboto', sans-serif !important;
+      background: var(--background) !important;
+    }
+    .leaflet-popup-content-wrapper {
+      background: var(--card) !important;
+      color: var(--foreground) !important;
+      border-radius: 14px !important;
+      border: 1px solid var(--border);
+    }
+    .leaflet-popup-tip {
+      background: var(--card) !important;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+
+  <!-- Material Design 3 Top App Bar + Primary Tabs -->
+  <header class="sticky top-0 z-30 bg-[var(--card)] border-b border-[var(--border)] md-elev-1">
+    <div class="max-w-3xl mx-auto">
+      <div class="h-14 px-4 flex items-center justify-between gap-2">
+        <h1 class="text-lg font-medium tracking-tight text-[var(--foreground)] truncate">Scudamore &amp; Whittern Family</h1>
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="pwa-install-btn" type="button" onclick="promptPwaInstall()" title="Install app" aria-label="Install app" class="hidden items-center gap-1.5 h-9 px-3 rounded-full text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 active:opacity-75 cursor-pointer shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            <span>Install</span>
+          </button>
+          <button type="button" onclick="switchView('map')" title="Open Ancestral Places Map" aria-label="Open Ancestral Places Map" class="inline-flex items-center gap-1.5 h-9 px-3 sm:px-4 rounded-full text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-90 active:opacity-75 cursor-pointer shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.686 7-11a7 7 0 10-14 0c0 5.314 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span class="hidden sm:inline">Places Map</span>
+            <span class="sm:hidden">Map</span>
+          </button>
+        </div>
+      </div>
+      <div id="pwa-ios-hint" class="hidden px-4 py-2 border-t border-[var(--border)] bg-[var(--background)] text-xs text-[var(--foreground)] items-center justify-between gap-2">
+        <span>To install on iPhone/iPad, tap <strong>Share</strong> in Safari, then <strong>Add to Home Screen</strong>.</span>
+        <button type="button" onclick="dismissIosInstallHint()" aria-label="Dismiss install tip" class="px-2 py-0.5 rounded-full text-xs font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer shrink-0">✕</button>
+      </div>
+      <nav class="grid grid-cols-4 border-t border-[var(--border)]" aria-label="Main views">
+        <button id="tab-people" onclick="switchView('people')" class="nav-tab relative h-12 text-xs sm:text-sm font-medium flex items-center justify-center cursor-pointer transition">
+          <span>People</span>
+          <span class="tab-ind absolute bottom-0 w-12 h-[3px] rounded-t-full bg-[var(--primary)] hidden"></span>
+        </button>
+        <button id="tab-tree" onclick="switchView('tree')" class="nav-tab relative h-12 text-xs sm:text-sm font-medium flex items-center justify-center cursor-pointer transition">
+          <span>Tree</span>
+          <span class="tab-ind absolute bottom-0 w-12 h-[3px] rounded-t-full bg-[var(--primary)] hidden"></span>
+        </button>
+        <button id="tab-map" onclick="switchView('map')" class="nav-tab relative h-12 text-xs sm:text-sm font-medium flex items-center justify-center cursor-pointer transition">
+          <span>Places</span>
+          <span class="tab-ind absolute bottom-0 w-12 h-[3px] rounded-t-full bg-[var(--primary)] hidden"></span>
+        </button>
+        <button id="tab-oral" onclick="switchView('oral')" class="nav-tab relative h-12 text-xs sm:text-sm font-medium flex items-center justify-center cursor-pointer transition">
+          <span>Stories</span>
+          <span class="tab-ind absolute bottom-0 w-12 h-[3px] rounded-t-full bg-[var(--primary)] hidden"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-shell" class="max-w-3xl mx-auto px-3 sm:px-5 py-4 space-y-4 overflow-x-hidden">
+
+    <!-- VIEW 1: PEOPLE (DEFAULT GENERATION LIST) -->
+    <section id="view-people" class="space-y-4">
+      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5">
+        <button onclick="setTreeBranch('all')" data-tb="all" class="tb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer transition">All</button>
+        <button onclick="setTreeBranch('scudamore')" data-tb="scudamore" class="tb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer transition">Scudamore</button>
+        <button onclick="setTreeBranch('haskins')" data-tb="haskins" class="tb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer transition">Haskins</button>
+        <button onclick="setTreeBranch('werrett')" data-tb="werrett" class="tb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer transition">Werrett</button>
+        <button onclick="setTreeBranch('whittern')" data-tb="whittern" class="tb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer transition">Whittern</button>
+      </div>
+
+      <div id="pedigree-container" class="space-y-4"></div>
+
+      <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 pt-1 text-xs text-[var(--muted-foreground)]">
+        <span class="inline-flex items-center gap-1.5"><svg class="w-3.5 h-3.5 shrink-0 text-[var(--success)]" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M5 8.2l2 2 4-4.2" fill="none" stroke="var(--card)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Certain</span>
+        <span class="inline-flex items-center gap-1.5"><svg class="w-3.5 h-3.5 shrink-0 text-[var(--warning)]" viewBox="0 0 16 16" aria-hidden="true"><polygon points="8,1.5 14.5,8 8,14.5 1.5,8" fill="currentColor"/></svg>Very likely</span>
+        <span class="inline-flex items-center gap-1.5"><svg class="w-3.5 h-3.5 shrink-0 text-[var(--error)]" viewBox="0 0 16 16" aria-hidden="true"><polygon points="8,2 14.5,13.5 1.5,13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Lead</span>
+      </div>
+    </section>
+
+    <!-- VIEW 2: TREE (NATIVE FULL-VIEWPORT GENEALOGY WORKSPACE) -->
+    <section id="view-tree" class="hidden">
+      <div id="tree-explorer-card" class="tree-workspace relative flex flex-col w-full bg-[var(--background)] select-none overflow-hidden">
+
+        <!-- Native Genealogy Workspace Toolbar -->
+        <div class="shrink-0 z-20 bg-[var(--card)]/95 backdrop-blur-sm border-b border-[var(--border)] px-3 sm:px-4 py-2 flex items-center gap-2 overflow-x-auto no-scrollbar">
+          <!-- Mode Segmented Control: Pedigree | Fan Chart -->
+          <div class="inline-flex items-center p-0.5 rounded-full bg-[var(--background)] border border-[var(--border)] shrink-0" role="tablist" aria-label="Tree layout mode">
+            <button onclick="setTreeMode('pedigree')" data-tm="pedigree" class="tm-btn h-7 px-3 rounded-full text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer transition">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h6m0 0V6h10M10 12v6h10"/></svg>
+              <span>Pedigree</span>
+            </button>
+            <button onclick="setTreeMode('fan')" data-tm="fan" class="tm-btn h-7 px-3 rounded-full text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer transition">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.5 17A9.5 9.5 0 0120.5 17M7 17a5.5 5.5 0 0110 0M12 17v-9.5"/></svg>
+              <span>Fan Chart</span>
+            </button>
+          </div>
+
+          <span class="w-px h-5 bg-[var(--border)] shrink-0"></span>
+
+          <!-- Branch Filter Chips -->
+          <div class="flex items-center gap-1 shrink-0">
+            <button onclick="setTreeBranch('all')" data-tb="all" class="tb-btn shrink-0 h-7 px-2.5 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer transition">All</button>
+            <button onclick="setTreeBranch('scudamore')" data-tb="scudamore" class="tb-btn shrink-0 h-7 px-2.5 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer transition">Scudamore</button>
+            <button onclick="setTreeBranch('haskins')" data-tb="haskins" class="tb-btn shrink-0 h-7 px-2.5 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer transition">Haskins</button>
+            <button onclick="setTreeBranch('werrett')" data-tb="werrett" class="tb-btn shrink-0 h-7 px-2.5 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer transition">Werrett</button>
+            <button onclick="setTreeBranch('whittern')" data-tb="whittern" class="tb-btn shrink-0 h-7 px-2.5 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer transition">Whittern</button>
+          </div>
+
+          <!-- Fan Color-By Toggle -->
+          <div id="fan-color-wrap" class="hidden inline-flex items-center gap-1 shrink-0 ml-1">
+            <span class="w-px h-5 bg-[var(--border)] mr-1"></span>
+            <div class="inline-flex items-center p-0.5 rounded-full bg-[var(--background)] border border-[var(--border)]">
+              <button onclick="setFanColorBy('branch')" data-fc="branch" class="fc-btn h-6 px-2.5 rounded-full text-[11px] font-medium cursor-pointer transition">Branch</button>
+              <button onclick="setFanColorBy('certainty')" data-fc="certainty" class="fc-btn h-6 px-2.5 rounded-full text-[11px] font-medium cursor-pointer transition">Certainty</button>
+            </div>
+          </div>
+
+          <div class="flex-1 min-w-[8px]"></div>
+
+          <!-- Active Focus Breadcrumb Pill -->
+          <div id="tree-focus-pill" class="hidden items-center gap-1.5 h-7 pl-2.5 pr-1 rounded-full text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--primary)]/30 shrink-0">
+            <span id="tree-focus-label" class="truncate max-w-[160px]"></span>
+            <button onclick="setTreeFocus('eva')" title="Reset focus to Eva" aria-label="Reset focus to Eva" class="w-5 h-5 rounded-full inline-flex items-center justify-center hover:bg-black/10 cursor-pointer">×</button>
+          </div>
+
+          <button id="tree-expand-all" onclick="expandAllTree()" class="hidden shrink-0 h-7 px-2.5 rounded-full text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] cursor-pointer">
+            Expand all
+          </button>
+
+          <button onclick="exportTreeSVG()" title="Download vector SVG" aria-label="Download vector SVG" class="shrink-0 h-7 px-2.5 rounded-full text-xs font-medium inline-flex items-center gap-1 text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:bg-[var(--background)] border border-[var(--border)] cursor-pointer">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+            <span class="hidden sm:inline">SVG</span>
+          </button>
+        </div>
+
+        <!-- Edge-to-Edge Interactive Chart Viewport -->
+        <div id="tree-viewport" class="flex-1 w-full overflow-hidden relative cursor-grab active:cursor-grabbing" style="touch-action:none;">
+          <!-- Pinned Horizontal Generation Header Bar (Pedigree mode) -->
+          <div id="tree-gen-bar" class="hidden absolute top-0 left-0 right-0 h-9 z-10 pointer-events-none overflow-hidden bg-[var(--card)]/88 backdrop-blur-sm border-b border-[var(--border)]/80">
+            <div id="tree-gen-track" class="absolute top-0 left-0 h-full will-change-transform"></div>
+          </div>
+
+          <div id="tree-stage" class="absolute top-0 left-0 origin-top-left will-change-transform">
+            <svg id="tree-svg" class="absolute top-0 left-0 overflow-visible"></svg>
+            <div id="tree-nodes" class="absolute top-0 left-0"></div>
+          </div>
+        </div>
+
+        <!-- Floating Certainty Key Pill (Fan Chart Certainty mode) -->
+        <div id="fan-cert-key" class="hidden absolute top-14 right-3 z-20 items-center gap-2.5 px-3 h-8 rounded-full bg-[var(--card)]/92 backdrop-blur-sm border border-[var(--border)] text-[11px] text-[var(--muted-foreground)] md-elev-1">
+          <span class="inline-flex items-center gap-1"><svg class="w-3 h-3 shrink-0 text-[var(--success)]" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M5 8.2l2 2 4-4.2" fill="none" stroke="var(--card)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Certain</span>
+          <span class="inline-flex items-center gap-1"><svg class="w-3 h-3 shrink-0 text-[var(--warning)]" viewBox="0 0 16 16" aria-hidden="true"><polygon points="8,1.5 14.5,8 8,14.5 1.5,8" fill="currentColor"/></svg>Very likely</span>
+          <span class="inline-flex items-center gap-1"><svg class="w-3 h-3 shrink-0 text-[var(--error)]" viewBox="0 0 16 16" aria-hidden="true"><polygon points="8,2 14.5,13.5 1.5,13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Lead</span>
+        </div>
+
+        <!-- Floating Fan Inspector Card (Fan Chart mode) -->
+        <div id="fan-inspector" class="hidden absolute bottom-3 left-3 right-3 sm:right-auto sm:w-80 z-20 bg-[var(--card)]/95 backdrop-blur-md border border-[var(--border)] rounded-2xl p-3 md-elev-2"></div>
+
+        <!-- Compact Floating Certainty Legend (Pedigree mode, desktop/tablet) -->
+        <div id="tree-legend" class="hidden sm:flex absolute bottom-3 left-3 z-20 items-center gap-3 px-3 h-9 rounded-full bg-[var(--card)]/92 backdrop-blur-sm border border-[var(--border)] text-[11px] text-[var(--muted-foreground)] md-elev-1">
+          <span class="inline-flex items-center gap-1"><svg class="w-3 h-3 shrink-0 text-[var(--success)]" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M5 8.2l2 2 4-4.2" fill="none" stroke="var(--card)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Certain</span>
+          <span class="inline-flex items-center gap-1"><svg class="w-3 h-3 shrink-0 text-[var(--warning)]" viewBox="0 0 16 16" aria-hidden="true"><polygon points="8,1.5 14.5,8 8,14.5 1.5,8" fill="currentColor"/></svg>Very likely</span>
+          <span class="inline-flex items-center gap-1"><svg class="w-3 h-3 shrink-0 text-[var(--error)]" viewBox="0 0 16 16" aria-hidden="true"><polygon points="8,2 14.5,13.5 1.5,13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Lead</span>
+        </div>
+
+        <!-- Floating Material Zoom & Fit Controls -->
+        <div class="absolute bottom-3 right-3 z-20 flex items-center gap-0.5 p-1 rounded-full bg-[var(--card)]/95 border border-[var(--border)] md-elev-2 backdrop-blur-sm">
+          <button onclick="zoomTree(0.8)" title="Zoom out" aria-label="Zoom out" class="w-8 h-8 rounded-full flex items-center justify-center text-[var(--foreground)] hover:bg-[var(--background)] cursor-pointer text-base font-medium">−</button>
+          <button onclick="fitTree(true)" title="Fit entire chart" aria-label="Fit entire chart" class="h-8 px-2.5 rounded-full flex items-center justify-center text-xs font-medium text-[var(--foreground)] hover:bg-[var(--background)] cursor-pointer">Fit</button>
+          <button id="tree-100-btn" onclick="resetTreeScale100()" title="Readable 100% view" aria-label="Readable 100% view" class="hidden sm:flex h-8 px-2 rounded-full items-center justify-center text-xs font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:bg-[var(--background)] cursor-pointer">1:1</button>
+          <button onclick="zoomTree(1.25)" title="Zoom in" aria-label="Zoom in" class="w-8 h-8 rounded-full flex items-center justify-center text-[var(--foreground)] hover:bg-[var(--background)] cursor-pointer text-base font-medium">+</button>
+          <span class="w-px h-4 bg-[var(--border)] mx-0.5"></span>
+          <button id="tree-fs-btn" onclick="toggleTreeFullscreen()" title="Toggle fullscreen" aria-label="Toggle fullscreen" class="w-8 h-8 rounded-full flex items-center justify-center text-[var(--foreground)] hover:bg-[var(--background)] cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: PLACES -->
+    <section id="view-map" class="hidden space-y-3.5">
+      <!-- Interactive Map Card (OpenStreetMap + automatic offline SVG fallback) -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden md-elev-1">
+        <div id="places-map-canvas" class="w-full h-[420px] sm:h-[500px] bg-[var(--background)] relative z-0"></div>
+        <div class="px-4 py-3 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-2">
+          <div class="text-xs text-[var(--muted-foreground)]">9 ancestral locations across South Gloucestershire, Bristol &amp; Wiltshire</div>
+          <button onclick="downloadKML()" class="inline-flex items-center gap-1.5 h-9 px-4 rounded-full text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 active:opacity-75 cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+            <span>Download KML</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Branch Filter Chips for Place Directory -->
+      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="map-branch-filters">
+        <button onclick="setMapBranch('all')" data-mb="all" class="mb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer">All (9)</button>
+        <button onclick="setMapBranch('eva')" data-mb="eva" class="mb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer">Hambrook</button>
+        <button onclick="setMapBranch('scudamore')" data-mb="scudamore" class="mb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer">Scudamore</button>
+        <button onclick="setMapBranch('haskins')" data-mb="haskins" class="mb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer">Haskins</button>
+        <button onclick="setMapBranch('werrett')" data-mb="werrett" class="mb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer">Werrett</button>
+        <button onclick="setMapBranch('whittern')" data-mb="whittern" class="mb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer">Whittern</button>
+      </div>
+
+      <!-- Selected Place Detail Card -->
+      <div id="selected-place-card" class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-2.5 md-elev-1"></div>
+
+      <!-- Places Material List -->
+      <div id="places-grid" class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden divide-y divide-[var(--border)] md-elev-1"></div>
+    </section>
+
+    <!-- VIEW 4: STORIES (FAMILY MEMORIES & ARCHIVAL CHRONICLES) -->
+    <section id="view-oral" class="hidden space-y-3">
+      <!-- Overall Narrative Arc -->
+      <article class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3 md-elev-1">
+        <div class="space-y-1">
+          <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">The Overall Arc · 1840s–2006 (Roots to 1086)</div>
+          <h2 class="text-base sm:text-lg font-medium text-[var(--foreground)]">From Norman Upton Scudamore &amp; Cotswold Market Towns to Bromley Farm, Downend</h2>
+        </div>
+        <div class="prose-story text-[var(--foreground)]">
+          <p>
+            Both sides of <a href="#person:eva" onclick="openPerson('eva');return false;">Eva’s</a> family converge in the green countryside just north-east of Bristol — where <a href="#person:godfrey-scudamore" onclick="openPerson('godfrey-scudamore');return false;">Godfrey William Richard Scudamore</a> (1907–1964) and <a href="#person:josephine-whittern" onclick="openPerson('josephine-whittern');return false;">Josephine Elizabeth “Squiff” Whittern</a> (1909–2006) were both registered as infants in the <strong>Keynsham</strong> district, married in 1941, and made their home at <strong>The Old Mill, Hambrook</strong>.
+          </p>
+          <p>
+            <strong>The Scudamores of Downend, Chipping Sodbury &amp; Frampton Cotterell:</strong> Godfrey was the sixth of eight children of Chipping Sodbury tailor <a href="#person:albert-scudamore" onclick="openPerson('albert-scudamore');return false;">Albert William Scudamore</a> (1870–1928) and <a href="#person:edith-haskins" onclick="openPerson('edith-haskins');return false;">Edith Clara Haskins</a> (1871–1974, who married in Highworth, Wiltshire in 1895 and lived to <strong>age 102</strong>!). Together with his brothers at <strong>The Laurels, Mangotsfield</strong> and later <strong>Bromley Farm, Downend</strong>, the Scudamores became local institutions as market gardeners, tailors, and timber merchants — while brother <strong>Alex</strong> (1901–1970) left 125 annotated family photographs, including his August 1935 pilgrimage to <strong>Upton Scudamore Church, Wiltshire</strong>. Behind Albert stood <a href="#person:william-scudamore" onclick="openPerson('william-scudamore');return false;">William Scudamore</a> (<code>FCL [91]</code>) and <a href="#person:hannah-werrett" onclick="openPerson('hannah-werrett');return false;">Hannah Werrett</a> (m. 1863, Chipping Sodbury) — part of the South Gloucestershire <strong>Frampton Cotterell &amp; Westerleigh</strong> Scudamore/Skidmore clan documented from the 1680s and historically linked to <strong>Ralph of Upton Scudamore</strong> in William the Conqueror’s 1086 Domesday Book!
+          </p>
+          <p>
+            <strong>The Whitterns of Tetbury &amp; Mesopotamia:</strong> Squiff’s father, <a href="#person:william-whittern" onclick="openPerson('william-whittern');return false;">William Whittern</a>, came from a Cotswold family rooted in <strong>Tetbury</strong> and served as a groom tending war horses in <strong>Mesopotamia</strong> during the First World War. Her mother had been widowed before marrying William — leaving a lively family tale of older half-brothers met later in life, including a seafarer out of China who famously raided Ann’s bottle of cooking brandy in the wardrobe.
+          </p>
+        </div>
+        <div class="pt-2 border-t border-[var(--border)] flex flex-wrap gap-1.5">
+          <button onclick="openPerson('william-scudamore')" class="h-7 px-2.5 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">1086 / 1695 · Upton Scudamore &amp; Frampton Cotterell</button>
+          <button onclick="openPerson('albert-scudamore')" class="h-7 px-2.5 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">1870 · Chipping Sodbury Tailor</button>
+          <button onclick="openPerson('william-whittern')" class="h-7 px-2.5 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">1914–18 · Mesopotamia War Horses</button>
+          <button onclick="openPerson('godfrey-scudamore')" class="h-7 px-2.5 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">1939–44 · Mangotsfield &amp; Bromley Farm</button>
+        </div>
+      </article>
+
+      <div id="oral-grid" class="space-y-3"></div>
+    </section>
+
+    <!-- Collapsible Next Verification Targets -->
+    <details id="brick-walls-footer" class="bg-[var(--card)] border border-[var(--border)] rounded-2xl px-4 py-3 md-elev-1">
+      <summary class="text-xs font-medium text-[var(--muted-foreground)] cursor-pointer select-none">
+        Next GRO certificates &amp; census targets (4 high-impact unlocks)
+      </summary>
+      <div class="mt-3 space-y-2 text-xs text-[var(--muted-foreground)] leading-relaxed">
+        <div class="pt-2 border-t border-[var(--border)]">
+          <div class="font-medium text-[var(--foreground)]">1. Josephine E. Whittern — Birth (Q4 1909, Keynsham · £3 GRO PDF)</div>
+          <div>Immediately reveals <strong>Squiff’s mother’s full name</strong> (maiden &amp; widowed surname), William Whittern’s exact trade &amp; address in Nov 1909, and unlocks the seafaring half-brothers! <span class="font-mono text-[var(--link)]">Vol 5c, p. 484</span></div>
+        </div>
+        <div class="pt-2 border-t border-[var(--border)]">
+          <div class="font-medium text-[var(--foreground)]">2. 1911 Census — William &amp; Josephine Whittern (Keynsham / Gloucestershire)</div>
+          <div>Confirms William Whittern’s exact birth year &amp; Tetbury/Hawkesbury birthplace (to match his <strong>WWI Mesopotamia Medal Index Card</strong>) and lists any older half-brothers living at home.</div>
+        </div>
+        <div class="pt-2 border-t border-[var(--border)]">
+          <div class="font-medium text-[var(--foreground)]">3. Albert William Scudamore &amp; Edith Clara Haskins — Marriage (Q4 1895, Highworth)</div>
+          <div>Names Edith Clara’s father &amp; occupation — solving the Haskins/Hoskins mystery left open in Uncle Alex’s photo archive! <span class="font-mono text-[var(--link)]">Vol 5a, p. 40</span></div>
+        </div>
+        <div class="pt-2 border-t border-[var(--border)]">
+          <div class="font-medium text-[var(--foreground)]">4. William Scudamore &amp; Hannah Werrett — Marriage (Q3 1863, Chipping Sodbury)</div>
+          <div>Names William Scudamore’s (<code>FCL [91]</code>) father &amp; trade, bridging straight into the earlier Frampton Cotterell Scudamore generations (1695–1860). <span class="font-mono text-[var(--link)]">Vol 6a, p. 337</span></div>
+        </div>
+      </div>
+    </details>
+
+  </main>
+
+  <!-- MATERIAL DESIGN 3 FULL-SCREEN DIALOG (MOBILE) / SHEET (DESKTOP) -->
+  <div id="person-modal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center sm:p-6" style="background: rgba(0,0,0,0.55);" onclick="if(event.target===this) closeModal()">
+    <div class="bg-[var(--card)] sm:border border-[var(--border)] rounded-none sm:rounded-3xl w-full sm:max-w-xl h-full sm:h-auto sm:max-h-[88vh] flex flex-col overflow-hidden md-elev-2">
+      <!-- MD3 Top App Bar inside Sheet -->
+      <div id="modal-header" class="border-b border-[var(--border)] shrink-0"></div>
+
+      <!-- MD3 4-Tab Bar -->
+      <div class="grid grid-cols-4 border-b border-[var(--border)] shrink-0 bg-[var(--card)]">
+        <button onclick="switchModalTab('story')" data-mtab="story" class="mtab-btn relative h-11 text-xs sm:text-sm font-medium flex items-center justify-center cursor-pointer transition">Story</button>
+        <button onclick="switchModalTab('family')" data-mtab="family" class="mtab-btn relative h-11 text-xs sm:text-sm font-medium flex items-center justify-center cursor-pointer transition">Family</button>
+        <button onclick="switchModalTab('certainty')" data-mtab="certainty" class="mtab-btn relative h-11 text-xs sm:text-sm font-medium flex items-center justify-center cursor-pointer transition">Certainty</button>
+        <button onclick="switchModalTab('records')" data-mtab="records" class="mtab-btn relative h-11 text-xs sm:text-sm font-medium flex items-center justify-center cursor-pointer transition">Records</button>
+      </div>
+
+      <!-- Scrollable Content -->
+      <div id="modal-body" class="p-4 sm:p-5 overflow-y-auto flex-1 text-sm"></div>
+
+      <!-- Sticky 1-Level Up/Down Tree Navigation -->
+      <div id="modal-tree-nav" class="border-t border-[var(--border)] bg-[var(--card)] px-3 sm:px-4 py-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] shrink-0 flex items-end justify-between gap-2"></div>
+    </div>
+  </div>
+
+  <!-- PRIMARY DOCUMENT IMAGE LIGHTBOX -->
+  <div id="doc-lightbox" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-[60] flex items-center justify-center p-2 sm:p-6" style="background: rgba(0,0,0,0.78);" onclick="if(event.target===this) closeDocLightbox()">
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl w-full max-w-5xl max-h-[92vh] flex flex-col overflow-hidden md-elev-2">
+      <div class="px-4 py-3 border-b border-[var(--border)] flex items-center justify-between gap-3 shrink-0">
+        <div class="min-w-0">
+          <h3 id="doc-lb-title" class="text-sm sm:text-base font-medium text-[var(--foreground)] truncate"></h3>
+          <div id="doc-lb-ref" class="text-xs text-[var(--muted-foreground)] font-mono truncate"></div>
+        </div>
+        <button onclick="closeDocLightbox()" aria-label="Close document" class="w-9 h-9 rounded-full flex items-center justify-center text-[var(--foreground)] hover:bg-[var(--background)] cursor-pointer text-xl shrink-0">×</button>
+      </div>
+      <div class="overflow-auto p-3 sm:p-4 space-y-4 bg-[var(--background)]">
+        <div id="doc-lb-img-wrap" class="bg-white rounded-xl border border-[var(--border)] p-2 overflow-x-auto">
+          <img id="doc-lb-img" src="" alt="" class="w-full h-auto block" />
+          <div id="doc-lb-hint" class="text-[11px] text-[#5f6368] mt-1.5 px-1"></div>
+        </div>
+        <div id="doc-lb-trans" class="bg-[var(--card)] rounded-xl border border-[var(--border)] p-3.5 text-xs sm:text-sm space-y-1.5"></div>
+      </div>
+    </div>
+  </div>
+
+<script>
+// =========================================================================
+// SCUDAMORE & WHITTERN ARCHIVE DATA (5 GENERATIONS · 1840s–2006)
+// =========================================================================
+
+const BRANCH_META = {
+  "eva": {
+    "label": "Eva & Parents (1907–2006)",
+    "colorVar": "--chart-3",
+    "hex": "#e37400"
+  },
+  "scudamore": {
+    "label": "Scudamore — Downend & Chipping Sodbury",
+    "colorVar": "--chart-1",
+    "hex": "#1a73e8"
+  },
+  "haskins": {
+    "label": "Haskins — Highworth & Wiltshire (1871–1974)",
+    "colorVar": "--chart-6",
+    "hex": "#00796b"
+  },
+  "werrett": {
+    "label": "Werrett — Chipping Sodbury (c. 1844)",
+    "colorVar": "--chart-5",
+    "hex": "#8430ce"
+  },
+  "whittern": {
+    "label": "Whittern — Tetbury & Mesopotamia",
+    "colorVar": "--chart-2",
+    "hex": "#188038"
+  }
+};
+
+const DOC_SCANS = {};
+
+const PEOPLE = [
+  {
+    "id": "eva",
+    "name": "Eva (née Scudamore)",
+    "knownAs": "Eva",
+    "gen": 1,
+    "relation": "Archive Root",
+    "branch": "eva",
+    "certainty": "Certain",
+    "dates": "b. 1942, Sodbury, Gloucestershire",
+    "occupation": "Keeper of the Scudamore & Whittern family memories · Awarded BEM (2017)",
+    "summary": "Born in 1942 in the Sodbury district of Gloucestershire to Godfrey William Richard Scudamore and Josephine Elizabeth “Squiff” Whittern of The Old Mill, Hambrook; sister of Nicholas Scudamore (b. 1944).",
+    "parents": [
+      "godfrey-scudamore",
+      "josephine-whittern"
+    ],
+    "spouses": [],
+    "siblingsText": [
+      "Nicholas Scudamore (b. 1944, Sodbury, Gloucestershire)"
+    ],
+    "childrenText": [],
+    "vitals": {
+      "born": "1942, Sodbury registration district, Gloucestershire",
+      "parents": "Godfrey William Richard Scudamore (1907–1964) & Josephine Elizabeth “Squiff” Whittern (1909–2006)",
+      "siblings": "Nicholas Scudamore (b. 1944)",
+      "childhoodHome": "The Old Mill, Hambrook (near Downend, Bristol)",
+      "honours": "British Empire Medal (BEM), 2017"
+    },
+    "story": [
+      "Born in 1942 in South Gloucestershire to <a href=\"#person:godfrey-scudamore\" onclick=\"openPerson('godfrey-scudamore');return false;\">Godfrey William Richard Scudamore</a> and <a href=\"#person:josephine-whittern\" onclick=\"openPerson('josephine-whittern');return false;\">Josephine Elizabeth “Squiff” Whittern</a>, Eva grew up in the countryside just north-east of Bristol — surrounded by her Scudamore uncles’ market gardens at Mangotsfield and Bromley Farm, Downend.",
+      "This starter archive was launched from Eva’s December 2026 family notes — turning a handful of dates, nicknames, and family stories into a living map spanning Downend, Hambrook, Chipping Sodbury, Frampton Cotterell, Tetbury, Highworth, and even the Norman village of <strong>Upton Scudamore</strong> in Wiltshire."
+    ],
+    "certaintyNotes": [
+      "<strong>Direct family details:</strong> Confirmed directly by Eva and corroborated by GRO birth registration (Sodbury, 1942) and local Downend/Bromley Heath family accounts."
+    ],
+    "records": [
+      {
+        "type": "Family Record",
+        "date": "Dec 2026",
+        "source": "Direct Family Notes",
+        "ref": "Eva’s Scudamore & Whittern memories",
+        "text": "Starter oral history notes provided by Eva covering her parents Godfrey William Richard Scudamore and Josephine Elizabeth “Squiff” Whittern, William Whittern’s WWI service in Mesopotamia, and the Scudamore Norman tradition."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "godfrey-scudamore",
+    "name": "Godfrey William Richard Scudamore",
+    "knownAs": "Godfrey",
+    "gen": 2,
+    "relation": "Father",
+    "branch": "scudamore",
+    "certainty": "Certain",
+    "dates": "21 Apr 1907 – 28 Nov 1964",
+    "occupation": "Market Gardener (Own Account) — Mangotsfield, Hambrook & Downend",
+    "summary": "Born 21 April 1907 in the Keynsham district (Downend / Mangotsfield), sixth of eight children of tailor Albert William Scudamore and Edith Clara Haskins. Worked as a Market Gardener at The Laurels, Mangotsfield, married Josephine Elizabeth “Squiff” Whittern in 1941, lived at The Old Mill, Hambrook, and died 28 November 1964 in Gloucester aged 57.",
+    "parents": [
+      "albert-scudamore",
+      "edith-haskins"
+    ],
+    "spouses": [
+      "josephine-whittern"
+    ],
+    "siblingsText": [
+      "Norman Raleigh Werrett Scudamore (28 Sep 1896 – 10 Feb 1978) — Master Tailor; WWI Corporal #703880, 23rd Bn London Regt",
+      "Amy Edith Mary Scudamore (Q2 1898 – Q3 1898) — died in infancy",
+      "Coral Winifred Hannah Scudamore (30 May 1899 – Jun 1986) — m. Roland Lacey (21 Apr 1928)",
+      "Alexander Claud William “Alex” Scudamore (5 Apr 1901 – Apr 1970) — Violinist, poet & keeper of 125 annotated family photos",
+      "Rollo William Ethelbert Scudamore (9 Aug 1903 – 13 Dec 1973) — Timber Merchant / Sawmill at Cleeve Hill, Downend; m. Dora Mathlin (1939)",
+      "William Cuthella “Curly” Scudamore (9 Feb 1909 – 1 Nov 2001) — Market Gardener at Bromley Farm; m. Marion J. Gowing (1944)",
+      "John William Adrian Scudamore (29 Sep 1911 – 12 Apr 2008) — Market Gardener at Bromley Farm; m. Beryl J. Hawkins (1945)"
+    ],
+    "childrenText": [
+      "Eva Scudamore (b. 1942, Sodbury)",
+      "Nicholas Scudamore (b. 1944, Sodbury)"
+    ],
+    "vitals": {
+      "born": "21 April 1907, Keynsham registration district (Downend / Mangotsfield)",
+      "groBirth": "GRO Q2 1907, Keynsham, Vol 5c, p. 534 (mmn Haskins)",
+      "married": "Q3 (Jul–Sep) 1941, Kingswood, Gloucestershire (Vol 6a, p. 805) to Josephine E. Whittern",
+      "died": "28 November 1964, Gloucester, Gloucestershire (aged 57)",
+      "residence1939": "No. 2 & 3 The Laurels, Dial Lane, Mangotsfield",
+      "residence1940s": "The Old Mill, Hambrook (near Downend, Bristol)"
+    },
+    "story": [
+      "<strong>Godfrey William Richard Scudamore</strong> was born on <strong>21 April 1907</strong> in the Keynsham registration district (covering Downend and Mangotsfield, on the north-eastern edge of Bristol) — the sixth of eight children born to Chipping Sodbury tailor <a href=\"#person:albert-scudamore\" onclick=\"openPerson('albert-scudamore');return false;\">Albert William Scudamore</a> and <a href=\"#person:edith-haskins\" onclick=\"openPerson('edith-haskins');return false;\">Edith Clara Haskins</a>.",
+      "He grew up in a remarkable, close-knit household of six brothers and a sister, with unforgettable names: <em>Norman Raleigh Werrett</em>, <em>Coral Winifred Hannah</em>, <em>Alexander Claud William</em>, <em>Rollo William Ethelbert</em>, <em>Godfrey William Richard</em>, <em>William Cuthella (“Curly”)</em>, and <em>John William Adrian</em>. In the <strong>1939 Register</strong>, Godfrey — recorded as <em>“Richard G W (Godfrey W R) Scudamore, b. 21 Apr 1907, Market Gardener Own Account”</em> — was living with his widowed mother and five brothers at <strong>No. 2 &amp; 3 The Laurels, Dial Lane, Mangotsfield</strong> (earlier called <em>Fir Shade</em>), where the brothers launched their market garden.",
+      "In the summer of <strong>1941</strong> (Q3, Kingswood), Godfrey married <a href=\"#person:josephine-whittern\" onclick=\"openPerson('josephine-whittern');return false;\">Josephine Elizabeth “Squiff” Whittern</a>, and the couple settled at <strong>The Old Mill, Hambrook</strong> — less than three miles from Downend and from <strong>Bromley Farm</strong>, which his younger brothers Curly and Adrian took over in 1944 and ran as a beloved local market garden for over fifty years.",
+      "Godfrey died on <strong>28 November 1964</strong> in Gloucester, aged 57 — solving the family date puzzle from Eva’s note (<em>“28 Nov 1907?”</em>), where the November anniversary of his passing had blended with his 1907 birth year. A treasured 1936 group photograph of Godfrey standing alongside his mother and brothers survives in the 125-photo collection annotated by his brother Alex. <a href='https://lynnswaffles.com/2021/08/30/alexander-scudamore%F0%9F%8E%BBand-family%F0%9F%8C%BB-alexs-old-photos-pt-4/' target='_blank' rel='noopener' class='cite-link'>[Alex Scudamore Photo Archive ↗]</a>"
+    ],
+    "certaintyNotes": [
+      "<strong>100% Certain:</strong> Confirmed across GRO Birth Index (Q2 1907 Keynsham 5c/534, mmn Haskins), 1939 Register (No. 2 &amp; 3 The Laurels, Dial Lane, Mangotsfield — exact DOB 21 Apr 1907), FreeBMD Marriage Index (Q3 1941 Kingswood 6a/805 to Josephine E. Whittern), and death record (28 Nov 1964, Gloucester)."
+    ],
+    "records": [
+      {
+        "type": "GRO Birth Index",
+        "date": "Q2 1907 (b. 21 Apr 1907)",
+        "source": "General Register Office",
+        "ref": "Keynsham, Vol 5c, p. 534",
+        "text": "SCUDAMORE, GODFREY WILLIAM RICHARD — Mother’s maiden surname: HASKINS."
+      },
+      {
+        "type": "1939 Register",
+        "date": "29 September 1939",
+        "source": "National Registration",
+        "ref": "No. 2 & 3 The Laurels, Dial Lane, Mangotsfield (Sched. 341/3)",
+        "text": "Richard G W (Godfrey W R) Scudamore, b. 21 Apr 1907, Male, Market Gardener Own Account, Single — living with widowed mother Edith C. Scudamore and brothers Norman, Alex, Rollo, Curly, and Adrian."
+      },
+      {
+        "type": "FreeBMD Marriage Index",
+        "date": "Q3 (Jul–Sep) 1941",
+        "source": "FreeBMD / GRO",
+        "ref": "Kingswood, Vol 6a, p. 805",
+        "text": "Scudamore, Godfrey W R — Spouse: Whittern (Josephine E Whittern, Vol 6a, p. 805)."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "josephine-whittern",
+    "name": "Josephine Elizabeth “Squiff” Scudamore (née Whittern)",
+    "knownAs": "Squiff",
+    "gen": 2,
+    "relation": "Mother",
+    "branch": "whittern",
+    "certainty": "Certain",
+    "dates": "20 Nov 1909 – 7 Nov 2006",
+    "occupation": "Daughter of WWI Mesopotamia groom William Whittern; lived to age 96",
+    "summary": "Affectionately known as “Squiff”; born 20 November 1909 in the Keynsham registration district (the same district as Godfrey!), daughter of William Whittern (whose family came from Tetbury) and a widowed mother. Married Godfrey William Richard Scudamore in 1941, lived at The Old Mill, Hambrook, and died in Bristol on 7 November 2006 aged 96.",
+    "parents": [
+      "william-whittern",
+      "whittern-mother"
+    ],
+    "spouses": [
+      "godfrey-scudamore"
+    ],
+    "siblingsText": [
+      "Older half-brothers from her mother’s first marriage (one traced by cousin David as crew on a ship out of China)"
+    ],
+    "childrenText": [
+      "Eva Scudamore (b. 1942, Sodbury)",
+      "Nicholas Scudamore (b. 1944, Sodbury)"
+    ],
+    "vitals": {
+      "born": "20 November 1909, Keynsham registration district",
+      "groBirth": "FreeBMD Q4 1909, Keynsham, Vol 5c, p. 484 (Josephine E Whittern)",
+      "married": "Q3 (Jul–Sep) 1941, Kingswood, Gloucestershire (Vol 6a, p. 805) to Godfrey W. R. Scudamore",
+      "died": "7 November 2006, Bristol (aged 96, 13 days shy of 97)",
+      "nickname": "“Squiff”"
+    },
+    "story": [
+      "<strong>Josephine Elizabeth Whittern</strong> — always affectionately known in the family as <strong>“Squiff”</strong> — was born on <strong>20 November 1909</strong>, registered in the <strong>Keynsham</strong> district (FreeBMD Q4 1909, Vol 5c, p. 484) — the exact same registration district where her future husband <a href=\"#person:godfrey-scudamore\" onclick=\"openPerson('godfrey-scudamore');return false;\">Godfrey Scudamore</a> had been born two years earlier.",
+      "Her father <a href=\"#person:william-whittern\" onclick=\"openPerson('william-whittern');return false;\">William Whittern</a> came from a Gloucestershire family rooted in <strong>Tetbury</strong> and served in the First World War as a groom tending horses in <strong>Mesopotamia</strong>. Her mother had been married before — a widow with older sons whom the family met later in life (including one who worked on a boat out of China and famously drank Ann’s bottle of cooking brandy in the wardrobe!).",
+      "Josephine married Godfrey in the summer of <strong>1941</strong> (Kingswood) and raised Eva and Nicholas at <strong>The Old Mill, Hambrook</strong>. She outlived Godfrey by more than four decades, dying in Bristol on <strong>7 November 2006</strong> just thirteen days before her 97th birthday."
+    ],
+    "certaintyNotes": [
+      "<strong>100% Certain (vital dates & marriage):</strong> FreeBMD Birth Index (Q4 1909 Keynsham 5c/484, <em>Josephine E Whittern</em>), FreeBMD Marriage Index (Q3 1941 Kingswood 6a/805), and death record (7 Nov 2006, Bristol, DOB 20 Nov 1909).",
+      "<strong>Next £3 GRO PDF target:</strong> Ordering <code>Keynsham Q4 1909, Vol 5c, p. 484</code> will immediately reveal her mother’s full name (maiden and widowed surname) and William Whittern’s exact address and occupation in November 1909."
+    ],
+    "records": [
+      {
+        "type": "FreeBMD Birth Index",
+        "date": "Q4 (Oct–Dec) 1909",
+        "source": "FreeBMD / GRO",
+        "ref": "Keynsham, Vol 5c, p. 484",
+        "text": "Whittern, Josephine E — Keynsham registration district (matches exact family DOB 20 November 1909)."
+      },
+      {
+        "type": "FreeBMD Marriage Index",
+        "date": "Q3 (Jul–Sep) 1941",
+        "source": "FreeBMD / GRO",
+        "ref": "Kingswood, Vol 6a, p. 805",
+        "text": "Whittern, Josephine E — Spouse: Scudamore (Godfrey W R Scudamore, Vol 6a, p. 805)."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "albert-scudamore",
+    "name": "Albert William Scudamore",
+    "knownAs": "Albert William",
+    "gen": 3,
+    "relation": "Paternal Grandfather",
+    "branch": "scudamore",
+    "certainty": "Certain",
+    "dates": "Apr 1870 – Aug 1928",
+    "occupation": "Tailor — Chipping Sodbury, Gloucester, Bristol & Mangotsfield",
+    "summary": "Born Q2 1870 at Chipping Sodbury, fifth child of William Scudamore and Hannah Werrett (Generation 7 in the Frampton Cotterell Scudamore One-Name Study). A Tailor by trade; married Edith Clara Haskins in Highworth, Wiltshire in 1895; raised seven surviving children across Chipping Sodbury, Fishponds, and Mangotsfield; buried 13 August 1928 at St Mary’s, Yate.",
+    "parents": [
+      "william-scudamore",
+      "hannah-werrett"
+    ],
+    "spouses": [
+      "edith-haskins"
+    ],
+    "siblingsText": [
+      "Herbert William Scudamore",
+      "Sidney Richard William Scudamore",
+      "Ada Mary Scudamore",
+      "Frank Scudamore",
+      "Amy Hannah Scudamore",
+      "William Scudamore",
+      "William Daniel Scudamore"
+    ],
+    "childrenText": [
+      "Norman Raleigh Werrett Scudamore (1896–1978)",
+      "Amy Edith Mary Scudamore (1898–1898)",
+      "Coral Winifred Hannah Scudamore (1899–1986)",
+      "Alexander Claud William “Alex” Scudamore (1901–1970)",
+      "Rollo William Ethelbert Scudamore (1903–1973)",
+      "Godfrey William Richard Scudamore (1907–1964)",
+      "William Cuthella “Curly” Scudamore (1909–2001)",
+      "John William Adrian Scudamore (1911–2008)"
+    ],
+    "vitals": {
+      "born": "April 1870, Chipping Sodbury, Gloucestershire",
+      "groBirth": "GRO Q2 1870, Chipping Sodbury, Vol 6a, p. 176 (mmn Werrett)",
+      "married": "Q4 (Oct–Dec) 1895, Highworth, Wiltshire (Vol 5a, p. 40) to Edith Clara Haskins",
+      "died": "August 1928, Keynsham registration district (aged 58)",
+      "buried": "13 August 1928, St Mary’s Church, Yate, Gloucestershire",
+      "occupation": "Tailor"
+    },
+    "story": [
+      "<strong>Albert William Scudamore</strong> was born in April 1870 at <strong>Chipping Sodbury</strong>, Gloucestershire — the fifth child of <a href=\"#person:william-scudamore\" onclick=\"openPerson('william-scudamore');return false;\">William Scudamore</a> and <a href=\"#person:hannah-werrett\" onclick=\"openPerson('hannah-werrett');return false;\">Hannah Werrett</a>. He is catalogued as <strong>Generation 7</strong> in Linda Moffatt &amp; Warren Skidmore’s <em>Skidmore and Scudamore Families of Frampton Cotterell</em> One-Name Study. <a href='http://www.skidmorefamilyhistory.com/THE%20SKIDMORE%20(SCUDAMORE)%20FAMILY%20OF%20FRAMPTON%20COTTERELL%202014.02%2001.pdf' target='_blank' rel='noopener' class='cite-link'>[One-Name Study ↗]</a>",
+      "Trained as a <strong>Tailor</strong> (a craft he later passed on to his eldest son Norman, a Master Tailor), Albert was living in Chipping Sodbury in 1871, and in Gloucester / Bristol by 1891. In the autumn of <strong>1895</strong> (Q4, Highworth, Wiltshire), aged 25, he married <a href=\"#person:edith-haskins\" onclick=\"openPerson('edith-haskins');return false;\">Edith Clara Haskins</a>.",
+      "Their first two children were born in Chipping Sodbury (1896–1898), followed by three in Bristol / Fishponds (1899–1903), before the family settled in <strong>Mangotsfield / Downend</strong> (Keynsham district), where Godfrey (1907), Curly (1909), and Adrian (1911) were born. Albert died in August 1928 aged 58 and was buried on <strong>13 August 1928</strong> at <strong>St Mary’s Church, Yate</strong>. A studio portrait of Albert at age 21 survives in Uncle Alex’s photograph collection."
+    ],
+    "certaintyNotes": [
+      "<strong>100% Certain:</strong> Confirmed by GRO Birth Index (Q2 1870 Chipping Sodbury 6a/176, mmn Werrett), FreeBMD Marriage Index (Q4 1895 Highworth 5a/40 to Edith Clara Haskins), 1871–1911 Censuses, Yate St Mary burial (13 Aug 1928), and the Skidmore/Scudamore One-Name Study."
+    ],
+    "records": [
+      {
+        "type": "GRO Birth Index",
+        "date": "Q2 1870",
+        "source": "General Register Office",
+        "ref": "Chipping Sodbury, Vol 6a, p. 176",
+        "text": "SCUDAMORE, ALBERT WILLIAM — Mother’s maiden surname: WERRETT."
+      },
+      {
+        "type": "FreeBMD Marriage Index",
+        "date": "Q4 (Oct–Dec) 1895",
+        "source": "FreeBMD / GRO",
+        "ref": "Highworth, Wiltshire, Vol 5a, p. 40",
+        "text": "Scudamore, Albert William & Haskins, Edith Clara."
+      },
+      {
+        "type": "Parish Burial",
+        "date": "13 August 1928",
+        "source": "St Mary’s Church, Yate",
+        "ref": "Keynsham death reg. Aug 1928",
+        "text": "Albert William Scudamore, buried 13 August 1928 at St Mary’s, Yate, Gloucestershire."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "edith-haskins",
+    "name": "Edith Clara Scudamore (née Haskins)",
+    "knownAs": "Edith Clara",
+    "gen": 3,
+    "relation": "Paternal Grandmother",
+    "branch": "haskins",
+    "certainty": "Certain",
+    "dates": "24 Dec 1871 – 1974",
+    "occupation": "Matriarch of The Laurels, Mangotsfield; lived to age 102",
+    "summary": "Born 24 December 1871; married Chipping Sodbury tailor Albert William Scudamore in Highworth, Wiltshire in Q4 1895 (FreeBMD Vol 5a, p. 40). Mother of eight children; widowed in 1928; headed the Scudamore household at No. 2 & 3 The Laurels, Dial Lane, Mangotsfield in 1939; lived an extraordinary 102 years (died 1974).",
+    "parents": [],
+    "spouses": [
+      "albert-scudamore"
+    ],
+    "siblingsText": [],
+    "childrenText": [
+      "Norman (1896), Amy (1898), Coral (1899), Alex (1901), Rollo (1903), Godfrey (1907), Curly (1909), Adrian (1911)"
+    ],
+    "vitals": {
+      "born": "24 December 1871 (1939 Register)",
+      "married": "Q4 (Oct–Dec) 1895, Highworth, Wiltshire (Vol 5a, p. 40) to Albert William Scudamore",
+      "died": "1974 (aged 102)",
+      "residence1939": "No. 2 & 3 The Laurels, Dial Lane, Mangotsfield"
+    },
+    "story": [
+      "<strong>Edith Clara Haskins</strong> was born on Christmas Eve — <strong>24 December 1871</strong> — and lived to see more than a full century of British history, passing away in <strong>1974 aged 102</strong>.",
+      "In Q4 1895 she married <a href=\"#person:albert-scudamore\" onclick=\"openPerson('albert-scudamore');return false;\">Albert William Scudamore</a> in <strong>Highworth, Wiltshire</strong> (FreeBMD Vol 5a, p. 40, where her surname is clearly recorded as <strong>Haskins</strong>). After raising eight children across Chipping Sodbury, Fishponds, and Mangotsfield and losing Albert in 1928, Edith remained the anchor of the family home at <strong>No. 2 &amp; 3 The Laurels, Dial Lane, Mangotsfield</strong>, where six of her sons still lived alongside her in September 1939.",
+      "<strong>Open research clue:</strong> Researcher Lynn (who studied Uncle Alex’s 125-photo archive) noted that Edith’s exact parentage — tentatively linked to a <em>Thomas and Frances Hoskins/Haskins</em> — and the identity of a mystery relative named <em>“Cicley”</em> in Alex’s album remain to be locked in. Ordering the <strong>1895 Highworth marriage certificate</strong> (<code>Vol 5a, p. 40</code>) will name Edith’s father and his trade in one shot!"
+    ],
+    "certaintyNotes": [
+      "<strong>100% Certain (marriage, DOB & children):</strong> FreeBMD Marriage Index (Q4 1895 Highworth 5a/40, <em>Edith Clara Haskins</em>), 1939 Register (DOB 24 Dec 1871 at No. 2 &amp; 3 The Laurels, Mangotsfield), and mother’s maiden name <em>Haskins</em> on all eight children’s GRO birth entries.",
+      "<strong>Parents open:</strong> Highworth Q4 1895 marriage certificate (<code>5a/40</code>) is the cleanest next step to confirm her father."
+    ],
+    "records": [
+      {
+        "type": "FreeBMD Marriage Index",
+        "date": "Q4 (Oct–Dec) 1895",
+        "source": "FreeBMD / GRO",
+        "ref": "Highworth, Wiltshire, Vol 5a, p. 40",
+        "text": "Haskins, Edith Clara & Scudamore, Albert William."
+      },
+      {
+        "type": "1939 Register",
+        "date": "29 September 1939",
+        "source": "National Registration",
+        "ref": "No. 2 & 3 The Laurels, Dial Lane, Mangotsfield (Sched. 341/1)",
+        "text": "Clara E (Edith C) Scudamore, b. 24 Dec 1871, Female, Unpaid Domestic Duties, Widowed."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "william-whittern",
+    "name": "William Whittern",
+    "knownAs": "William Whittern",
+    "gen": 3,
+    "relation": "Maternal Grandfather",
+    "branch": "whittern",
+    "certainty": "Very likely",
+    "dates": "fl. 1898–1918 · Tetbury & Keynsham",
+    "occupation": "First World War Groom in Mesopotamia (“War horse stuff”)",
+    "summary": "Father of Josephine Elizabeth “Squiff” Whittern (b. 20 Nov 1909, Keynsham). Remembered by Eva as coming from a Tetbury, Gloucestershire family and serving as a groom in Mesopotamia during the First World War (“War horse stuff”). Married a widow with older sons.",
+    "parents": [],
+    "spouses": [
+      "whittern-mother"
+    ],
+    "siblingsText": [],
+    "childrenText": [
+      "Josephine Elizabeth “Squiff” Whittern (20 Nov 1909 – 7 Nov 2006)"
+    ],
+    "vitals": {
+      "familyOrigins": "Tetbury, Gloucestershire (historic Whittern heartland alongside Hawkesbury)",
+      "warService": "First World War — Groom in Mesopotamia (Remounts / Army Service Corps / Artillery)",
+      "daughterBorn": "20 November 1909, Keynsham registration district",
+      "candidateMarriages": "Chipping Sodbury Q4 1898 (6a/393, Ann Sprackman) or Q4 1909 (6a/485, Bertha Annie Newitt)"
+    },
+    "story": [
+      "<strong>William Whittern</strong> was the father of <a href=\"#person:josephine-whittern\" onclick=\"openPerson('josephine-whittern');return false;\">Josephine Elizabeth “Squiff” Whittern</a> (born 20 November 1909 in Keynsham). Eva remembers two vivid facts about him: his family came from the Cotswold market town of <strong>Tetbury, Gloucestershire</strong>, and during the <strong>First World War</strong> he served as a <strong>groom in Mesopotamia</strong> — <em>“War horse stuff”</em>, tending the horses and mules that were the lifeblood of the British supply and artillery columns along the Tigris and Euphrates.",
+      "The rare Gloucestershire surname <strong>Whittern</strong> is tightly concentrated around <strong>Tetbury</strong> and neighbouring <strong>Hawkesbury</strong> (in Chipping Sodbury district, just ten miles away). FreeBMD reveals two prime Gloucestershire marriage candidates for William Whittern in Chipping Sodbury: <strong>Q4 1898</strong> to <em>Ann Sprackman</em> (<code>Vol 6a, p. 393</code>) and <strong>Q4 1909</strong> to <em>Bertha Annie Newitt</em> (<code>Vol 6a, p. 485</code> — the exact same quarter Squiff was born!).",
+      "<strong>Next step:</strong> Checking Squiff’s 1909 GRO birth entry (<code>Keynsham Q4 1909, Vol 5c, p. 484</code>) or the <strong>1911 Census</strong> for Josephine Whittern (aged 1) will immediately lock William’s exact birth year, birthplace, and wife’s name — opening the door to his WWI Medal Index Card and service record."
+    ],
+    "certaintyNotes": [
+      "<strong>Very likely:</strong> Confirmed directly by Eva’s family memory and aligned with Josephine E. Whittern’s Keynsham Q4 1909 birth registration (<code>5c/484</code>) and Gloucestershire Whittern records.",
+      "<strong>Next target:</strong> 1911 Census household and/or GRO birth PDF <code>Keynsham Q4 1909, 5c/484</code>."
+    ],
+    "records": [
+      {
+        "type": "Family Memory",
+        "date": "Dec 2026",
+        "source": "Eva (née Scudamore)",
+        "ref": "Direct oral history",
+        "text": "“Her father was William Whittern (he was a groom in the First World war in Mesopotamia. War horse stuff) family were from Tetbury.”"
+      },
+      {
+        "type": "FreeBMD Marriage Leads",
+        "date": "1898 / 1909",
+        "source": "FreeBMD / GRO",
+        "ref": "Chipping Sodbury 6a/393 (1898) · 6a/485 (1909)",
+        "text": "Two Chipping Sodbury marriages for William Whittern: Q4 1898 to Ann Sprackman (6a/393) and Q4 1909 to Bertha Annie Newitt (6a/485)."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "whittern-mother",
+    "name": "Mrs. Whittern (widow, née ?)",
+    "knownAs": "Squiff’s Mother",
+    "gen": 3,
+    "relation": "Maternal Grandmother",
+    "branch": "whittern",
+    "certainty": "Lead",
+    "dates": "fl. 1909",
+    "occupation": "Widow before marrying William Whittern; mother of Squiff and older half-brothers",
+    "summary": "Mother of Josephine Elizabeth “Squiff” Whittern (b. 20 Nov 1909). Remembered by Eva as having been widowed before marrying William Whittern; the family later met her older sons — including one traced by cousin David as crew on a boat out of China who drank Ann’s bottle of cooking brandy in the wardrobe!",
+    "parents": [],
+    "spouses": [
+      "william-whittern"
+    ],
+    "siblingsText": [],
+    "childrenText": [
+      "Older sons from her first marriage (one served as crew on a ship out of China)",
+      "Josephine Elizabeth “Squiff” Whittern (20 Nov 1909 – 7 Nov 2006)"
+    ],
+    "vitals": {
+      "statusBeforeMarriage": "Widow (married before marrying William Whittern)",
+      "candidateNames": "Ann Sprackman (m. Q4 1898, Chipping Sodbury 6a/393) or Bertha Annie Newitt (m. Q4 1909, Chipping Sodbury 6a/485)",
+      "unlockRecord": "Josephine E. Whittern GRO birth PDF — Keynsham Q4 1909, Vol 5c, p. 484"
+    },
+    "story": [
+      "Although her exact first name and maiden surname await confirmation from Squiff’s 1909 birth certificate, Eva preserved a wonderful, vivid family story about her maternal grandmother: <em>she had been married before and widowed</em> before marrying <a href=\"#person:william-whittern\" onclick=\"openPerson('william-whittern');return false;\">William Whittern</a>.",
+      "Years later, the family reconnected with her older sons from that first marriage. Cousin David traced one of those half-brothers as <strong>crew on a boat sailing out of China</strong> (where he also worked) — and when he visited, he left an indelible family legend by <strong>drinking Ann’s bottle of cooking brandy hidden in the wardrobe</strong>, much to her disgust!",
+      "<strong>How to unlock her name immediately:</strong> A single £3 GRO PDF of Josephine E. Whittern’s birth (<code>Keynsham Q4 1909, Vol 5c, p. 484</code>) prints the mother’s full name, her previous married surname (as a widow), and her maiden surname — unlocking both her first marriage and the seafaring half-brothers in one go."
+    ],
+    "certaintyNotes": [
+      "<strong>Lead (name pending):</strong> Existence and widowhood confirmed directly by Eva’s family history; exact name awaits 1911 Census or GRO birth PDF <code>Keynsham Q4 1909, 5c/484</code>."
+    ],
+    "records": [
+      {
+        "type": "Family Memory",
+        "date": "Dec 2026",
+        "source": "Eva (née Scudamore)",
+        "ref": "Direct oral history",
+        "text": "“Her mother was married before, a widow and they met her sons later, cousin David traced one as crew on a boat out of China and I think he worked there. He drank Ann’s bottle of cooking brandy in the wardrobe, much to her disgust!”"
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "william-scudamore",
+    "name": "William Scudamore",
+    "knownAs": "William Scudamore",
+    "gen": 4,
+    "relation": "Paternal Great-Grandfather",
+    "branch": "scudamore",
+    "certainty": "Certain",
+    "dates": "fl. 1850s–1880s · Frampton Cotterell & Chipping Sodbury",
+    "occupation": "Frampton Cotterell & Chipping Sodbury Scudamore clan (FCL [91])",
+    "summary": "Catalogued as FCL [91] in the Skidmore/Scudamore One-Name Study of Frampton Cotterell. After his first wife Eliza died in Q4 1862, he married Hannah Werrett in Q3 1863 at Chipping Sodbury and raised eight children including tailor Albert William Scudamore (1870–1928).",
+    "parents": [],
+    "spouses": [
+      "hannah-werrett"
+    ],
+    "siblingsText": [],
+    "childrenText": [
+      "Herbert William Scudamore",
+      "Sidney Richard William Scudamore",
+      "Ada Mary Scudamore",
+      "Frank Scudamore",
+      "Albert William Scudamore (Apr 1870 – Aug 1928)",
+      "Amy Hannah Scudamore",
+      "William Scudamore",
+      "William Daniel Scudamore"
+    ],
+    "vitals": {
+      "firstMarriage": "Eliza (died Q4 1862)",
+      "secondMarriage": "Q3 (Jul–Sep) 1863, Chipping Sodbury (Vol 6a, p. 337) to Hannah Werrett",
+      "oneNameStudyRef": "FCL [91] — Skidmore & Scudamore Families of Frampton Cotterell",
+      "heritage": "Frampton Cotterell (1680s+) · Westerleigh (15th c.) · Upton Scudamore, Wilts (1086 Domesday Book)"
+    },
+    "story": [
+      "<strong>William Scudamore</strong> (catalogued as <strong>FCL [91]</strong> in Linda Moffatt &amp; Warren Skidmore’s published One-Name Study of Frampton Cotterell) lived and worked across <strong>Frampton Cotterell</strong> and <strong>Chipping Sodbury</strong> in South Gloucestershire. After the death of his first wife Eliza in Q4 1862, he married <a href=\"#person:hannah-werrett\" onclick=\"openPerson('hannah-werrett');return false;\">Hannah Werrett</a> of Chipping Sodbury in <strong>Q3 1863</strong> (FreeBMD Vol 6a, p. 337), and they raised eight children including <a href=\"#person:albert-scudamore\" onclick=\"openPerson('albert-scudamore');return false;\">Albert William Scudamore</a> (1870). <a href='http://www.skidmorefamilyhistory.com/THE%20SKIDMORE%20(SCUDAMORE)%20FAMILY%20OF%20FRAMPTON%20COTTERELL%202014.02%2001.pdf' target='_blank' rel='noopener' class='cite-link'>[Frampton Cotterell Study ↗]</a>",
+      "<strong>Why the name shifts between Skidmore &amp; Scudamore:</strong> At St Peter’s Church, Frampton Cotterell, the clergy customarily wrote the surname as <strong>Scudamore</strong> in every baptism, marriage, and burial right up to mid-1841, while neighbouring parishes wrote <strong>Skidmore</strong> — they are the exact same South Gloucestershire family of feltmakers, hatters, and tailors, documented in Frampton Cotterell from the 1680s–1690s and next door in <strong>Westerleigh</strong> from the 15th century.",
+      "<strong>Answering Eva’s “William the Conqueror” question:</strong> Warren Skidmore’s lifetime One-Name Study traces the Westerleigh and Frampton Cotterell Scudamores back as younger sons coming out of <strong>Upton Scudamore, Wiltshire</strong> — held in the <strong>1086 Domesday Book</strong> under William the Conqueror by <strong>Ralph</strong> (whose elder son <em>Reginald de Scudamore</em> inherited Upton Scudamore, while his younger son <em>Walter</em> founded the grand Herefordshire line at Holme Lacy &amp; Kentchurch Court). In the 14th century, <strong>Peter de Escudemore</strong> of Upton Scudamore held lands right in <strong>Frampton Cotterell and Westerleigh</strong>! While parish-register gaps in the 1600s mean the exact father-to-son link across that century isn’t charter-proven yet, Eva’s family really does belong to the historic West Country Scudamore clan — which is why Uncle Alex even visited and photographed Upton Scudamore Church in August 1935. <a href='http://www.skidmorefamilyhistory.com/page33.html' target='_blank' rel='noopener' class='cite-link'>[Reginald de Scudamore Branches ↗]</a>"
+    ],
+    "certaintyNotes": [
+      "<strong>100% Certain (marriage & children):</strong> FreeBMD Marriage Index (Q3 1863 Chipping Sodbury 6a/337 to Hannah Werrett), GRO birth indexes for children (mmn Werrett), and the Frampton Cotterell Skidmore/Scudamore One-Name Study (<code>FCL [91]</code>).",
+      "<strong>Next target:</strong> Ordering the <strong>Q3 1863 Chipping Sodbury marriage certificate</strong> (<code>Vol 6a, p. 337</code>) will name William’s father and connect him directly into the earlier Frampton Cotterell generations."
+    ],
+    "records": [
+      {
+        "type": "FreeBMD Marriage Index",
+        "date": "Q3 (Jul–Sep) 1863",
+        "source": "FreeBMD / GRO",
+        "ref": "Chipping Sodbury, Vol 6a, p. 337",
+        "text": "SCUDAMORE, William & WERRETT, Hannah."
+      },
+      {
+        "type": "One-Name Study",
+        "date": "2014–2015",
+        "source": "Linda Moffatt & Warren Skidmore",
+        "ref": "Frampton Cotterell Scudamore/Skidmore Study (FCL [91])",
+        "text": "Documents William [91] Scudamore at Frampton Cotterell and Chipping Sodbury, his first wife Eliza (d. 1862Q4), his 1863 marriage to Hannah Werrett, and son Albert William7 Scudamore (b. 1870Q2)."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "hannah-werrett",
+    "name": "Hannah Scudamore (née Werrett)",
+    "knownAs": "Hannah Werrett",
+    "gen": 4,
+    "relation": "Paternal Great-Grandmother",
+    "branch": "werrett",
+    "certainty": "Certain",
+    "dates": "b. c. 1844, Chipping Sodbury",
+    "occupation": "Wife of William Scudamore; mother of Albert William Scudamore",
+    "summary": "Born about 1844 at Chipping Sodbury, Gloucestershire, daughter of Richard Werrett. Married widower William Scudamore in Q3 1863 at Chipping Sodbury (FreeBMD Vol 6a, p. 337); her maiden name “Werrett” was proudly carried forward as a middle name by her grandson Norman Raleigh Werrett Scudamore (1896–1978).",
+    "parents": [
+      "richard-werrett"
+    ],
+    "spouses": [
+      "william-scudamore"
+    ],
+    "siblingsText": [],
+    "childrenText": [
+      "Herbert William, Sidney Richard William, Ada Mary, Frank, Albert William (1870), Amy Hannah, William, and William Daniel Scudamore"
+    ],
+    "vitals": {
+      "born": "c. 1844, Chipping Sodbury, Gloucestershire",
+      "father": "Richard Werrett of Chipping Sodbury",
+      "married": "Q3 (Jul–Sep) 1863, Chipping Sodbury (Vol 6a, p. 337) to William Scudamore"
+    },
+    "story": [
+      "<strong>Hannah Werrett</strong> was born around <strong>1844</strong> in the historic Cotswold-edge market town of <strong>Chipping Sodbury</strong>, Gloucestershire, the daughter of <a href=\"#person:richard-werrett\" onclick=\"openPerson('richard-werrett');return false;\">Richard Werrett</a>.",
+      "In Q3 1863, aged about 19, she married <a href=\"#person:william-scudamore\" onclick=\"openPerson('william-scudamore');return false;\">William Scudamore</a> at Chipping Sodbury (FreeBMD Vol 6a, p. 337). Their fifth child <a href=\"#person:albert-scudamore\" onclick=\"openPerson('albert-scudamore');return false;\">Albert William Scudamore</a> (born April 1870) carried the family line to Downend — and Albert honoured his mother by giving his own eldest son the middle name <strong>Werrett</strong> (<em>Norman Raleigh Werrett Scudamore</em>, 1896–1978)."
+    ],
+    "certaintyNotes": [
+      "<strong>100% Certain:</strong> Confirmed by FreeBMD Marriage Index (Q3 1863 Chipping Sodbury 6a/337), GRO Birth Index for son Albert William (Q2 1870 Chipping Sodbury 6a/176, mmn Werrett), and the Frampton Cotterell Skidmore/Scudamore One-Name Study."
+    ],
+    "records": [
+      {
+        "type": "FreeBMD Marriage Index",
+        "date": "Q3 (Jul–Sep) 1863",
+        "source": "FreeBMD / GRO",
+        "ref": "Chipping Sodbury, Vol 6a, p. 337",
+        "text": "WERRETT, Hannah & SCUDAMORE, William."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "richard-werrett",
+    "name": "Richard Werrett",
+    "knownAs": "Richard Werrett",
+    "gen": 5,
+    "relation": "Paternal 2× Great-Grandfather",
+    "branch": "werrett",
+    "certainty": "Certain",
+    "dates": "fl. 1840s · Chipping Sodbury",
+    "occupation": "Father of Hannah Werrett (b. c. 1844, Chipping Sodbury)",
+    "summary": "Resident of Chipping Sodbury, Gloucestershire; father of Hannah Werrett (b. c. 1844), documented in the Skidmore/Scudamore One-Name Study.",
+    "parents": [],
+    "spouses": [],
+    "siblingsText": [],
+    "childrenText": [
+      "Hannah Werrett (b. c. 1844, Chipping Sodbury)"
+    ],
+    "vitals": {
+      "residence": "Chipping Sodbury, Gloucestershire",
+      "daughter": "Hannah Werrett (b. c. 1844, m. William Scudamore 1863)"
+    },
+    "story": [
+      "<strong>Richard Werrett</strong> of <strong>Chipping Sodbury</strong>, Gloucestershire, is documented in the Skidmore/Scudamore One-Name Study as the father of <a href=\"#person:hannah-werrett\" onclick=\"openPerson('hannah-werrett');return false;\">Hannah Werrett</a> (born c. 1844, Chipping Sodbury). Census research for Chipping Sodbury (1841–1861) will reveal his occupation, wife, and earlier South Gloucestershire Werrett roots."
+    ],
+    "certaintyNotes": [
+      "<strong>Certain (paternity):</strong> Documented in the Skidmore/Scudamore One-Name Study from Chipping Sodbury marriage and census records."
+    ],
+    "records": [
+      {
+        "type": "One-Name Study",
+        "date": "2014–2015",
+        "source": "Linda Moffatt — Frampton Cotterell Study",
+        "ref": "Entry for William [91] Scudamore",
+        "text": "“he married secondly Hannah Werrett (born about 1844 at Chipping Sodbury, daughter of Richard Werrett...”"
+      }
+    ],
+    "docScans": []
+  }
+];
+
+const PLACES = [
+  {
+    "id": "old-mill-hambrook",
+    "name": "The Old Mill, Hambrook",
+    "lat": 51.5096,
+    "lon": -2.5178,
+    "branch": "eva",
+    "dates": "1941–1960s",
+    "address": "Hambrook, South Gloucestershire (near Downend, Bristol)",
+    "people": [
+      "eva",
+      "godfrey-scudamore",
+      "josephine-whittern"
+    ],
+    "desc": "Family home of Godfrey William Richard Scudamore and Josephine Elizabeth “Squiff” Whittern after their 1941 marriage — less than 3 miles from Downend and Bromley Farm — where Eva (1942) and Nicholas (1944) grew up."
+  },
+  {
+    "id": "laurels-mangotsfield",
+    "name": "The Laurels, Dial Lane, Mangotsfield",
+    "lat": 51.491,
+    "lon": -2.495,
+    "branch": "scudamore",
+    "dates": "1911–1940s",
+    "address": "No. 2 & 3 The Laurels, Dial Lane, Mangotsfield / Downend, Bristol",
+    "people": [
+      "godfrey-scudamore",
+      "albert-scudamore",
+      "edith-haskins"
+    ],
+    "desc": "Large Scudamore family home (earlier called “Fir Shade”) recorded in the 1939 Register with widowed Edith Clara Scudamore (67) and six sons — Norman, Alex, Rollo, Godfrey, Curly, and Adrian — where the brothers launched their market garden."
+  },
+  {
+    "id": "bromley-farm-downend",
+    "name": "Bromley Farm (Bromley Heath), Downend",
+    "lat": 51.5015,
+    "lon": -2.5028,
+    "branch": "scudamore",
+    "dates": "1944–1990s+",
+    "address": "Bromley Heath, Downend, Bristol",
+    "people": [
+      "godfrey-scudamore",
+      "eva"
+    ],
+    "desc": "Historic farm (parts dating back to the 11th century) taken over in 1944 by Godfrey’s younger brothers William Cuthella (“Curly”) and John William Adrian Scudamore, who ran the beloved Scudamore Market Garden there for over 50 years."
+  },
+  {
+    "id": "st-mary-yate",
+    "name": "St Mary’s Church, Yate",
+    "lat": 51.5408,
+    "lon": -2.4163,
+    "branch": "scudamore",
+    "dates": "1928",
+    "address": "Church Road, Yate, South Gloucestershire",
+    "people": [
+      "albert-scudamore"
+    ],
+    "desc": "Parish church where Godfrey’s father, tailor Albert William Scudamore (1870–1928), was buried on 13 August 1928."
+  },
+  {
+    "id": "chipping-sodbury",
+    "name": "Chipping Sodbury",
+    "lat": 51.5378,
+    "lon": -2.3935,
+    "branch": "werrett",
+    "dates": "1844–1898",
+    "address": "Chipping Sodbury, South Gloucestershire",
+    "people": [
+      "william-scudamore",
+      "hannah-werrett",
+      "richard-werrett",
+      "albert-scudamore"
+    ],
+    "desc": "Historic market town where Hannah Werrett was born (c. 1844, daughter of Richard Werrett), where William Scudamore married Hannah in Q3 1863, and where Albert William Scudamore was born in April 1870."
+  },
+  {
+    "id": "frampton-cotterell",
+    "name": "St Peter’s, Frampton Cotterell",
+    "lat": 51.5416,
+    "lon": -2.4876,
+    "branch": "scudamore",
+    "dates": "1680s–1860s",
+    "address": "Frampton Cotterell, South Gloucestershire",
+    "people": [
+      "william-scudamore"
+    ],
+    "desc": "South Gloucestershire parish where the Scudamore / Skidmore clan of feltmakers, hatters, and tailors is documented from the 1680s–1690s (recorded as Scudamore at St Peter’s until 1841), home of William Scudamore (FCL [91])."
+  },
+  {
+    "id": "highworth-wiltshire",
+    "name": "Highworth, Wiltshire",
+    "lat": 51.6305,
+    "lon": -1.7115,
+    "branch": "haskins",
+    "dates": "1895",
+    "address": "Highworth, Wiltshire",
+    "people": [
+      "edith-haskins",
+      "albert-scudamore"
+    ],
+    "desc": "Wiltshire market town where Albert William Scudamore married Edith Clara Haskins in Q4 1895 (FreeBMD Vol 5a, p. 40)."
+  },
+  {
+    "id": "tetbury",
+    "name": "Tetbury, Gloucestershire",
+    "lat": 51.6366,
+    "lon": -2.1592,
+    "branch": "whittern",
+    "dates": "1800s–1910s",
+    "address": "Tetbury, Cotswolds, Gloucestershire",
+    "people": [
+      "william-whittern",
+      "josephine-whittern"
+    ],
+    "desc": "Cotswold market town remembered by Eva as the ancestral home of her maternal grandfather William Whittern’s family — right beside Hawkesbury in the historic heartland of the Whittern surname."
+  },
+  {
+    "id": "upton-scudamore",
+    "name": "Upton Scudamore, Wiltshire",
+    "lat": 51.2335,
+    "lon": -2.2015,
+    "branch": "scudamore",
+    "dates": "1086 & Aug 1935",
+    "address": "St Mary the Virgin Church, Upton Scudamore, Warminster, Wiltshire",
+    "people": [
+      "william-scudamore",
+      "godfrey-scudamore"
+    ],
+    "desc": "Ancient Norman manor held by Ralph in the 1086 Domesday Book under William the Conqueror — the medieval origin of the Scudamore name and probable root of the Westerleigh & Frampton Cotterell branch. Visited and photographed by Uncle Alex Scudamore in August 1935!"
+  }
+];
+
+const MIGRATIONS = [
+  {
+    "from": "upton-scudamore",
+    "to": "frampton-cotterell",
+    "branch": "scudamore",
+    "label": "Medieval Scudamore lands: Upton Scudamore (1086) → Westerleigh & Frampton Cotterell (14th–17th c.)"
+  },
+  {
+    "from": "frampton-cotterell",
+    "to": "chipping-sodbury",
+    "branch": "scudamore",
+    "label": "William Scudamore: Frampton Cotterell → Chipping Sodbury (m. Hannah Werrett 1863)"
+  },
+  {
+    "from": "chipping-sodbury",
+    "to": "laurels-mangotsfield",
+    "branch": "scudamore",
+    "label": "Albert William Scudamore: Chipping Sodbury (1870) → Mangotsfield & Downend (1907–1928)"
+  },
+  {
+    "from": "highworth-wiltshire",
+    "to": "laurels-mangotsfield",
+    "branch": "haskins",
+    "label": "Edith Clara Haskins: Highworth, Wilts (m. 1895) → Mangotsfield, Bristol"
+  },
+  {
+    "from": "tetbury",
+    "to": "old-mill-hambrook",
+    "branch": "whittern",
+    "label": "Whittern family: Tetbury → Keynsham (1909) & The Old Mill, Hambrook (1941)"
+  }
+];
+
+const ORAL_STORIES = [
+  {
+    "title": "“The Scudamores go back to William the Conqueror!” — Upton Scudamore (1086)",
+    "quote": "“The Scudamores go back to William the Conquerer! Though that was probably the wealthy ones not my family!”",
+    "teller": "Eva (née Scudamore)",
+    "verified": "Eva may have been selling her own branch short! Albert William Scudamore (1870) is Generation 7 in the published Frampton Cotterell Scudamore/Skidmore One-Name Study, which traces the South Gloucestershire clan back to the 1680s–1690s (and adjoining Westerleigh to the 1400s) — stemming from younger sons of Upton Scudamore, Wiltshire, held in the 1086 Domesday Book under William the Conqueror by Ralph (whose 14th-century descendant Peter de Escudemore held lands right in Frampton Cotterell and Westerleigh). Uncle Alex Scudamore even made a pilgrimage to photograph Upton Scudamore Church in August 1935!",
+    "people": [
+      "eva",
+      "godfrey-scudamore",
+      "albert-scudamore",
+      "william-scudamore"
+    ]
+  },
+  {
+    "title": "War Horses in Mesopotamia — William Whittern of Tetbury",
+    "quote": "“Squiff was born on 20 November I think 1909. Her father was William Whittern (he was a groom in the First World war in Mesopotamia. War horse stuff) family were from Tetbury.”",
+    "teller": "Eva (née Scudamore)",
+    "verified": "FreeBMD locks Squiff’s birth right on cue: Josephine E. Whittern, Q4 1909, Keynsham (Vol 5c, p. 484) — exact DOB 20 November 1909 (d. 7 Nov 2006, aged 96). Tetbury and nearby Hawkesbury are the historic heartland of the rare Gloucestershire surname Whittern, and FreeBMD shows two prime Chipping Sodbury marriages for William Whittern (Q4 1898 to Ann Sprackman, 6a/393; Q4 1909 to Bertha Annie Newitt, 6a/485). The 1911 Census / 1909 GRO birth PDF will unlock his exact age for his WWI Mesopotamia service record.",
+    "people": [
+      "josephine-whittern",
+      "william-whittern",
+      "eva"
+    ]
+  },
+  {
+    "title": "The Widow’s Seafaring Sons & the Cooking Brandy in the Wardrobe",
+    "quote": "“Her mother was married before, a widow and they met her sons later, cousin David traced one as crew on a boat out of China and I think he worked there. He drank Ann’s bottle of cooking brandy in the wardrobe, much to her disgust!”",
+    "teller": "Eva (née Scudamore)",
+    "verified": "A priceless piece of family oral history preserved verbatim! Because pre-1911 GRO birth indexes didn’t print mothers’ maiden names, ordering the £3 GRO PDF of Josephine E. Whittern’s birth (Keynsham Q4 1909, Vol 5c, p. 484) will reveal her mother’s full name, her first married surname (as a widow), and the surname of those seafaring half-brothers.",
+    "people": [
+      "whittern-mother",
+      "josephine-whittern",
+      "william-whittern"
+    ]
+  },
+  {
+    "title": "Uncle Alex’s 125 Annotated Photos & Bromley Farm Market Garden",
+    "quote": "“I am still the master of my own destiny — A/S” (inscription by Godfrey’s brother Alexander Claud William Scudamore, 1901–1970)",
+    "teller": "Archival Discovery (Lynn’s Waffles, 2021–2023)",
+    "verified": "Godfrey’s older brother Alex — a violinist, poet, and travelling monument salesman — annotated the backs of 125 family photographs, including a 1936 group portrait of Godfrey with his mother Edith (who lived to 102!) and five brothers, a studio portrait of their father Albert at age 21, and Alex’s 1935 visit to Upton Scudamore Church. Meanwhile, brothers Curly and Adrian ran the famous Scudamore Market Garden at Bromley Farm, Downend for over 50 years from 1944.",
+    "people": [
+      "godfrey-scudamore",
+      "albert-scudamore",
+      "edith-haskins"
+    ]
+  },
+  {
+    "title": "Solving the 28 November Puzzle & Unlocking Godfrey’s Parents",
+    "quote": "“Father 28 Nov 1907? Downend, Bristol. Not sure about his parents’ names.”",
+    "teller": "Eva (née Scudamore)",
+    "verified": "GRO and 1939 Register records cracked both mysteries immediately: Godfrey William Richard Scudamore was born on 21 April 1907 (Keynsham Q2 1907, 5c/534) and died on 28 November 1964 in Gloucester — so 28 November was the anniversary of his passing! His parents were Chipping Sodbury tailor Albert William Scudamore (1870–1928) and Edith Clara Haskins (1871–1974), married in Highworth, Wiltshire in Q4 1895.",
+    "people": [
+      "godfrey-scudamore",
+      "albert-scudamore",
+      "edith-haskins",
+      "eva"
+    ]
+  }
+];
+
+const GEN_TITLES = {
+  "1": {
+    "title": "Archive Root",
+    "sub": "Eva (née Scudamore)"
+  },
+  "2": {
+    "title": "Parents",
+    "sub": "Godfrey Scudamore & Josephine “Squiff” Whittern"
+  },
+  "3": {
+    "title": "Grandparents",
+    "sub": "Scudamore · Haskins · Whittern"
+  },
+  "4": {
+    "title": "Great-grandparents",
+    "sub": "Chipping Sodbury & Frampton Cotterell"
+  },
+  "5": {
+    "title": "2× Great-grandparents",
+    "sub": "Early 19th-Century Gloucestershire"
+  }
+};
+
+const SEG_NAMES = {
+  "eva": "Eva",
+  "godfrey-scudamore": "Godfrey",
+  "josephine-whittern": "Squiff",
+  "albert-scudamore": "Albert Wm.",
+  "edith-haskins": "Edith Clara",
+  "william-whittern": "Wm. Whittern",
+  "whittern-mother": "Mrs. Whittern",
+  "william-scudamore": "Wm. Scudamore",
+  "hannah-werrett": "Hannah Werrett",
+  "richard-werrett": "Richard Werrett"
+};
+
+const BIRTH_INFO = {
+  "eva": {
+    "y": 1942,
+    "approx": false
+  },
+  "godfrey-scudamore": {
+    "y": 1907,
+    "m": 4,
+    "d": 21,
+    "approx": false
+  },
+  "josephine-whittern": {
+    "y": 1909,
+    "m": 11,
+    "d": 20,
+    "approx": false
+  },
+  "albert-scudamore": {
+    "y": 1870,
+    "m": 4,
+    "approx": false
+  },
+  "edith-haskins": {
+    "y": 1871,
+    "m": 12,
+    "d": 24,
+    "approx": false
+  },
+  "william-whittern": null,
+  "whittern-mother": null,
+  "william-scudamore": null,
+  "hannah-werrett": {
+    "y": 1844,
+    "approx": true
+  },
+  "richard-werrett": null
+};
+
+function getDirectChild(parentId) {
+  return PEOPLE.find(cand => (cand.parents || []).includes(parentId)) || null;
+}
+
+function computeParentAgeAtChildBirth(parentId, childId) {
+  const pb = BIRTH_INFO[parentId];
+  const cb = BIRTH_INFO[childId];
+  if (!pb || !cb) return null;
+  let age = cb.y - pb.y;
+  if (!pb.approx && !cb.approx && pb.m && cb.m) {
+    if (cb.m < pb.m || (cb.m === pb.m && (cb.d || 15) < (pb.d || 15))) {
+      age -= 1;
+    }
+  }
+  if (age < 12 || age > 70) return null;
+  return { age, approx: Boolean(pb.approx || cb.approx) };
+}
+
+function getParentAgeTag(parentId, style = 'short') {
+  const child = getDirectChild(parentId);
+  if (!child) return '';
+  const info = computeParentAgeAtChildBirth(parentId, child.id);
+  if (!info) return '';
+  const ageStr = `${info.approx ? '~' : ''}${info.age}`;
+  const childShort = (SEG_NAMES[child.id] || child.knownAs).replace(/\s*\(\d+\)$/, '');
+  if (style === 'childRow') return `Parent age ${ageStr}`;
+  if (style === 'parentRow') return `Age ${ageStr} at ${childShort}’s birth`;
+  return `Had ${childShort} at ${ageStr}`;
+}
+
+function getLineagePath(targetId, rootId = 'eva') {
+  const queue = [[rootId]];
+  const visited = new Set([rootId]);
+  while (queue.length) {
+    const path = queue.shift();
+    const last = path[path.length - 1];
+    if (last === targetId) return path;
+    const node = peopleMap[last];
+    if (!node) continue;
+    for (const pid of (node.parents || [])) {
+      if (!visited.has(pid) && peopleMap[pid]) {
+        visited.add(pid);
+        queue.push([...path, pid]);
+      }
+    }
+  }
+  return [targetId];
+}
+
+function subtreeMatchesBranch(id, branch) {
+  if (branch === 'all') return true;
+  const p = peopleMap[id];
+  if (!p) return false;
+  if (p.branch === branch) return true;
+  return (p.parents || []).some(pid => subtreeMatchesBranch(pid, branch));
+}
+
+let treeMode = 'pedigree'; // 'pedigree' | 'fan'
+let treeFocusId = 'eva';
+let fanColorBy = 'branch'; // 'branch' | 'certainty'
+let fanSelectedId = 'eva';
+let treeFullscreen = false;
+let treeCollapsed = new Set();
+let treeBounds = { width: 1200, height: 800 };
+let treeTransform = { x: 24, y: 24, scale: 1 };
+let treeDragMoved = false;
+let treeEventsBound = false;
+let lastPedigreeLayout = null;
+
+function isDarkMode() {
+  return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+}
+
+function syncTreeModeOverlays() {
+  const fanColorWrap = document.getElementById('fan-color-wrap');
+  const fanInsp = document.getElementById('fan-inspector');
+  const fanKey = document.getElementById('fan-cert-key');
+  const genBar = document.getElementById('tree-gen-bar');
+  const legend = document.getElementById('tree-legend');
+  const btn100 = document.getElementById('tree-100-btn');
+  if (fanColorWrap) fanColorWrap.classList.toggle('hidden', treeMode !== 'fan');
+  if (fanInsp) fanInsp.classList.toggle('hidden', treeMode !== 'fan');
+  if (genBar) genBar.classList.toggle('hidden', treeMode !== 'pedigree');
+  if (fanKey) {
+    const showKey = treeMode === 'fan' && fanColorBy === 'certainty';
+    fanKey.classList.toggle('hidden', !showKey);
+    fanKey.classList.toggle('flex', showKey);
+  }
+  if (legend) legend.classList.toggle('sm:flex', treeMode === 'pedigree');
+  if (btn100) btn100.classList.toggle('sm:flex', treeMode === 'pedigree');
+}
+
+function setTreeMode(mode, opts) {
+  treeMode = mode === 'fan' ? 'fan' : 'pedigree';
+  document.querySelectorAll('.tm-btn').forEach(btn => {
+    const active = btn.dataset.tm === treeMode;
+    btn.style.backgroundColor = active ? 'var(--primary)' : 'transparent';
+    btn.style.color = active ? 'var(--primary-foreground)' : 'var(--muted-foreground)';
+  });
+  syncTreeModeOverlays();
+
+  if (!opts || !opts.skipRender) {
+    renderTreeExplorer();
+    if (currentView === 'tree') {
+      requestAnimationFrame(() => fitTree(treeMode === 'fan' || treeBranch !== 'all' || treeFocusId !== 'eva'));
+    }
+  }
+}
+
+function setFanColorBy(mode, opts) {
+  fanColorBy = mode === 'certainty' ? 'certainty' : 'branch';
+  document.querySelectorAll('.fc-btn').forEach(btn => {
+    const active = btn.dataset.fc === fanColorBy;
+    btn.style.backgroundColor = active ? 'var(--secondary)' : 'transparent';
+    btn.style.color = active ? 'var(--secondary-foreground)' : 'var(--muted-foreground)';
+  });
+  syncTreeModeOverlays();
+  if (!opts || !opts.skipRender) {
+    if (treeMode === 'fan') renderTreeExplorer();
+  }
+}
+
+function setTreeFocus(id, ev) {
+  if (ev) ev.stopPropagation();
+  if (!peopleMap[id]) id = 'eva';
+  treeFocusId = id;
+  fanSelectedId = id;
+  if (treeBranch !== 'all' && !subtreeMatchesBranch(id, treeBranch)) {
+    treeBranch = 'all';
+    document.querySelectorAll('.tb-btn').forEach(btn => {
+      const active = btn.dataset.tb === 'all';
+      btn.style.backgroundColor = active ? 'var(--secondary)' : 'var(--card)';
+      btn.style.color = active ? 'var(--secondary-foreground)' : 'var(--foreground)';
+      btn.style.borderColor = active ? 'var(--primary)' : 'var(--border)';
+    });
+    renderPedigree();
+  }
+  renderTreeExplorer();
+  if (currentView === 'tree') {
+    requestAnimationFrame(() => fitTree(true));
+  }
+}
+
+function showInTree(id) {
+  if (!peopleMap[id]) return;
+  hideModal();
+  treeFocusId = id;
+  fanSelectedId = id;
+  if (treeBranch !== 'all' && !subtreeMatchesBranch(id, treeBranch)) {
+    setTreeBranch('all');
+  }
+  switchView('tree', { forceTreeRender: true });
+  requestAnimationFrame(() => fitTree(true));
+}
+
+function setTreeBranch(b) {
+  treeBranch = b;
+  if (!subtreeMatchesBranch(treeFocusId, b)) {
+    treeFocusId = 'eva';
+    fanSelectedId = 'eva';
+  }
+  document.querySelectorAll('.tb-btn').forEach(btn => {
+    const active = btn.dataset.tb === b;
+    btn.style.backgroundColor = active ? 'var(--secondary)' : 'var(--card)';
+    btn.style.color = active ? 'var(--secondary-foreground)' : 'var(--foreground)';
+    btn.style.borderColor = active ? 'var(--primary)' : 'var(--border)';
+  });
+  renderPedigree();
+  renderTreeExplorer();
+  if (currentView === 'tree') {
+    requestAnimationFrame(() => fitTree(treeMode === 'fan' || b !== 'all' || treeFocusId !== 'eva'));
+  }
+}
+
+function getVisibleParents(p) {
+  return (p.parents || []).filter(pid => {
+    const par = peopleMap[pid];
+    if (!par) return false;
+    return subtreeMatchesBranch(pid, treeBranch);
+  });
+}
+
+function countHiddenAncestors(id) {
+  const seen = new Set();
+  const walk = pid => {
+    const p = peopleMap[pid];
+    if (!p) return;
+    getVisibleParents(p).forEach(parId => {
+      if (!seen.has(parId)) {
+        seen.add(parId);
+        walk(parId);
+      }
+    });
+  };
+  walk(id);
+  return seen.size;
+}
+
+function toggleTreeCollapse(id, ev) {
+  if (ev) ev.stopPropagation();
+  if (treeCollapsed.has(id)) treeCollapsed.delete(id);
+  else treeCollapsed.add(id);
+  renderTreeExplorer();
+}
+
+function expandAllTree() {
+  treeCollapsed.clear();
+  renderTreeExplorer();
+  requestAnimationFrame(() => fitTree(true));
+}
+
+function updateStickyGenHeaders() {
+  if (treeMode !== 'pedigree' || !lastPedigreeLayout) return;
+  const track = document.getElementById('tree-gen-track');
+  if (!track) return;
+  const { maxDepth, NODE_W, COL_STEP, LEFT_PAD, rootGen } = lastPedigreeLayout;
+  const s = treeTransform.scale;
+  const x0 = treeTransform.x;
+  let html = '';
+  for (let d = 0; d <= maxDepth; d++) {
+    const absGen = rootGen + d;
+    const meta = GEN_TITLES[absGen];
+    if (!meta) continue;
+    const sx = Math.round(x0 + (LEFT_PAD + d * COL_STEP) * s);
+    const sw = Math.max(40, Math.round(NODE_W * s));
+    const showSub = sw >= 175;
+    const label = sw >= 130 ? meta.short : sw >= 74 ? `Gen ${absGen} · ${meta.seg}` : `G${absGen}`;
+    html += `
+      <div style="left:${sx}px; width:${sw}px;" class="absolute top-0 h-full flex items-center justify-between gap-1.5 px-1">
+        <span class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)] truncate">${label}</span>
+        ${showSub ? `<span class="text-[10px] text-[var(--placeholder)] shrink-0">${meta.sub}</span>` : ''}
+      </div>
+    `;
+  }
+  track.innerHTML = html;
+}
+
+function applyTreeTransform() {
+  const stage = document.getElementById('tree-stage');
+  if (!stage) return;
+  stage.style.transform = `translate3d(${treeTransform.x}px, ${treeTransform.y}px, 0) scale(${treeTransform.scale})`;
+  updateStickyGenHeaders();
+}
+
+function fitTree(forceEntire) {
+  const vp = document.getElementById('tree-viewport');
+  if (!vp) return;
+  const vw = vp.clientWidth;
+  const vh = vp.clientHeight;
+  if (!vw || !vh) return;
+
+  if (treeMode === 'fan') {
+    const bottomReserve = vw < 640 ? 94 : 24;
+    const availH = Math.max(200, vh - bottomReserve);
+    const pad = vw < 640 ? 12 : 24;
+    const s = Math.max(0.25, Math.min((vw - pad * 2) / treeBounds.width, (availH - pad * 2) / treeBounds.height, 1.35));
+    treeTransform.scale = s;
+    treeTransform.x = Math.round((vw - treeBounds.width * s) / 2);
+    treeTransform.y = Math.round((availH - treeBounds.height * s) / 2);
+    applyTreeTransform();
+    return;
+  }
+
+  const headerH = 38;
+  const pad = 24;
+  const availH = Math.max(200, vh - headerH);
+  const fitScale = Math.min((vw - pad * 2) / treeBounds.width, (availH - pad * 2) / treeBounds.height, 1);
+
+  if (!forceEntire && treeBranch === 'all' && treeFocusId === 'eva' && fitScale < 0.68) {
+    const s = vw < 640 ? 0.72 : 0.88;
+    treeTransform.scale = s;
+    treeTransform.x = 20;
+    const rootPos = lastPedigreeLayout && lastPedigreeLayout.placed.get(treeFocusId);
+    const rootCenterY = rootPos ? (rootPos.y + 34) : (treeBounds.height / 2);
+    treeTransform.y = Math.round(headerH + availH / 2 - rootCenterY * s);
+    applyTreeTransform();
+    return;
+  }
+
+  const s = Math.max(0.16, fitScale);
+  treeTransform.scale = s;
+  treeTransform.x = Math.round((vw - treeBounds.width * s) / 2);
+  treeTransform.y = Math.round(headerH + (availH - treeBounds.height * s) / 2);
+  applyTreeTransform();
+}
+
+function resetTreeScale100() {
+  const vp = document.getElementById('tree-viewport');
+  if (!vp) return;
+  const vh = vp.clientHeight;
+  const headerH = 38;
+  const rootPos = lastPedigreeLayout && lastPedigreeLayout.placed.get(treeFocusId);
+  const rootCenterY = rootPos ? (rootPos.y + 34) : (treeBounds.height / 2);
+  treeTransform.scale = 1;
+  treeTransform.x = 24;
+  treeTransform.y = Math.round(headerH + (vh - headerH) / 2 - rootCenterY);
+  applyTreeTransform();
+}
+
+function zoomTree(factor, cx, cy) {
+  const vp = document.getElementById('tree-viewport');
+  if (!vp) return;
+  const vw = vp.clientWidth;
+  const vh = vp.clientHeight;
+  const px = cx !== undefined ? cx : vw / 2;
+  const py = cy !== undefined ? cy : vh / 2;
+  const nextScale = Math.max(0.14, Math.min(2.4, treeTransform.scale * factor));
+  const ratio = nextScale / treeTransform.scale;
+  treeTransform.x = px - (px - treeTransform.x) * ratio;
+  treeTransform.y = py - (py - treeTransform.y) * ratio;
+  treeTransform.scale = nextScale;
+  applyTreeTransform();
+}
+
+function toggleTreeFullscreen() {
+  const card = document.getElementById('tree-explorer-card');
+  const btn = document.getElementById('tree-fs-btn');
+  if (!card) return;
+  treeFullscreen = !treeFullscreen;
+  card.classList.toggle('tree-fs', treeFullscreen);
+  document.body.style.overflow = treeFullscreen ? 'hidden' : '';
+  if (btn) {
+    btn.innerHTML = treeFullscreen
+      ? '<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>'
+      : '<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+  }
+  requestAnimationFrame(() => fitTree(true));
+}
+
+function bindTreeViewportEvents() {
+  if (treeEventsBound) return;
+  const vp = document.getElementById('tree-viewport');
+  if (!vp) return;
+  treeEventsBound = true;
+
+  const pointers = new Map();
+  let capturedId = null;
+  let lastPinchDist = null;
+  let lastPinchMid = null;
+  let downPos = null;
+
+  vp.addEventListener('pointerdown', e => {
+    if (e.target.closest('button[data-collapse]') || e.target.closest('button[data-focus]')) return;
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pointers.size === 1) {
+      treeDragMoved = false;
+      downPos = { x: e.clientX, y: e.clientY };
+      lastPinchDist = null;
+      lastPinchMid = null;
+    } else if (pointers.size === 2) {
+      treeDragMoved = true;
+      const pts = [...pointers.values()];
+      lastPinchDist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
+      lastPinchMid = { x: (pts[0].x + pts[1].x) / 2, y: (pts[0].y + pts[1].y) / 2 };
+    }
+  });
+
+  window.addEventListener('pointermove', e => {
+    if (!pointers.has(e.pointerId)) return;
+    const prev = pointers.get(e.pointerId);
+    const curr = { x: e.clientX, y: e.clientY };
+    pointers.set(e.pointerId, curr);
+
+    if (pointers.size === 1) {
+      const dx = curr.x - prev.x;
+      const dy = curr.y - prev.y;
+      if (!treeDragMoved && downPos && Math.hypot(curr.x - downPos.x, curr.y - downPos.y) > 6) {
+        treeDragMoved = true;
+        try {
+          vp.setPointerCapture(e.pointerId);
+          capturedId = e.pointerId;
+        } catch (err) {}
+      }
+      if (treeDragMoved) {
+        treeTransform.x += dx;
+        treeTransform.y += dy;
+        applyTreeTransform();
+      }
+    } else if (pointers.size === 2) {
+      const pts = [...pointers.values()];
+      const dist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
+      const mid = { x: (pts[0].x + pts[1].x) / 2, y: (pts[0].y + pts[1].y) / 2 };
+      if (lastPinchMid) {
+        treeTransform.x += mid.x - lastPinchMid.x;
+        treeTransform.y += mid.y - lastPinchMid.y;
+      }
+      if (lastPinchDist && dist > 10) {
+        const rect = vp.getBoundingClientRect();
+        zoomTree(dist / lastPinchDist, mid.x - rect.left, mid.y - rect.top);
+      } else if (lastPinchMid) {
+        applyTreeTransform();
+      }
+      lastPinchDist = dist;
+      lastPinchMid = mid;
+    }
+  });
+
+  const endPtr = e => {
+    if (capturedId === e.pointerId) {
+      try { vp.releasePointerCapture(e.pointerId); } catch (err) {}
+      capturedId = null;
+    }
+    pointers.delete(e.pointerId);
+    if (pointers.size < 2) {
+      lastPinchDist = null;
+      lastPinchMid = null;
+    }
+  };
+  window.addEventListener('pointerup', endPtr);
+  window.addEventListener('pointercancel', endPtr);
+
+  vp.addEventListener('wheel', e => {
+    e.preventDefault();
+    if (!e.deltaY) return;
+    const rect = vp.getBoundingClientRect();
+    let dy = e.deltaY;
+    if (e.deltaMode === 1) dy *= 16;
+    else if (e.deltaMode === 2) dy *= rect.height;
+    const sensitivity = e.ctrlKey ? 0.008 : 0.0012;
+    const clamped = Math.max(-120, Math.min(120, dy));
+    const factor = Math.exp(-clamped * sensitivity);
+    zoomTree(factor, e.clientX - rect.left, e.clientY - rect.top);
+  }, { passive: false });
+}
+
+function handleTreeNodeTap(id) {
+  if (treeDragMoved) return;
+  openPerson(id);
+}
+
+function highlightTreeLineage(id) {
+  const stage = document.getElementById('tree-stage');
+  if (!stage) return;
+  const path = getLineagePath(id, treeFocusId);
+  const pathSet = new Set(path);
+  stage.classList.add('tree-dimming');
+
+  if (treeMode === 'pedigree') {
+    stage.querySelectorAll('.t-node').forEach(el => {
+      el.setAttribute('data-hi', pathSet.has(el.dataset.pid) ? '1' : '0');
+    });
+    stage.querySelectorAll('.t-edge').forEach(el => {
+      const hi = pathSet.has(el.dataset.from) && pathSet.has(el.dataset.to);
+      el.setAttribute('data-hi', hi ? '1' : '0');
+      el.setAttribute('stroke-width', hi ? '2.8' : '1.9');
+    });
+  } else {
+    stage.querySelectorAll('.f-wedge').forEach(el => {
+      el.setAttribute('data-hi', pathSet.has(el.dataset.pid) ? '1' : '0');
+    });
+    renderFanInspector(id);
+  }
+}
+
+function clearTreeHighlight() {
+  const stage = document.getElementById('tree-stage');
+  if (!stage) return;
+  stage.classList.remove('tree-dimming');
+  if (treeMode === 'pedigree') {
+    stage.querySelectorAll('.t-edge').forEach(el => el.setAttribute('stroke-width', '1.9'));
+  } else {
+    renderFanInspector(fanSelectedId || treeFocusId);
+  }
+}
+
+function updateFocusPill() {
+  const pill = document.getElementById('tree-focus-pill');
+  const lbl = document.getElementById('tree-focus-label');
+  if (!pill || !lbl) return;
+  const isCustom = treeFocusId !== 'eva' && peopleMap[treeFocusId];
+  pill.classList.toggle('hidden', !isCustom);
+  pill.classList.toggle('inline-flex', isCustom);
+  if (isCustom) lbl.textContent = `From: ${peopleMap[treeFocusId].name}`;
+}
+
+function renderTreeExplorer() {
+  updateFocusPill();
+  const expBtn = document.getElementById('tree-expand-all');
+  if (expBtn) expBtn.classList.toggle('hidden', treeMode !== 'pedigree' || treeCollapsed.size === 0);
+
+  if (treeMode === 'fan') {
+    renderFanChart();
+  } else {
+    renderPedigreeTree();
+  }
+  bindTreeViewportEvents();
+}
+
+function orthoElbowPath(x1, y1, mx, x2, y2) {
+  if (Math.abs(y2 - y1) < 1) {
+    return `M ${x1} ${y1} L ${x2} ${y2}`;
+  }
+  const dy = y2 - y1;
+  const dir = dy > 0 ? 1 : -1;
+  const r = Math.min(8, Math.abs(dy) / 2, Math.abs(mx - x1), Math.abs(x2 - mx));
+  return `M ${x1} ${y1} H ${mx - r} Q ${mx} ${y1} ${mx} ${y1 + dir * r} V ${y2 - dir * r} Q ${mx} ${y2} ${mx + r} ${y2} H ${x2}`;
+}
+
+function renderPedigreeTree() {
+  const svgEl = document.getElementById('tree-svg');
+  const nodesEl = document.getElementById('tree-nodes');
+  if (!svgEl || !nodesEl) return;
+  svgEl.style.pointerEvents = 'none';
+
+  const NODE_W = 316;
+  const NODE_H = 88;
+  const COL_STEP = 376;
+  const ROW_STEP = 102;
+  const TOP_PAD = 24;
+  const LEFT_PAD = 28;
+
+  const rootPerson = peopleMap[treeFocusId] || peopleMap['eva'];
+  const placed = new Map();
+  const edges = [];
+  let leafRow = 0;
+
+  function layout(id, depth) {
+    const p = peopleMap[id];
+    if (!p) return null;
+    const visParents = getVisibleParents(p);
+    const isCollapsed = treeCollapsed.has(id);
+    const x = LEFT_PAD + depth * COL_STEP;
+    let y;
+
+    if (!visParents.length || isCollapsed) {
+      y = TOP_PAD + leafRow * ROW_STEP;
+      leafRow++;
+    } else {
+      const childYs = visParents.map(pid => layout(pid, depth + 1)).filter(v => v !== null);
+      y = childYs.length ? (childYs[0] + childYs[childYs.length - 1]) / 2 : (TOP_PAD + leafRow * ROW_STEP);
+      const mx = x + NODE_W + 32;
+      visParents.forEach(pid => {
+        const target = placed.get(pid);
+        if (target) {
+          edges.push({
+            fromId: id,
+            toId: pid,
+            x1: x + NODE_W,
+            y1: y + NODE_H / 2,
+            mx,
+            x2: target.x,
+            y2: target.y + NODE_H / 2,
+            branch: target.person.branch,
+            dashed: target.person.certainty === 'Strong lead'
+          });
+        }
+      });
+    }
+
+    placed.set(id, {
+      person: p,
+      x,
+      y,
+      depth,
+      hasParents: visParents.length > 0,
+      isCollapsed,
+      hiddenCount: isCollapsed ? countHiddenAncestors(id) : 0
+    });
+    return y;
+  }
+
+  layout(rootPerson.id, 0);
+
+  let maxX = 0, maxY = 0;
+  const maxDepth = Math.max(0, ...[...placed.values()].map(n => n.depth));
+  placed.forEach(n => {
+    if (n.x + NODE_W > maxX) maxX = n.x + NODE_W;
+    if (n.y + NODE_H > maxY) maxY = n.y + NODE_H;
+  });
+  treeBounds = { width: maxX + 48, height: maxY + 40 };
+  lastPedigreeLayout = { placed, edges, maxDepth, NODE_W, NODE_H, COL_STEP, LEFT_PAD, rootGen: rootPerson.gen };
+
+  let svgHtml = '';
+  const dark = isDarkMode();
+  const laneFill = dark ? 'rgba(255,255,255,0.024)' : 'rgba(15,23,42,0.025)';
+  for (let d = 0; d <= maxDepth; d++) {
+    if (d % 2 === 1) {
+      const lx = LEFT_PAD + d * COL_STEP - 26;
+      svgHtml += `<rect x="${lx}" y="0" width="${COL_STEP}" height="${treeBounds.height}" fill="${laneFill}" />`;
+    }
+  }
+
+  edges.forEach(ed => {
+    const colorVar = BRANCH_META[ed.branch] ? BRANCH_META[ed.branch].colorVar : '--border';
+    const dashAttr = ed.dashed ? 'stroke-dasharray="6 4"' : '';
+    const dStr = orthoElbowPath(ed.x1, ed.y1, ed.mx, ed.x2, ed.y2);
+    svgHtml += `<path class="t-edge" data-from="${ed.fromId}" data-to="${ed.toId}" d="${dStr}" fill="none" stroke="var(${colorVar})" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.58" ${dashAttr} />`;
+  });
+
+  svgEl.setAttribute('width', treeBounds.width);
+  svgEl.setAttribute('height', treeBounds.height);
+  svgEl.removeAttribute('viewBox');
+  svgEl.innerHTML = svgHtml;
+
+  let cardsHtml = '';
+  placed.forEach(n => {
+    const p = n.person;
+    const isLead = p.certainty === 'Strong lead';
+    const isFocus = p.id === treeFocusId;
+    const borderCls = isLead
+      ? 'border-dashed border-[var(--error)]/75'
+      : isFocus ? 'border-[var(--primary)] ring-1 ring-[var(--primary)]/25' : 'border-[var(--border)]';
+
+    const focusBtn = (n.hasParents && !isFocus) ? `
+      <button data-focus="1" onclick="setTreeFocus('${p.id}', event)" title="Center tree on ${p.name}" aria-label="Center tree on ${p.name}"
+        style="top:6px; right:6px;"
+        class="t-focus-btn absolute opacity-45 sm:opacity-0 transition-opacity w-6 h-6 rounded-full flex items-center justify-center text-[var(--muted-foreground)] hover:text-[var(--primary)] hover:bg-[var(--secondary)]/60 cursor-pointer">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path stroke-linecap="round" d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg>
+      </button>
+    ` : '';
+
+    const collapseBtn = n.hasParents ? `
+      <button data-collapse="1" onclick="toggleTreeCollapse('${p.id}', event)" title="${n.isCollapsed ? 'Expand ancestors' : 'Collapse ancestors'}" aria-label="${n.isCollapsed ? 'Expand ancestors' : 'Collapse ancestors'}"
+        style="right:-13px; top:50%; transform:translateY(-50%);"
+        class="absolute w-6 h-6 rounded-full text-[10px] font-semibold flex items-center justify-center bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)] hover:border-[var(--primary)] hover:text-[var(--primary)] md-elev-1 cursor-pointer z-10">
+        ${n.isCollapsed ? `+${n.hiddenCount}` : '−'}
+      </button>
+    ` : '';
+
+    const shortRole = (p.occupation || '').split(';')[0];
+    const ageTag = getParentAgeTag(p.id);
+    const subMeta = p.dates ? `${p.dates}` : p.relation;
+    const metaLine = ageTag ? `${subMeta} · ${ageTag}` : subMeta;
+
+    cardsHtml += `
+      <div class="t-node absolute" data-pid="${p.id}" style="left:${n.x}px; top:${n.y}px; width:${NODE_W}px; height:${NODE_H}px;"
+        onmouseenter="highlightTreeLineage('${p.id}')" onmouseleave="clearTreeHighlight()">
+        <div role="button" tabindex="0" onclick="handleTreeNodeTap('${p.id}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openPerson('${p.id}');}"
+          class="t-node-card relative w-full h-full px-3.5 py-2 flex items-center gap-2.5 rounded-xl bg-[var(--card)] border ${borderCls} md-elev-1 hover:border-[var(--primary)] hover:md-elev-2 transition cursor-pointer overflow-hidden">
+          <span class="absolute left-0 top-0 bottom-0 w-1 branch-bg-${p.branch}"></span>
+          ${avatarHTML(p, 'w-10 h-10')}
+          <div class="min-w-0 flex-1">
+            <div class="text-[13px] font-medium text-[var(--foreground)] leading-tight" style="${focusBtn ? 'padding-right:20px;' : ''}display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">${p.name}</div>
+            <div class="flex items-center gap-1.5 mt-0.5">
+              <span class="text-[11px] text-[var(--muted-foreground)] truncate">${metaLine}</span>
+              ${certDot(p.certainty, 'w-3.5 h-3.5')}
+            </div>
+            ${shortRole ? `<div class="text-[10px] text-[var(--placeholder)] truncate mt-0.5">${shortRole}</div>` : ''}
+          </div>
+          ${focusBtn}
+        </div>
+        ${collapseBtn}
+      </div>
+    `;
+  });
+
+  nodesEl.innerHTML = cardsHtml;
+  updateStickyGenHeaders();
+}
+
+// =========================================================================
+// INTERACTIVE 230° RADIAL FAN CHART (FAMILYSEARCH / MYHERITAGE STYLE)
+// =========================================================================
+function polarToXY(cx, cy, r, deg) {
+  const rad = deg * Math.PI / 180;
+  return { x: cx + r * Math.cos(rad), y: cy + r * Math.sin(rad) };
+}
+
+function fanWedgePath(cx, cy, rIn, rOut, a0, a1) {
+  const p1 = polarToXY(cx, cy, rOut, a0);
+  const p2 = polarToXY(cx, cy, rOut, a1);
+  const p3 = polarToXY(cx, cy, rIn, a1);
+  const p4 = polarToXY(cx, cy, rIn, a0);
+  const largeArc = (a1 - a0) > 180 ? 1 : 0;
+  return `M ${p1.x.toFixed(2)} ${p1.y.toFixed(2)} A ${rOut} ${rOut} 0 ${largeArc} 1 ${p2.x.toFixed(2)} ${p2.y.toFixed(2)} L ${p3.x.toFixed(2)} ${p3.y.toFixed(2)} A ${rIn} ${rIn} 0 ${largeArc} 0 ${p4.x.toFixed(2)} ${p4.y.toFixed(2)} Z`;
+}
+
+function fanFillPalette(p, dark) {
+  if (fanColorBy === 'certainty') {
+    if (p.certainty === 'Certain') return dark ? { fill: '#153a24', stroke: '#4ade80', text: '#dcfce7', sub: '#86efac' } : { fill: '#dcfce7', stroke: '#16a34a', text: '#14532d', sub: '#166534' };
+    if (p.certainty === 'Very likely') return dark ? { fill: '#422c0c', stroke: '#fbbf24', text: '#fef3c7', sub: '#fde68a' } : { fill: '#fef3c7', stroke: '#d97706', text: '#78350f', sub: '#92400e' };
+    return dark ? { fill: '#451a1d', stroke: '#f87171', text: '#fee2e2', sub: '#fca5a5' } : { fill: '#fee2e2', stroke: '#dc2626', text: '#7f1d1d', sub: '#991b1b' };
+  }
+  const mapLight = {
+    eva:       { fill: '#ffedd5', stroke: '#ea580c', text: '#7c2d12', sub: '#9a3412' },
+    scudamore: { fill: '#dbeafe', stroke: '#2563eb', text: '#1e3a8a', sub: '#1d4ed8' },
+    haskins:   { fill: '#ccfbf1', stroke: '#0d9488', text: '#134e4a', sub: '#0f766e' },
+    werrett:   { fill: '#f3e8ff', stroke: '#9333ea', text: '#581c87', sub: '#7e22ce' },
+    whittern:  { fill: '#dcfce7', stroke: '#16a34a', text: '#14532d', sub: '#15803d' }
+  };
+  const mapDark = {
+    eva:       { fill: '#432510', stroke: '#fb923c', text: '#ffedd5', sub: '#fdba74' },
+    scudamore: { fill: '#172e54', stroke: '#60a5fa', text: '#dbeafe', sub: '#93c5fd' },
+    haskins:   { fill: '#113a38', stroke: '#2dd4bf', text: '#ccfbf1', sub: '#5eead4' },
+    werrett:   { fill: '#351a4d', stroke: '#c084fc', text: '#f3e8ff', sub: '#d8b4fe' },
+    whittern:  { fill: '#133822', stroke: '#4ade80', text: '#dcfce7', sub: '#86efac' }
+  };
+  return (dark ? mapDark : mapLight)[p.branch] || (dark ? mapDark.scudamore : mapLight.scudamore);
+}
+
+function handleFanTap(id) {
+  if (treeDragMoved) return;
+  if (fanSelectedId === id) {
+    openPerson(id);
+    return;
+  }
+  fanSelectedId = id;
+  renderFanInspector(id);
+}
+
+function renderFanInspector(id) {
+  const box = document.getElementById('fan-inspector');
+  if (!box) return;
+  const p = peopleMap[id] || peopleMap[treeFocusId] || peopleMap['eva'];
+  const hasParents = getVisibleParents(p).length > 0;
+  const canCenter = hasParents && p.id !== treeFocusId;
+  const isCustomRoot = treeFocusId !== 'eva';
+  const ageTag = getParentAgeTag(p.id);
+  const deeperCount = countHiddenAncestors(p.id);
+  const rootGen = (peopleMap[treeFocusId] || peopleMap['eva']).gen;
+  const atFanEdge = (p.gen - rootGen) >= FAN_MAX_DEPTH && deeperCount > 0;
+
+  box.innerHTML = `
+    <div class="flex items-start gap-2.5">
+      ${avatarHTML(p, 'w-10 h-10')}
+      <div class="min-w-0 flex-1">
+        <div class="flex items-center gap-1.5">
+          <span class="text-sm font-medium text-[var(--foreground)] truncate">${p.name}</span>
+          ${certDot(p.certainty, 'w-3.5 h-3.5')}
+        </div>
+        <div class="text-xs text-[var(--muted-foreground)] truncate">${p.dates}${ageTag ? ` · ${ageTag}` : ` · ${p.relation}`}</div>
+        ${atFanEdge ? `<div class="text-[11px] font-medium text-[var(--primary)] mt-1">+${deeperCount} earlier ancestors beyond fan edge — tap “Center fan here” to unfold!</div>` : ''}
+        <div class="flex flex-wrap items-center gap-1.5 mt-2">
+          <button onclick="openPerson('${p.id}')" class="h-7 px-3 rounded-full text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 cursor-pointer">Open profile</button>
+          ${canCenter ? `<button onclick="setTreeFocus('${p.id}')" class="h-7 px-2.5 rounded-full text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer">Center fan here</button>` : ''}
+          ${(!canCenter && isCustomRoot) ? `<button onclick="setTreeFocus('eva')" class="h-7 px-2.5 rounded-full text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer">Reset to Eva</button>` : ''}
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderFanChart() {
+  const svgEl = document.getElementById('tree-svg');
+  const nodesEl = document.getElementById('tree-nodes');
+  if (!svgEl || !nodesEl) return;
+  nodesEl.innerHTML = '';
+  svgEl.style.pointerEvents = 'auto';
+
+  const rootPerson = peopleMap[treeFocusId] || peopleMap['eva'];
+  const dark = isDarkMode();
+
+  const weights = new Map();
+  let maxDepth = 0;
+  function measure(id, depth) {
+    if (depth > maxDepth) maxDepth = depth;
+    const p = peopleMap[id];
+    if (!p) return 1;
+    const vis = depth < FAN_MAX_DEPTH ? getVisibleParents(p) : [];
+    if (!vis.length) {
+      weights.set(id, 1.15);
+      return 1.15;
+    }
+    let sum = 0;
+    vis.forEach(pid => { sum += measure(pid, depth + 1); });
+    weights.set(id, sum);
+    return sum;
+  }
+  measure(rootPerson.id, 0);
+
+  const R0 = 58;
+  const dr = maxDepth <= 3 ? 90 : maxDepth <= 5 ? 76 : maxDepth <= 6 ? 66 : 58;
+  const gap = 3;
+  const Rmax = R0 + Math.max(1, maxDepth) * (dr + gap) + 22;
+  const W = Math.ceil(Rmax * 2 + 48);
+  const cx = W / 2;
+  const cy = Math.ceil(Rmax + 30);
+  const H = Math.ceil(cy + Rmax * Math.sin(25 * Math.PI / 180) + 42);
+  treeBounds = { width: W, height: H };
+
+  const START_DEG = -205;
+  const END_DEG = 25;
+  const cardBg = dark ? '#1e1f20' : '#ffffff';
+  const hatchStroke = dark ? 'rgba(248,113,113,0.18)' : 'rgba(220,38,38,0.12)';
+
+  let defsHtml = `
+    <defs>
+      <pattern id="lead-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <line x1="0" y1="0" x2="0" y2="9" stroke="${hatchStroke}" stroke-width="1.8" />
+      </pattern>
+    </defs>
+  `;
+
+  let wedgesHtml = '';
+
+  function buildArcs(id, depth, a0, a1) {
+    const p = peopleMap[id];
+    if (!p) return;
+    const vis = depth < FAN_MAX_DEPTH ? getVisibleParents(p) : [];
+    const hasMoreBeyond = depth === FAN_MAX_DEPTH && getVisibleParents(p).length > 0;
+    if (depth > 0) {
+      const rIn = R0 + (depth - 1) * (dr + gap) + gap;
+      const rOut = rIn + dr;
+      const pal = fanFillPalette(p, dark);
+      const isLead = p.certainty === 'Strong lead';
+      const pathD = fanWedgePath(cx, cy, rIn, rOut, a0, a1);
+      const midDeg = (a0 + a1) / 2;
+      const rMid = (rIn + rOut) / 2;
+      const spanDeg = a1 - a0;
+      const arcLen = rMid * spanDeg * Math.PI / 180;
+      const pt = polarToXY(cx, cy, rMid, midDeg);
+
+      const useTangential = (depth <= 2 && spanDeg >= 20) || (spanDeg >= 26 && arcLen >= 82);
+      let rot;
+      let maxChars;
+      if (useTangential) {
+        rot = midDeg + 90;
+        if (rot > 90) rot -= 180;
+        if (rot < -90) rot += 180;
+        maxChars = Math.max(9, Math.floor((arcLen - 10) / 6.0));
+      } else {
+        rot = midDeg < -90 ? (midDeg + 180) : midDeg;
+        maxChars = Math.max(9, Math.floor((dr - 8) / 5.1));
+      }
+
+      const certGlyph = fanColorBy === 'certainty'
+        ? (p.certainty === 'Certain' ? '✓ ' : p.certainty === 'Very likely' ? '◆ ' : '△ ')
+        : (isLead ? '△ ' : '');
+      const moreSuffix = hasMoreBeyond ? ` +${countHiddenAncestors(p.id)}` : '';
+      const fullCand = certGlyph + p.name + moreSuffix;
+      const shortCand = certGlyph + (SEG_NAMES[p.id] || p.knownAs) + moreSuffix;
+      const chosen = fullCand.length <= maxChars ? fullCand : shortCand;
+      const displayName = chosen.length > maxChars ? chosen.slice(0, Math.max(5, maxChars - 1)) + '…' : chosen;
+      const fontSize = depth <= 2 ? 12 : depth <= 4 ? 10.5 : 9.2;
+      const showDates = (useTangential && dr >= 52 && arcLen >= 74) || (!useTangential && arcLen >= 25 && dr >= 56);
+      const shortDate = (p.dates || '').replace(/^(b\.|c\.|Q\d )\s*/, '').slice(0, 11);
+
+      wedgesHtml += `
+        <g class="f-wedge" data-pid="${p.id}"
+          onmouseenter="highlightTreeLineage('${p.id}')"
+          onmouseleave="clearTreeHighlight()"
+          onclick="handleFanTap('${p.id}')"
+          ondblclick="openPerson('${p.id}')">
+          <path d="${pathD}" fill="${pal.fill}" stroke="${isLead ? pal.stroke : cardBg}" stroke-width="${isLead ? 1.8 : 2}" ${isLead ? 'stroke-dasharray="5 3"' : ''} />
+          ${isLead ? `<path d="${pathD}" fill="url(#lead-hatch)" pointer-events="none" />` : ''}
+          <g transform="translate(${pt.x.toFixed(1)},${pt.y.toFixed(1)}) rotate(${rot.toFixed(1)})" pointer-events="none">
+            <text text-anchor="middle" dominant-baseline="central" y="${showDates ? -6 : 0}" font-family="Roboto, sans-serif" font-size="${fontSize}" font-weight="600" fill="${pal.text}">${escapeXml(displayName)}</text>
+            ${showDates ? `<text text-anchor="middle" dominant-baseline="central" y="7" font-family="Roboto, sans-serif" font-size="8.5" fill="${pal.sub}">${escapeXml(shortDate)}</text>` : ''}
+          </g>
+        </g>
+      `;
+    }
+
+    if (vis.length) {
+      const totalW = vis.reduce((acc, pid) => acc + (weights.get(pid) || 1), 0);
+      let cur = a0;
+      vis.forEach(pid => {
+        const span = (a1 - a0) * ((weights.get(pid) || 1) / totalW);
+        buildArcs(pid, depth + 1, cur, cur + span);
+        cur += span;
+      });
+    }
+  }
+
+  buildArcs(rootPerson.id, 0, START_DEG, END_DEG);
+
+  const rootPal = fanFillPalette(rootPerson, dark);
+  const centerHtml = `
+    <g class="f-wedge" data-pid="${rootPerson.id}"
+      onmouseenter="highlightTreeLineage('${rootPerson.id}')"
+      onmouseleave="clearTreeHighlight()"
+      onclick="handleFanTap('${rootPerson.id}')"
+      ondblclick="openPerson('${rootPerson.id}')">
+      <circle cx="${cx}" cy="${cy}" r="${R0}" fill="${rootPal.fill}" stroke="${rootPal.stroke}" stroke-width="2.5" />
+      <text x="${cx}" y="${cy - 8}" text-anchor="middle" dominant-baseline="central" font-family="Roboto, sans-serif" font-size="13" font-weight="700" fill="${rootPal.text}">${escapeXml(SEG_NAMES[rootPerson.id] || rootPerson.knownAs)}</text>
+      <text x="${cx}" y="${cy + 9}" text-anchor="middle" dominant-baseline="central" font-family="Roboto, sans-serif" font-size="9.5" fill="${rootPal.sub}">${escapeXml((rootPerson.dates || '').slice(0, 14))}</text>
+      <text x="${cx}" y="${cy + 23}" text-anchor="middle" dominant-baseline="central" font-family="Roboto, sans-serif" font-size="8.5" font-weight="500" fill="${rootPal.sub}">Gen ${rootPerson.gen}</text>
+    </g>
+  `;
+
+  svgEl.setAttribute('width', W);
+  svgEl.setAttribute('height', H);
+  svgEl.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svgEl.innerHTML = defsHtml + wedgesHtml + centerHtml;
+
+  if (!fanSelectedId || !peopleMap[fanSelectedId]) fanSelectedId = rootPerson.id;
+  renderFanInspector(fanSelectedId);
+}
+
+function exportTreeSVG() {
+  let svgText = '';
+  let filename = 'scudamore-whittern-family-tree.svg';
+
+  if (treeMode === 'fan') {
+    const svgEl = document.getElementById('tree-svg');
+    if (!svgEl) return;
+    const W = svgEl.getAttribute('width');
+    const H = svgEl.getAttribute('height');
+    const bg = isDarkMode() ? '#131314' : '#f6f8fc';
+    svgText = `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">\n<rect width="100%" height="100%" fill="${bg}"/>\n${svgEl.innerHTML}\n</svg>`;
+    filename = 'scudamore-whittern-fan-chart.svg';
+  } else if (lastPedigreeLayout) {
+    const { placed, edges, maxDepth, NODE_W, NODE_H, COL_STEP, LEFT_PAD, rootGen } = lastPedigreeLayout;
+    const W = treeBounds.width;
+    const H = treeBounds.height;
+    let body = `<rect width="100%" height="100%" fill="#f6f8fc"/>`;
+    for (let d = 0; d <= maxDepth; d++) {
+      if (d % 2 === 1) {
+        body += `<rect x="${LEFT_PAD + d * COL_STEP - 26}" y="0" width="${COL_STEP}" height="${H}" fill="#eef2f9"/>`;
+      }
+      const meta = GEN_TITLES[rootGen + d];
+      if (meta) {
+        body += `<text x="${LEFT_PAD + d * COL_STEP}" y="30" font-family="Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#5f6368">${escapeXml(meta.short.toUpperCase())}</text>`;
+      }
+    }
+    edges.forEach(ed => {
+      const col = (BRANCH_META[ed.branch] && BRANCH_META[ed.branch].hex) || '#94a3b8';
+      const dash = ed.dashed ? 'stroke-dasharray="6 4"' : '';
+      body += `<path d="${orthoElbowPath(ed.x1, ed.y1, ed.mx, ed.x2, ed.y2)}" fill="none" stroke="${col}" stroke-width="2" opacity="0.65" ${dash}/>`;
+    });
+    placed.forEach(n => {
+      const p = n.person;
+      const col = (BRANCH_META[p.branch] && BRANCH_META[p.branch].hex) || '#2563eb';
+      const isLead = p.certainty === 'Strong lead';
+      const ageTag = getParentAgeTag(p.id);
+      const role = (p.occupation || '').split(';')[0];
+      const line3 = (ageTag ? `${ageTag} · ${role}` : role).slice(0, 36);
+      body += `
+        <g transform="translate(${n.x},${n.y})">
+          <rect width="${NODE_W}" height="${NODE_H}" rx="10" fill="#ffffff" stroke="${isLead ? '#dc2626' : '#cbd5e1'}" stroke-width="1.2" ${isLead ? 'stroke-dasharray="5 3"' : ''}/>
+          <rect x="0" y="0" width="4" height="${NODE_H}" rx="2" fill="${col}"/>
+          <text x="14" y="26" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f1f1f">${escapeXml(p.name)}</text>
+          <text x="14" y="44" font-family="Roboto, Arial, sans-serif" font-size="11" fill="#5f6368">${escapeXml(p.dates || p.relation)}</text>
+          <text x="14" y="58" font-family="Roboto, Arial, sans-serif" font-size="9.5" fill="#80868b">${escapeXml(line3)}</text>
+        </g>
+      `;
+    });
+    svgText = `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${body}</svg>`;
+    filename = 'scudamore-whittern-pedigree-tree.svg';
+  }
+
+  if (!svgText) return;
+  const blob = new Blob([svgText], { type: 'image/svg+xml;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+function avatarHTML(p, sizeClass = 'w-10 h-10') {
+  if (p.avatar) {
+    return `<img src="${ASSET_BASE}${p.avatar}" alt="${p.name}" class="${sizeClass} rounded-full shrink-0 object-cover border border-[var(--border)] bg-[var(--background)]" loading="lazy" />`;
+  }
+  return `<div class="${sizeClass} rounded-full shrink-0 flex items-center justify-center text-xs font-semibold text-white branch-bg-${p.branch}">${initials(p.name)}</div>`;
+}
+
+function personHasImagery(p) {
+  if (p.avatar) return true;
+  if ((p.docScans || []).some(id => DOC_SCANS[id] && !DOC_SCANS[id].modernPlace)) return true;
+  if ((p.records || []).some(r => r.docScan && DOC_SCANS[r.docScan] && !DOC_SCANS[r.docScan].modernPlace)) return true;
+  return false;
+}
+
+function imageryIcon() {
+  return `<svg class="w-4 h-4 shrink-0 text-[var(--muted-foreground)]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" role="img" aria-label="Profile includes imagery"><title>Profile includes imagery</title><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.5" fill="currentColor" stroke="none"/><path stroke-linecap="round" stroke-linejoin="round" d="M21 15.5l-4.8-4.8a1.2 1.2 0 00-1.7 0L6 19"/></svg>`;
+}
+
+function personRowHTML(p, customAgeBadge) {
+  const shortJob = (p.occupation || '').split(';')[0];
+  const subline = [p.dates, shortJob].filter(Boolean).join(' · ');
+  const ageLabel = customAgeBadge !== undefined ? customAgeBadge : getParentAgeTag(p.id);
+  return `
+    <button onclick="openPerson('${p.id}')" class="md-row w-full max-w-full min-w-0 overflow-hidden text-left px-4 py-3 flex items-center gap-3 hover:bg-[var(--background)] transition cursor-pointer">
+      ${avatarHTML(p, 'w-10 h-10')}
+      <div class="min-w-0 flex-1 overflow-hidden">
+        <div class="flex items-center gap-2">
+          <span class="text-sm font-medium text-[var(--foreground)] truncate">${p.name}</span>
+          ${ageLabel ? `<span class="hidden sm:inline-flex shrink-0 items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)]">${ageLabel}</span>` : ''}
+        </div>
+        <div class="text-xs text-[var(--muted-foreground)] truncate mt-0.5">${subline}</div>
+        ${ageLabel ? `<div class="sm:hidden text-[11px] font-medium text-[var(--muted-foreground)] mt-0.5">${ageLabel}</div>` : ''}
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        ${personHasImagery(p) ? imageryIcon() : ''}
+        ${certDot(p.certainty)}
+        <svg class="w-4 h-4 text-[var(--muted-foreground)]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+      </div>
+    </button>
+  `;
+}
+
+function renderPedigree() {
+  const container = document.getElementById('pedigree-container');
+  let html = '';
+
+  for (let g = 1; g <= MAX_GEN; g++) {
+    const members = PEOPLE.filter(p => p.gen === g && subtreeMatchesBranch(p.id, treeBranch));
+    if (!members.length) continue;
+
+    html += `
+      <div class="space-y-1.5">
+        <div class="px-1 flex items-baseline justify-between gap-2">
+          <h2 class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)] truncate">${GEN_TITLES[g].title}</h2>
+          <span class="text-xs text-[var(--muted-foreground)] shrink-0">${GEN_TITLES[g].sub}</span>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden divide-y divide-[var(--border)] md-elev-1">
+          ${members.map(p => personRowHTML(p)).join('')}
+        </div>
+      </div>
+    `;
+  }
+  container.innerHTML = html;
+}
+
+// =========================================================================
+// VIEW 3: PLACES (INTERACTIVE LEAFLET MAP + ZERO-DEP SVG FALLBACK)
+// =========================================================================
+let leafletMap = null;
+let leafletLayerGroup = null;
+let leafletMarkers = new Map();
+
+function renderInteractivePlacesMap(shouldFit) {
+  const box = document.getElementById('places-map-canvas');
+  if (!box) return;
+  const visible = getFilteredPlaces();
+  const visibleMigs = MIGRATIONS.filter(m => mapBranch === 'all' || m.branch === mapBranch);
+
+  if (typeof window.L !== 'undefined') {
+    if (!leafletMap) {
+      box.innerHTML = '';
+      leafletMap = L.map(box, { zoomControl: true, scrollWheelZoom: false }).setView([53.1, -3.5], 6);
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
+        maxZoom: 18
+      }).addTo(leafletMap);
+      const gbOutline = [[55.6,-4.8],[55.8,-2.1],[55.1,-1.45],[54.6,-1.15],[54.1,-0.1],[53.0,0.3],[52.5,1.75],[51.5,0.8],[51.1,1.35],[50.7,-1.1],[50.4,-3.6],[50.1,-5.5],[51.2,-4.1],[51.5,-2.7],[51.55,-4.0],[51.65,-5.1],[51.88,-5.3],[52.5,-4.1],[53.3,-4.65],[53.35,-3.15],[54.5,-3.6],[55.0,-4.9]];
+      const ieOutline = [[55.38,-7.35],[55.25,-6.15],[54.62,-5.52],[54.02,-6.0],[53.4,-6.08],[52.18,-6.36],[51.9,-7.85],[51.54,-8.98],[51.45,-9.82],[52.2,-10.45],[53.42,-10.1],[54.28,-10.05],[54.72,-8.78]];
+      L.polygon(gbOutline, { color: '#64748b', weight: 1, opacity: 0.25, fillColor: '#94a3b8', fillOpacity: 0.08, interactive: false }).addTo(leafletMap);
+      L.polygon(ieOutline, { color: '#64748b', weight: 1, opacity: 0.25, fillColor: '#94a3b8', fillOpacity: 0.08, interactive: false }).addTo(leafletMap);
+      leafletLayerGroup = L.layerGroup().addTo(leafletMap);
+    }
+
+    leafletMap.invalidateSize();
+    leafletLayerGroup.clearLayers();
+    leafletMarkers.clear();
+
+    visibleMigs.forEach(m => {
+      const a = placesById[m.from], b = placesById[m.to];
+      if (!a || !b) return;
+      const col = (BRANCH_META[m.branch] && BRANCH_META[m.branch].hex) || '#1a73e8';
+      L.polyline([[a.lat, a.lon], [b.lat, b.lon]], {
+        color: col, weight: 2, opacity: 0.5, dashArray: '5, 5'
+      }).addTo(leafletLayerGroup);
+    });
+
+    const latlngs = [];
+    visible.forEach(pl => {
+      const col = (BRANCH_META[pl.branch] && BRANCH_META[pl.branch].hex) || '#1a73e8';
+      const isSel = pl.id === selectedPlaceId;
+      latlngs.push([pl.lat, pl.lon]);
+      if (isSel) {
+        L.circleMarker([pl.lat, pl.lon], {
+          radius: 13, color: col, fillColor: col, fillOpacity: 0.2, weight: 1.5
+        }).addTo(leafletLayerGroup);
+      }
+      const mk = L.circleMarker([pl.lat, pl.lon], {
+        radius: isSel ? 8 : 6,
+        color: '#ffffff',
+        weight: 2,
+        fillColor: col,
+        fillOpacity: 0.95
+      }).addTo(leafletLayerGroup);
+      mk.bindTooltip(`${pl.name} (${pl.dates})`, { direction: 'top', offset: [0, -6] });
+      mk.on('click', () => {
+        selectPlace(pl.id, false);
+      });
+      leafletMarkers.set(pl.id, mk);
+    });
+
+    if (shouldFit && latlngs.length) {
+      const bounds = L.latLngBounds(latlngs);
+      leafletMap.fitBounds(bounds.pad(0.14), { maxZoom: 12 });
+    }
+    return;
+  }
+
+  renderFallbackSvgMap(box, visible, visibleMigs);
+}
+
+function renderFallbackSvgMap(box, visible, visibleMigs) {
+  const proj = (lat, lon) => [
+    ((lon - (-10.5)) / (1.9 - (-10.5))) * 720 + 30,
+    ((55.6 - lat) / (55.6 - 50.4)) * 440 + 25
+  ];
+  const gb = [[55.6,-4.8],[55.8,-2.1],[55.1,-1.45],[54.6,-1.15],[54.1,-0.1],[53.0,0.3],[52.5,1.75],[51.5,0.8],[51.1,1.35],[50.7,-1.1],[50.4,-3.6],[50.1,-5.5],[51.2,-4.1],[51.5,-2.7],[51.55,-4.0],[51.65,-5.1],[51.88,-5.3],[52.5,-4.1],[53.3,-4.65],[53.35,-3.15],[54.5,-3.6],[55.0,-4.9],[55.6,-4.8]];
+  const ie = [[55.38,-7.35],[55.25,-6.15],[54.62,-5.52],[54.02,-6.0],[53.4,-6.08],[52.18,-6.36],[51.9,-7.85],[51.54,-8.98],[51.45,-9.82],[52.2,-10.45],[53.42,-10.1],[54.28,-10.05],[54.72,-8.78],[55.38,-7.35]];
+  const toPath = pts => pts.map((c, i) => { const [x,y] = proj(c[0], c[1]); return (i===0?'M':'L')+x.toFixed(1)+','+y.toFixed(1); }).join(' ') + ' Z';
+  const arcs = visibleMigs.map(m => {
+    const a = placesById[m.from], b = placesById[m.to];
+    if (!a || !b) return '';
+    const [x1,y1] = proj(a.lat,a.lon), [x2,y2] = proj(b.lat,b.lon);
+    const col = (BRANCH_META[m.branch] && BRANCH_META[m.branch].hex) || '#1a73e8';
+    return `<path d="M${x1.toFixed(1)},${y1.toFixed(1)} Q${((x1+x2)/2).toFixed(1)},${((y1+y2)/2-14).toFixed(1)} ${x2.toFixed(1)},${y2.toFixed(1)}" fill="none" stroke="${col}" stroke-width="1.8" stroke-opacity="0.55" stroke-dasharray="4,4"/>`;
+  }).join('');
+  const pins = visible.map(pl => {
+    const [x,y] = proj(pl.lat,pl.lon);
+    const col = (BRANCH_META[pl.branch] && BRANCH_META[pl.branch].hex) || '#1a73e8';
+    const sel = pl.id === selectedPlaceId;
+    return `<g class="cursor-pointer" onclick="selectPlace('${pl.id}', false)">${sel ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="12" fill="${col}" fill-opacity="0.22"/>` : ''}<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${sel?7:5}" fill="${col}" stroke="#fff" stroke-width="1.8"/><title>${escapeXml(pl.name)}</title></g>`;
+  }).join('');
+  box.innerHTML = `<svg viewBox="0 0 780 490" class="w-full h-full block"><path d="${toPath(gb)}" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.25" stroke-width="1.4"/><path d="${toPath(ie)}" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.25" stroke-width="1.4"/>${arcs}${pins}</svg>`;
+}
+
+function setMapBranch(b) {
+  mapBranch = b;
+  document.querySelectorAll('.mb-btn').forEach(btn => {
+    const active = btn.dataset.mb === b;
+    btn.style.backgroundColor = active ? 'var(--secondary)' : 'var(--card)';
+    btn.style.color = active ? 'var(--secondary-foreground)' : 'var(--foreground)';
+    btn.style.borderColor = active ? 'var(--primary)' : 'var(--border)';
+  });
+  const visible = getFilteredPlaces();
+  if (visible.length && !visible.some(pl => pl.id === selectedPlaceId)) {
+    selectedPlaceId = visible[0].id;
+  }
+  renderSelectedPlaceCard();
+  renderPlacesGrid();
+  if (currentView === 'map') renderInteractivePlacesMap(true);
+}
+
+function getFilteredPlaces() {
+  return PLACES.filter(pl => mapBranch === 'all' || pl.branch === mapBranch);
+}
+
+function selectPlace(id, panMap = true) {
+  selectedPlaceId = id;
+  renderSelectedPlaceCard();
+  if (currentView === 'map') {
+    renderInteractivePlacesMap(false);
+    const pl = placesById[id];
+    if (panMap && leafletMap && pl) {
+      leafletMap.panTo([pl.lat, pl.lon], { animate: true });
+    }
+  }
+}
+
+function renderSelectedPlaceCard() {
+  const pl = PLACES.find(p => p.id === selectedPlaceId) || PLACES[0];
+  const card = document.getElementById('selected-place-card');
+  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${pl.lat},${pl.lon}`;
+  const linkedPeople = pl.people.map(pid => peopleMap[pid]).filter(Boolean);
+
+  card.innerHTML = `
+    <div class="flex items-start justify-between gap-3">
+      <div class="min-w-0">
+        <div class="text-xs text-[var(--muted-foreground)]">${pl.dates} · ${pl.address}</div>
+        <h3 class="text-base font-medium text-[var(--foreground)] mt-0.5">${pl.name}</h3>
+      </div>
+      <a href="${mapsUrl}" target="_blank" rel="noopener" class="shrink-0 h-8 px-3 rounded-full inline-flex items-center text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-90">Maps ↗</a>
+    </div>
+    <p class="text-xs sm:text-sm text-[var(--foreground)] leading-relaxed">${pl.desc}</p>
+    <div class="flex flex-wrap gap-1.5 pt-1">
+      ${linkedPeople.map(p => `<button onclick="openPerson('${p.id}')" class="h-7 px-2.5 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">${p.name}</button>`).join('')}
+    </div>
+  `;
+}
+
+function renderPlacesGrid() {
+  const grid = document.getElementById('places-grid');
+  const visible = getFilteredPlaces();
+  grid.innerHTML = visible.map(pl => `
+    <div onclick="selectPlace('${pl.id}', true); document.getElementById('selected-place-card').scrollIntoView({behavior:'smooth', block:'nearest'})" class="md-row px-4 py-3 flex items-center gap-3.5 hover:bg-[var(--background)] transition cursor-pointer">
+      <span class="w-3 h-3 rounded-full shrink-0 branch-bg-${pl.branch}"></span>
+      <div class="min-w-0 flex-1">
+        <div class="text-sm font-medium text-[var(--foreground)] truncate">${pl.name}</div>
+        <div class="text-xs text-[var(--muted-foreground)] truncate mt-0.5">${pl.dates} · ${pl.address}</div>
+      </div>
+      <a href="https://www.google.com/maps/search/?api=1&query=${pl.lat},${pl.lon}" target="_blank" rel="noopener" onclick="event.stopPropagation()" aria-label="Open ${pl.name} in Google Maps" class="shrink-0 h-8 px-2.5 rounded-full inline-flex items-center text-xs font-medium text-[var(--link)] hover:bg-[var(--background)]">
+        Maps ↗
+      </a>
+    </div>
+  `).join('');
+}
+
+// =========================================================================
+// VIEW 4: STORIES (FAMILY MEMORIES & ARCHIVAL CHRONICLES)
+// =========================================================================
+function renderOralHistory() {
+  document.getElementById('oral-grid').innerHTML = ORAL_STORIES.map((s, idx) => `
+    <article id="story-${idx}" class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-3 md-elev-1">
+      <h3 class="text-sm sm:text-base font-medium text-[var(--foreground)]">${s.title}</h3>
+      <blockquote class="pl-3 border-l-2 border-[var(--primary)] italic text-xs sm:text-sm text-[var(--foreground)] leading-relaxed">
+        ${s.quote}
+        <footer class="not-italic text-xs text-[var(--muted-foreground)] mt-1">— ${s.teller}</footer>
+      </blockquote>
+      <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+        <span class="font-medium text-[var(--success)]">Record match: </span>${s.verified}
+      </p>
+      <div class="flex flex-wrap gap-1.5 pt-0.5">
+        ${s.people.map(pid => {
+          const p = peopleMap[pid];
+          if (!p) return '';
+          return `<button onclick="openPerson('${pid}')" class="h-7 px-2.5 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">${p.name}</button>`;
+        }).join('')}
+      </div>
+    </article>
+  `).join('');
+}
+
+// =========================================================================
+// MATERIAL DESIGN 3 ANCESTOR DETAIL SHEET
+// =========================================================================
+function openPerson(id, opts) {
+  const p = peopleMap[id];
+  if (!p) return;
+  const skipHistory = opts && opts.skipHistory;
+  const targetTab = (opts && opts.keepTab && activeModalTab) ? activeModalTab : 'story';
+  const prevId = activePersonId;
+  activePersonId = id;
+  activeModalTab = targetTab;
+
+  const pathIds = getLineagePath(p.id);
+  const segMax = Math.max(pathIds.length, Math.min(9, p.gen + ((p.parents || []).length ? 1 : 0)));
+  let segs = '';
+  for (let g = 1; g <= segMax; g++) {
+    const pid = pathIds[g - 1] || null;
+    const node = pid ? peopleMap[pid] : null;
+    const isCurrent = pid === p.id;
+    const isLead = node && node.certainty === 'Strong lead';
+    const genLbl = GEN_TITLES[g] ? GEN_TITLES[g].seg : `G${g}`;
+    const barCls = node
+      ? (isLead ? 'border border-dashed border-[var(--error)] bg-transparent' : 'bg-[var(--primary)]')
+      : 'bg-[var(--border)]';
+
+    if (node) {
+      const label = SEG_NAMES[node.id] || node.knownAs;
+      segs += `
+        <button onclick="openPerson('${node.id}')" data-seg-active="${isCurrent ? '1' : '0'}" title="${node.name} · ${GEN_TITLES[g].title}"
+          class="shrink-0 min-w-[58px] max-w-[90px] flex flex-col gap-1 text-left group cursor-pointer focus:outline-none">
+          <span class="h-1.5 w-full rounded-full ${barCls} ${isCurrent ? 'opacity-100' : 'opacity-70 group-hover:opacity-100'} transition"></span>
+          <span class="text-[10px] leading-tight truncate ${isCurrent ? 'font-semibold text-[var(--primary)]' : 'font-medium text-[var(--foreground)] group-hover:text-[var(--primary)]'}">${label}</span>
+          <span class="text-[9px] leading-none truncate text-[var(--muted-foreground)]">${genLbl}</span>
+        </button>
+      `;
+    } else {
+      segs += `
+        <div class="shrink-0 min-w-[44px] flex flex-col gap-1 text-left select-none opacity-60">
+          <span class="h-1.5 w-full rounded-full ${barCls}"></span>
+          <span class="text-[10px] leading-tight text-[var(--muted-foreground)]">—</span>
+          <span class="text-[9px] leading-none truncate text-[var(--muted-foreground)]">${genLbl}</span>
+        </div>
+      `;
+    }
+  }
+
+  const headerSub = [p.dates, p.relation].filter(Boolean).join(' · ');
+  const canTreeFocus = (p.parents || []).length > 0;
+
+  document.getElementById('modal-header').innerHTML = `
+    <div class="px-2 sm:px-3 pt-2 pb-3 space-y-2.5">
+      <div class="flex items-center gap-2">
+        <button onclick="closeModal()" aria-label="Back" class="w-10 h-10 rounded-full flex items-center justify-center text-[var(--foreground)] hover:bg-[var(--background)] cursor-pointer shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+        ${p.avatar ? avatarHTML(p, 'w-10 h-10') : ''}
+        <div class="min-w-0 flex-1">
+          <h2 class="text-lg font-medium text-[var(--foreground)] truncate">${p.name}</h2>
+          <div class="text-xs text-[var(--muted-foreground)] truncate">${headerSub}</div>
+        </div>
+        ${canTreeFocus ? `<button onclick="showInTree('${p.id}')" title="Center tree on ${p.name}" aria-label="Center tree on ${p.name}" class="w-9 h-9 rounded-full flex items-center justify-center text-[var(--muted-foreground)] hover:text-[var(--primary)] hover:bg-[var(--background)] cursor-pointer shrink-0"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h6m0 0V6h10M10 12v6h10"/></svg></button>` : ''}
+        ${certBadge(p.certainty)}
+      </div>
+      <div class="px-2 flex items-start gap-2.5">
+        <div id="lineage-bar" class="flex items-start gap-1.5 flex-1 overflow-x-auto no-scrollbar pb-0.5">${segs}</div>
+        <span class="text-[11px] font-medium text-[var(--muted-foreground)] shrink-0 pt-0.5 tabular-nums">Gen ${p.gen}/${MAX_GEN}</span>
+      </div>
+    </div>
+  `;
+
+  const child = getDirectChild(p.id);
+  const parents = (p.parents || []).map(pid => peopleMap[pid]).filter(Boolean);
+  const downHtml = child ? `
+    <div class="flex flex-col items-start gap-0.5 min-w-0">
+      <span class="text-[10px] font-medium uppercase tracking-wider text-[var(--muted-foreground)] px-1">Down · Gen ${child.gen}</span>
+      <button onclick="openPerson('${child.id}', { keepTab: true })" title="Step down 1 level to ${child.name}" class="inline-flex items-center gap-1 h-8 px-2.5 rounded-full text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] hover:border-[var(--primary)] hover:text-[var(--primary)] transition cursor-pointer max-w-[140px] sm:max-w-[180px]">
+        <svg class="w-3.5 h-3.5 shrink-0 text-[var(--muted-foreground)]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m0 0l-5-5m5 5l5-5"/></svg>
+        <span class="truncate">${SEG_NAMES[child.id] || child.knownAs}</span>
+      </button>
+    </div>
+  ` : `
+    <div class="flex flex-col items-start gap-0.5 min-w-0">
+      <span class="text-[10px] font-medium uppercase tracking-wider text-[var(--muted-foreground)] px-1">Gen 1</span>
+      <span class="inline-flex items-center h-8 px-1 text-xs text-[var(--muted-foreground)] select-none">Tree root</span>
+    </div>
+  `;
+
+  const upHtml = parents.length ? `
+    <div class="flex flex-col items-end gap-0.5 min-w-0 ml-auto">
+      <span class="text-[10px] font-medium uppercase tracking-wider text-[var(--muted-foreground)] px-1">Up · Gen ${parents[0].gen}</span>
+      <div class="flex items-center justify-end gap-1.5 flex-wrap">
+        ${parents.map(par => {
+          const isLead = par.certainty === 'Strong lead';
+          const pillCls = isLead
+            ? 'bg-[var(--background)] border border-dashed border-[var(--error)] text-[var(--error)] hover:bg-[var(--error-container)]'
+            : 'bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-90';
+          return `
+            <button onclick="openPerson('${par.id}', { keepTab: true })" title="Step up 1 level to ${par.name}" class="inline-flex items-center gap-1 h-8 px-2.5 rounded-full text-xs font-medium transition cursor-pointer max-w-[130px] sm:max-w-[165px] ${pillCls}">
+              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m0 0l-5 5m5-5l5 5"/></svg>
+              <span class="truncate">${SEG_NAMES[par.id] || par.knownAs}</span>
+            </button>
+          `;
+        }).join('')}
+      </div>
+    </div>
+  ` : `
+    <div class="flex flex-col items-end gap-0.5 min-w-0 ml-auto">
+      <span class="text-[10px] font-medium uppercase tracking-wider text-[var(--muted-foreground)] px-1">Gen ${p.gen}</span>
+      <span class="inline-flex items-center h-8 px-1 text-xs text-[var(--muted-foreground)] select-none">Top of recorded line</span>
+    </div>
+  `;
+
+  document.getElementById('modal-tree-nav').innerHTML = downHtml + upHtml;
+
+  document.getElementById('person-modal').classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+  switchModalTab(targetTab);
+  document.getElementById('modal-body').scrollTop = 0;
+
+  requestAnimationFrame(() => {
+    const activeSeg = document.querySelector('#lineage-bar [data-seg-active="1"]');
+    if (activeSeg) activeSeg.scrollIntoView({ behavior: 'instant', inline: 'center', block: 'nearest' });
+  });
+
+  if (!skipHistory && id !== prevId) {
+    pushNavState(currentView, id);
+  }
+}
+
+function hideModal() {
+  activePersonId = null;
+  document.getElementById('person-modal').classList.add('hidden');
+  document.body.style.overflow = treeFullscreen ? 'hidden' : '';
+}
+
+function closeModal() {
+  if (!activePersonId) return;
+  if (historyDepth > 0 && history.state && history.state.personId) {
+    history.back();
+  } else {
+    hideModal();
+    try {
+      history.replaceState({ view: currentView, personId: null }, '', `#${VIEW_HASH[currentView] || 'people'}`);
+    } catch (e) {}
+  }
+}
+
+function jumpToPlace(placeId) {
+  hideModal();
+  if (mapBranch !== 'all' && placesById[placeId] && placesById[placeId].branch !== mapBranch) {
+    setMapBranch('all');
+  }
+  switchView('map');
+  requestAnimationFrame(() => selectPlace(placeId, true));
+}
+
+let docLightboxOpen = false;
+
+function openDocLightbox(scanId) {
+  const doc = DOC_SCANS[scanId];
+  if (!doc) return;
+  docLightboxOpen = true;
+  document.getElementById('doc-lb-title').textContent = doc.title;
+  document.getElementById('doc-lb-ref').textContent = doc.ref;
+  const img = document.getElementById('doc-lb-img');
+  const hint = document.getElementById('doc-lb-hint');
+  img.src = doc.src.startsWith('data:') ? doc.src : (ASSET_BASE + doc.src);
+  img.alt = doc.title;
+  img.className = doc.wide
+    ? 'min-w-[820px] w-full h-auto block'
+    : 'max-h-[64vh] w-auto max-w-full mx-auto block rounded-lg';
+  hint.textContent = doc.wide
+    ? 'Scroll horizontally on mobile to inspect every handwritten column at full resolution.'
+    : doc.caption;
+  document.getElementById('doc-lb-trans').innerHTML = `
+    <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)] mb-1">Transcription &amp; Archival Notes</div>
+    <div class="divide-y divide-[var(--border)]">
+      ${doc.fields.map(([k, v]) => `
+        <div class="py-1.5 flex flex-col sm:flex-row sm:gap-4">
+          <span class="sm:w-40 font-medium text-[var(--muted-foreground)] shrink-0">${k}</span>
+          <span class="text-[var(--foreground)]">${v}</span>
+        </div>
+      `).join('')}
+    </div>
+  `;
+  document.getElementById('doc-lightbox').classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeDocLightbox() {
+  docLightboxOpen = false;
+  document.getElementById('doc-lightbox').classList.add('hidden');
+  document.body.style.overflow = (activePersonId || treeFullscreen) ? 'hidden' : '';
+}
+
+function docScanCardHTML(scanId) {
+  const doc = DOC_SCANS[scanId];
+  if (!doc) return '';
+  const src = doc.src.startsWith('data:') ? doc.src : (ASSET_BASE + doc.src);
+  return `
+    <button onclick="openDocLightbox('${scanId}')" class="w-full text-left rounded-xl border border-[var(--border)] bg-[var(--background)] overflow-hidden hover:border-[var(--primary)] transition cursor-pointer group block">
+      <div class="bg-white p-1.5 border-b border-[var(--border)]">
+        <img src="${src}" alt="${doc.title}" class="w-full ${doc.wide ? 'h-auto' : 'max-h-56 object-contain'} block rounded-sm mx-auto" loading="lazy" />
+      </div>
+      <div class="px-3 py-2 flex items-center justify-between gap-2">
+        <div class="min-w-0">
+          <div class="text-xs font-medium text-[var(--foreground)] truncate">${doc.title}</div>
+          <div class="text-[11px] text-[var(--muted-foreground)] truncate">${doc.caption}</div>
+        </div>
+        <span class="shrink-0 text-xs font-medium text-[var(--link)] group-hover:underline">Inspect ↗</span>
+      </div>
+    </button>
+  `;
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    if (docLightboxOpen) closeDocLightbox();
+    else if (activePersonId) closeModal();
+    else if (treeFullscreen) toggleTreeFullscreen();
+  }
+});
+
+function switchModalTab(tab) {
+  activeModalTab = tab;
+  document.querySelectorAll('.mtab-btn').forEach(btn => {
+    const active = btn.dataset.mtab === tab;
+    btn.style.borderBottom = active ? '3px solid var(--primary)' : '3px solid transparent';
+    btn.style.color = active ? 'var(--primary)' : 'var(--muted-foreground)';
+  });
+
+  const p = peopleMap[activePersonId];
+  const body = document.getElementById('modal-body');
+
+  if (tab === 'story') {
+    const linkedPlaces = PLACES.filter(pl => pl.people.includes(p.id));
+    const scanIds = (p.docScans || []).filter(id => DOC_SCANS[id]);
+    body.innerHTML = `
+      <div class="prose-story text-[var(--foreground)]">
+        ${p.story.map(par => `<p>${par}</p>`).join('')}
+      </div>
+      ${scanIds.length ? `
+        <div class="mt-4 pt-3 border-t border-[var(--border)] space-y-2">
+          <div class="text-[11px] font-medium uppercase tracking-wider text-[var(--muted-foreground)]">Primary Document &amp; Family Scans</div>
+          ${scanIds.map(id => docScanCardHTML(id)).join('')}
+        </div>
+      ` : ''}
+      ${linkedPlaces.length ? `
+        <div class="mt-4 pt-3 border-t border-[var(--border)] space-y-1.5">
+          <div class="text-[11px] font-medium uppercase tracking-wider text-[var(--muted-foreground)]">Mapped Locations</div>
+          <div class="flex flex-wrap gap-1.5">
+            ${linkedPlaces.map(pl => `<button onclick="jumpToPlace('${pl.id}')" class="h-8 px-3 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">${pl.name}</button>`).join('')}
+          </div>
+        </div>
+      ` : ''}
+    `;
+  } else if (tab === 'family') {
+    const parentsObjs = (p.parents || []).map(id => peopleMap[id]).filter(Boolean);
+    const spousesObjs = (p.spouses || []).map(id => peopleMap[id]).filter(Boolean);
+    const childrenObjs = PEOPLE.filter(cand => (cand.parents || []).includes(p.id));
+    const pShort = (SEG_NAMES[p.id] || p.knownAs).replace(/\s*\(\d+\)$/, '');
+
+    const vitalRows = Object.entries(p.vitals || {}).map(([k, v]) => `
+      <div class="py-2.5 flex flex-col sm:flex-row sm:gap-4 text-xs sm:text-sm">
+        <div class="sm:w-32 font-medium text-[var(--muted-foreground)] shrink-0">${k}</div>
+        <div class="text-[var(--foreground)]">${v}</div>
+      </div>
+    `).join('');
+
+    body.innerHTML = `
+      <div class="space-y-5">
+        <div class="divide-y divide-[var(--border)] border-y border-[var(--border)]">
+          <div class="py-2.5 flex flex-col sm:flex-row sm:gap-4 text-xs sm:text-sm">
+            <div class="sm:w-32 font-medium text-[var(--muted-foreground)] shrink-0">Summary</div>
+            <div class="text-[var(--foreground)]">${p.occupation}</div>
+          </div>
+          ${vitalRows}
+        </div>
+
+        ${parentsObjs.length ? `
+          <div class="space-y-1.5">
+            <div class="text-xs font-medium uppercase tracking-wider text-[var(--muted-foreground)]">Parents</div>
+            <div class="rounded-xl border border-[var(--border)] overflow-hidden divide-y divide-[var(--border)]">
+              ${parentsObjs.map(obj => {
+                const info = computeParentAgeAtChildBirth(obj.id, p.id);
+                const badge = info ? `Age ${info.approx ? '~' : ''}${info.age} at ${pShort}’s birth` : '';
+                return personRowHTML(obj, badge);
+              }).join('')}
+            </div>
+          </div>
+        ` : ''}
+
+        ${spousesObjs.length ? `
+          <div class="space-y-1.5">
+            <div class="text-xs font-medium uppercase tracking-wider text-[var(--muted-foreground)]">Spouse</div>
+            <div class="rounded-xl border border-[var(--border)] overflow-hidden divide-y divide-[var(--border)]">
+              ${spousesObjs.map(obj => personRowHTML(obj)).join('')}
+            </div>
+          </div>
+        ` : ''}
+
+        ${childrenObjs.length ? `
+          <div class="space-y-1.5">
+            <div class="text-xs font-medium uppercase tracking-wider text-[var(--muted-foreground)]">Direct-line child</div>
+            <div class="rounded-xl border border-[var(--border)] overflow-hidden divide-y divide-[var(--border)]">
+              ${childrenObjs.map(obj => {
+                const info = computeParentAgeAtChildBirth(p.id, obj.id);
+                const badge = info ? `Born when ${pShort} was ${info.approx ? '~' : ''}${info.age}` : '';
+                return personRowHTML(obj, badge);
+              }).join('')}
+            </div>
+          </div>
+        ` : ''}
+
+        ${(p.childrenText && p.childrenText.length) ? `
+          <div class="space-y-1">
+            <div class="text-xs font-medium uppercase tracking-wider text-[var(--muted-foreground)]">All known children</div>
+            <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm text-[var(--foreground)]">
+              ${p.childrenText.map(c => `<li>${c}</li>`).join('')}
+            </ul>
+          </div>
+        ` : ''}
+
+        ${(p.siblingsText && p.siblingsText.length) ? `
+          <div class="space-y-1">
+            <div class="text-xs font-medium uppercase tracking-wider text-[var(--muted-foreground)]">Siblings</div>
+            <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm text-[var(--foreground)]">
+              ${p.siblingsText.map(s => `<li>${s}</li>`).join('')}
+            </ul>
+          </div>
+        ` : ''}
+      </div>
+    `;
+  } else if (tab === 'certainty') {
+    body.innerHTML = `
+      <div class="space-y-3">
+        ${p.certaintyNotes.map(n => `
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)] text-xs sm:text-sm text-[var(--foreground)] leading-relaxed">
+            ${n}
+          </div>
+        `).join('')}
+      </div>
+    `;
+  } else if (tab === 'records') {
+    body.innerHTML = `
+      <div class="divide-y divide-[var(--border)] border-y border-[var(--border)]">
+        ${p.records.map(r => `
+          <div class="py-3.5 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-semibold text-[var(--foreground)]">${r.type}${r.date ? ` · ${r.date}` : ''}</span>
+              <span class="text-xs text-[var(--muted-foreground)]">${r.source}</span>
+            </div>
+            ${r.ref && r.ref !== r.source ? `<div class="text-xs font-mono text-[var(--muted-foreground)]">${r.ref}</div>` : ''}
+            <p class="text-xs sm:text-sm text-[var(--foreground)] leading-relaxed pt-0.5">${r.text}</p>
+            ${r.docScan && DOC_SCANS[r.docScan] ? `<div class="pt-1.5">${docScanCardHTML(r.docScan)}</div>` : ''}
+            ${r.url ? `<div class="pt-1"><a href="${r.url}" target="_blank" rel="noopener" class="text-xs font-medium text-[var(--link)] hover:underline">Source database ↗</a></div>` : ''}
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }
+}
+
+// =========================================================================
+// ONE-CLICK GOOGLE MAPS KML DOWNLOADER (IDENTICAL TO STANDALONE KML FILE)
+// =========================================================================
+function escapeXml(str) {
+  return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function generateKmlString() {
+  const folderDefs = [
+    { key: 'eva',       name: 'Eva & Parents — Hambrook & Downend (1907–2006)', style: '#style-eva' },
+    { key: 'scudamore', name: 'Scudamore — Downend, Chipping Sodbury & Upton Scudamore', style: '#style-scudamore' },
+    { key: 'haskins',   name: 'Haskins — Highworth & Wiltshire (1871–1974)', style: '#style-haskins' },
+    { key: 'werrett',   name: 'Werrett — Chipping Sodbury (c. 1844)', style: '#style-werrett' },
+    { key: 'whittern',  name: 'Whittern — Tetbury & Gloucestershire', style: '#style-whittern' }
+  ];
+
+  const foldersXml = folderDefs.map(f => {
+    const items = PLACES.filter(pl => pl.branch === f.key).map(pl => {
+      const names = pl.people.map(id => peopleMap[id] ? peopleMap[id].name : id).join(', ');
+      return `      <Placemark>
+        <name>${escapeXml(pl.name)}</name>
+        <styleUrl>${f.style}</styleUrl>
+        <description><![CDATA[Address: ${pl.address}\nDates: ${pl.dates}\nPeople: ${names}\n\n${pl.desc}]]></description>
+        <Point><coordinates>${pl.lon},${pl.lat},0</coordinates></Point>
+      </Placemark>`;
+    }).join('\n');
+    return `    <Folder>\n      <name>${escapeXml(f.name)}</name>\n${items}\n    </Folder>`;
+  }).join('\n');
+
+  const linesXml = MIGRATIONS.map(m => {
+    const a = placesById[m.from], b = placesById[m.to];
+    if (!a || !b) return '';
+    return `      <Placemark>
+        <name>${escapeXml(a.name + ' → ' + b.name)}</name>
+        <styleUrl>#style-${m.branch}</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>${a.lon},${a.lat},0 ${b.lon},${b.lat},0</coordinates></LineString>
+      </Placemark>`;
+  }).join('\n');
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>The Scudamore &amp; Whittern Family — Ancestral Places</name>
+    <description>${PLACES.length} ancestral locations across Gloucestershire, Bristol, and Wiltshire traced across 5 generations (plus Upton Scudamore, 1086).</description>
+    <Style id="style-eva"><IconStyle><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon></IconStyle><LineStyle><color>ff0074e3</color><width>2.5</width></LineStyle></Style>
+    <Style id="style-scudamore"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon></IconStyle><LineStyle><color>ffe8731a</color><width>2.5</width></LineStyle></Style>
+    <Style id="style-haskins"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ltblu-circle.png</href></Icon></IconStyle><LineStyle><color>ff6b7900</color><width>2.5</width></LineStyle></Style>
+    <Style id="style-werrett"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon></IconStyle><LineStyle><color>ffce3084</color><width>2.5</width></LineStyle></Style>
+    <Style id="style-whittern"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon></IconStyle><LineStyle><color>ff388018</color><width>2.5</width></LineStyle></Style>
+${foldersXml}
+    <Folder>
+      <name>Generational Migration Paths</name>
+${linesXml}
+    </Folder>
+  </Document>
+</kml>`;
+}
+
+function downloadKML() {
+  const kml = generateKmlString();
+  const blob = new Blob([kml], { type: 'application/vnd.google-earth.kml+xml' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'scudamore_ancestral_places.kml';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+init();
+
+let deferredInstallPrompt = null;
+const isStandalonePwa = () =>
+  window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+const isIosSafari = () =>
+  /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
+
+function showPwaInstallBtn() {
+  if (isStandalonePwa()) return;
+  const btn = document.getElementById('pwa-install-btn');
+  if (!btn) return;
+  btn.classList.remove('hidden');
+  btn.classList.add('inline-flex');
+}
+
+function hidePwaInstallBtn() {
+  const btn = document.getElementById('pwa-install-btn');
+  if (btn) {
+    btn.classList.add('hidden');
+    btn.classList.remove('inline-flex');
+  }
+  dismissIosInstallHint();
+}
+
+function dismissIosInstallHint() {
+  const hint = document.getElementById('pwa-ios-hint');
+  if (hint) {
+    hint.classList.add('hidden');
+    hint.classList.remove('flex');
+  }
+}
+
+async function promptPwaInstall() {
+  if (deferredInstallPrompt) {
+    deferredInstallPrompt.prompt();
+    try {
+      const choice = await deferredInstallPrompt.userChoice;
+      if (choice && choice.outcome === 'accepted') hidePwaInstallBtn();
+    } catch (e) {}
+    deferredInstallPrompt = null;
+  } else if (isIosSafari()) {
+    const hint = document.getElementById('pwa-ios-hint');
+    if (hint) {
+      const showing = !hint.classList.contains('hidden');
+      hint.classList.toggle('hidden', showing);
+      hint.classList.toggle('flex', !showing);
+    }
+  }
+}
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredInstallPrompt = e;
+  showPwaInstallBtn();
+});
+
+window.addEventListener('appinstalled', () => {
+  deferredInstallPrompt = null;
+  hidePwaInstallBtn();
+});
+
+if (isIosSafari() && !isStandalonePwa()) {
+  showPwaInstallBtn();
+}
+
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => {});
+  });
+}
+</script>
+</body>
+</html>
