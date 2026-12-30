@@ -1,4 +1,4 @@
-const CACHE_NAME = 'scudamore-family-v1';
+const CACHE_NAME = 'scudamore-family-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
