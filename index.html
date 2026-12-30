@@ -309,7 +309,7 @@
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden md-elev-1">
         <div id="places-map-canvas" class="w-full h-[420px] sm:h-[500px] bg-[var(--background)] relative z-0"></div>
         <div class="px-4 py-3 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-2">
-          <div class="text-xs text-[var(--muted-foreground)]">9 ancestral locations across South Gloucestershire, Bristol &amp; Wiltshire</div>
+          <div class="text-xs text-[var(--muted-foreground)]">13 ancestral locations across Gloucestershire, Bristol, Bath &amp; Wiltshire</div>
           <button onclick="downloadKML()" class="inline-flex items-center gap-1.5 h-9 px-4 rounded-full text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 active:opacity-75 cursor-pointer">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
             <span>Download KML</span>
@@ -319,7 +319,7 @@
 
       <!-- Branch Filter Chips for Place Directory -->
       <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="map-branch-filters">
-        <button onclick="setMapBranch('all')" data-mb="all" class="mb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer">All (9)</button>
+        <button onclick="setMapBranch('all')" data-mb="all" class="mb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer">All (13)</button>
         <button onclick="setMapBranch('eva')" data-mb="eva" class="mb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer">Hambrook</button>
         <button onclick="setMapBranch('scudamore')" data-mb="scudamore" class="mb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer">Scudamore</button>
         <button onclick="setMapBranch('haskins')" data-mb="haskins" class="mb-btn shrink-0 h-8 px-3 rounded-lg text-xs font-medium border border-[var(--border)] cursor-pointer">Haskins</button>
@@ -339,24 +339,24 @@
       <!-- Overall Narrative Arc -->
       <article class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3 md-elev-1">
         <div class="space-y-1">
-          <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">The Overall Arc · 1840s–2006 (Roots to 1086)</div>
-          <h2 class="text-base sm:text-lg font-medium text-[var(--foreground)]">From Norman Upton Scudamore &amp; Cotswold Market Towns to Bromley Farm, Downend</h2>
+          <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">The Overall Arc · 1708–2006 (9 Generations · Roots to 1086)</div>
+          <h2 class="text-base sm:text-lg font-medium text-[var(--foreground)]">From Frampton Cotterell Feltmakers &amp; Cotswold Thatchers to Bromley Farm, Downend</h2>
         </div>
         <div class="prose-story text-[var(--foreground)]">
           <p>
             Both sides of <a href="#person:eva" onclick="openPerson('eva');return false;">Eva’s</a> family converge in the green countryside just north-east of Bristol — where <a href="#person:godfrey-scudamore" onclick="openPerson('godfrey-scudamore');return false;">Godfrey William Richard Scudamore</a> (1907–1964) and <a href="#person:josephine-whittern" onclick="openPerson('josephine-whittern');return false;">Josephine Elizabeth “Squiff” Whittern</a> (1909–2006) were both registered as infants in the <strong>Keynsham</strong> district, married in 1941, and made their home at <strong>The Old Mill, Hambrook</strong>.
           </p>
           <p>
-            <strong>The Scudamores of Downend, Chipping Sodbury &amp; Frampton Cotterell:</strong> Godfrey was the sixth of eight children of Chipping Sodbury tailor <a href="#person:albert-scudamore" onclick="openPerson('albert-scudamore');return false;">Albert William Scudamore</a> (1870–1928) and <a href="#person:edith-haskins" onclick="openPerson('edith-haskins');return false;">Edith Clara Haskins</a> (1871–1974, who married in Highworth, Wiltshire in 1895 and lived to <strong>age 102</strong>!). Together with his brothers at <strong>The Laurels, Mangotsfield</strong> and later <strong>Bromley Farm, Downend</strong>, the Scudamores became local institutions as market gardeners, tailors, and timber merchants — while brother <strong>Alex</strong> (1901–1970) left 125 annotated family photographs, including his August 1935 pilgrimage to <strong>Upton Scudamore Church, Wiltshire</strong>. Behind Albert stood <a href="#person:william-scudamore" onclick="openPerson('william-scudamore');return false;">William Scudamore</a> (<code>FCL [91]</code>) and <a href="#person:hannah-werrett" onclick="openPerson('hannah-werrett');return false;">Hannah Werrett</a> (m. 1863, Chipping Sodbury) — part of the South Gloucestershire <strong>Frampton Cotterell &amp; Westerleigh</strong> Scudamore/Skidmore clan documented from the 1680s and historically linked to <strong>Ralph of Upton Scudamore</strong> in William the Conqueror’s 1086 Domesday Book!
+            <strong>The Scudamores &amp; Skidmores of Frampton Cotterell, Yate &amp; Downend (1708–1964):</strong> Behind Godfrey and his famous market-gardening brothers at <strong>The Laurels, Mangotsfield</strong> and <strong>Bromley Farm, Downend</strong> stood six generations of South Gloucestershire craftsmen. His father, Chipping Sodbury tailor <a href="#person:albert-scudamore" onclick="openPerson('albert-scudamore');return false;">Albert William Scudamore</a> (1870–1928, buried at St Mary’s, Yate), married <a href="#person:edith-haskins" onclick="openPerson('edith-haskins');return false;">Edith Clara Haskins</a> (1871–1974, who lived to <strong>age 102</strong>). Albert’s father <a href="#person:william-scudamore" onclick="openPerson('william-scudamore');return false;">William Scudamore [91]</a> (1837–1874, Tailor) was born <em>William Skidmore</em> to feltmaker <a href="#person:luke-skidmore" onclick="openPerson('luke-skidmore');return false;">Luke Skidmore</a> (1803–1861) and <a href="#person:ann-hale" onclick="openPerson('ann-hale');return false;">Ann Hale</a> of Goose Green, Frampton Cotterell — permanently adopting the historic <strong>Scudamore</strong> spelling in the 1850s and marrying Yate dressmaker <a href="#person:hannah-werrett" onclick="openPerson('hannah-werrett');return false;">Hannah Werrett</a> (bap. 1841, daughter of Yate haulier <a href="#person:richard-werrett" onclick="openPerson('richard-werrett');return false;">Richard Werrett</a> &amp; <a href="#person:mary-kent" onclick="openPerson('mary-kent');return false;">Mary Kent</a>, m. 1818). The Frampton Cotterell Skidmore/Scudamore One-Name Study traces Luke’s line back through <a href="#person:george-skidmore-20" onclick="openPerson('george-skidmore-20');return false;">George [20]</a> (1773–1849), <a href="#person:daniel-skidmore-11" onclick="openPerson('daniel-skidmore-11');return false;">Daniel [11]</a>, and <a href="#person:daniel-skidmore-5" onclick="openPerson('daniel-skidmore-5');return false;">Daniel [5]</a> (1712–1784) to feltmaker <a href="#person:william-skidmore-2" onclick="openPerson('william-skidmore-2');return false;">William Skidmore [2]</a> &amp; <a href="#person:hester-price" onclick="openPerson('hester-price');return false;">Hester Price</a> (m. 1708) — historically rooted in adjoining Westerleigh and the Norman manor of <strong>Upton Scudamore</strong> (1086 Domesday Book)!
           </p>
           <p>
-            <strong>The Whitterns of Tetbury &amp; Mesopotamia:</strong> Squiff’s father, <a href="#person:william-whittern" onclick="openPerson('william-whittern');return false;">William Whittern</a>, came from a Cotswold family rooted in <strong>Tetbury</strong> and served as a groom tending war horses in <strong>Mesopotamia</strong> during the First World War. Her mother had been widowed before marrying William — leaving a lively family tale of older half-brothers met later in life, including a seafarer out of China who famously raided Ann’s bottle of cooking brandy in the wardrobe.
+            <strong>The Whitterns of Hawkesbury, Luckington, Tetbury &amp; Mesopotamia (1781–2006):</strong> Squiff’s father <a href="#person:william-whittern" onclick="openPerson('william-whittern');return false;">William Whittern</a> served as a WWI groom tending war horses in <strong>Mesopotamia</strong>. Census research uncovered a striking match right beside Tetbury: <strong>William Henry Whittern</strong> (b. Q1 1880, Luckington, Wilts), son of Hawkesbury-born driver <a href="#person:walter-whittern" onclick="openPerson('walter-whittern');return false;">Walter Whittern</a> and Luckington dressmaker <a href="#person:josephine-whittern-sr" onclick="openPerson('josephine-whittern-sr');return false;">Josephine</a> (1881 Bath Census), who was raised in 1891 at Hawkesbury by his grandparents <a href="#person:william-whittern-1815" onclick="openPerson('william-whittern-1815');return false;">William</a> (76, Thatcher) and <a href="#person:elizabeth-whittern-1816" onclick="openPerson('elizabeth-whittern-1816');return false;">Elizabeth</a> — explaining both of Squiff’s given names!
           </p>
         </div>
         <div class="pt-2 border-t border-[var(--border)] flex flex-wrap gap-1.5">
-          <button onclick="openPerson('william-scudamore')" class="h-7 px-2.5 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">1086 / 1695 · Upton Scudamore &amp; Frampton Cotterell</button>
-          <button onclick="openPerson('albert-scudamore')" class="h-7 px-2.5 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">1870 · Chipping Sodbury Tailor</button>
-          <button onclick="openPerson('william-whittern')" class="h-7 px-2.5 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">1914–18 · Mesopotamia War Horses</button>
+          <button onclick="openPerson('william-skidmore-2')" class="h-7 px-2.5 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">1708 · Feltmaker William Skidmore [2]</button>
+          <button onclick="openPerson('richard-werrett')" class="h-7 px-2.5 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">1818 · Yate Haulier &amp; Dressmakers</button>
+          <button onclick="openPerson('william-whittern-1815')" class="h-7 px-2.5 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">1880–91 · Hawkesbury Thatcher &amp; “Josephine”</button>
           <button onclick="openPerson('godfrey-scudamore')" class="h-7 px-2.5 rounded-lg text-xs font-medium bg-[var(--background)] border border-[var(--border)] text-[var(--link)] cursor-pointer">1939–44 · Mangotsfield &amp; Bromley Farm</button>
         </div>
       </article>
@@ -367,24 +367,20 @@
     <!-- Collapsible Next Verification Targets -->
     <details id="brick-walls-footer" class="bg-[var(--card)] border border-[var(--border)] rounded-2xl px-4 py-3 md-elev-1">
       <summary class="text-xs font-medium text-[var(--muted-foreground)] cursor-pointer select-none">
-        Next GRO certificates &amp; census targets (4 high-impact unlocks)
+        Next GRO certificates &amp; census targets (3 remaining high-impact unlocks)
       </summary>
       <div class="mt-3 space-y-2 text-xs text-[var(--muted-foreground)] leading-relaxed">
         <div class="pt-2 border-t border-[var(--border)]">
           <div class="font-medium text-[var(--foreground)]">1. Josephine E. Whittern — Birth (Q4 1909, Keynsham · £3 GRO PDF)</div>
-          <div>Immediately reveals <strong>Squiff’s mother’s full name</strong> (maiden &amp; widowed surname), William Whittern’s exact trade &amp; address in Nov 1909, and unlocks the seafaring half-brothers! <span class="font-mono text-[var(--link)]">Vol 5c, p. 484</span></div>
+          <div>Reveals <strong>Squiff’s mother’s full name</strong> (maiden &amp; widowed surname), locks William (Henry) Whittern’s exact trade &amp; address in Nov 1909, and unlocks the seafaring half-brothers! <span class="font-mono text-[var(--link)]">Vol 5c, p. 484</span></div>
         </div>
         <div class="pt-2 border-t border-[var(--border)]">
-          <div class="font-medium text-[var(--foreground)]">2. 1911 Census — William &amp; Josephine Whittern (Keynsham / Gloucestershire)</div>
-          <div>Confirms William Whittern’s exact birth year &amp; Tetbury/Hawkesbury birthplace (to match his <strong>WWI Mesopotamia Medal Index Card</strong>) and lists any older half-brothers living at home.</div>
+          <div class="font-medium text-[var(--foreground)]">2. Albert William Scudamore &amp; Edith Clara Haskins — Marriage (Q4 1895, Highworth)</div>
+          <div>Names Edith Clara’s father &amp; occupation — solving the Haskins/Hoskins mystery left open in Uncle Alex’s 125-photo archive! <span class="font-mono text-[var(--link)]">Vol 5a, p. 40</span></div>
         </div>
         <div class="pt-2 border-t border-[var(--border)]">
-          <div class="font-medium text-[var(--foreground)]">3. Albert William Scudamore &amp; Edith Clara Haskins — Marriage (Q4 1895, Highworth)</div>
-          <div>Names Edith Clara’s father &amp; occupation — solving the Haskins/Hoskins mystery left open in Uncle Alex’s photo archive! <span class="font-mono text-[var(--link)]">Vol 5a, p. 40</span></div>
-        </div>
-        <div class="pt-2 border-t border-[var(--border)]">
-          <div class="font-medium text-[var(--foreground)]">4. William Scudamore &amp; Hannah Werrett — Marriage (Q3 1863, Chipping Sodbury)</div>
-          <div>Names William Scudamore’s (<code>FCL [91]</code>) father &amp; trade, bridging straight into the earlier Frampton Cotterell Scudamore generations (1695–1860). <span class="font-mono text-[var(--link)]">Vol 6a, p. 337</span></div>
+          <div class="font-medium text-[var(--foreground)]">3. 1911 Census &amp; Pre-1813 Yate / Hawkesbury Parish Registers</div>
+          <div>Confirms William (Henry) Whittern’s 1911 Keynsham household (and WWI Mesopotamia Medal Index Card), checks Josephine’s maiden surname (possibly <em>Telling</em>), and pushes Richard Werrett (b. c. 1791, Yate) back into the 1700s.</div>
         </div>
       </div>
     </details>
@@ -435,7 +431,7 @@
 
 <script>
 // =========================================================================
-// SCUDAMORE & WHITTERN ARCHIVE DATA (5 GENERATIONS · 1840s–2006)
+// SCUDAMORE & WHITTERN ARCHIVE DATA (9 GENERATIONS · 1708–2006)
 // =========================================================================
 
 const BRANCH_META = {
@@ -445,7 +441,7 @@ const BRANCH_META = {
     "hex": "#e37400"
   },
   "scudamore": {
-    "label": "Scudamore — Downend & Chipping Sodbury",
+    "label": "Scudamore & Skidmore — Frampton Cotterell & Downend (1708–1964)",
     "colorVar": "--chart-1",
     "hex": "#1a73e8"
   },
@@ -455,12 +451,12 @@ const BRANCH_META = {
     "hex": "#00796b"
   },
   "werrett": {
-    "label": "Werrett — Chipping Sodbury (c. 1844)",
+    "label": "Werrett & Kent — Yate & Chipping Sodbury (1791–1863)",
     "colorVar": "--chart-5",
     "hex": "#8430ce"
   },
   "whittern": {
-    "label": "Whittern — Tetbury & Mesopotamia",
+    "label": "Whittern — Hawkesbury, Luckington & Tetbury (1781–2006)",
     "colorVar": "--chart-2",
     "hex": "#188038"
   }
@@ -498,7 +494,7 @@ const PEOPLE = [
     },
     "story": [
       "Born in 1942 in South Gloucestershire to <a href=\"#person:godfrey-scudamore\" onclick=\"openPerson('godfrey-scudamore');return false;\">Godfrey William Richard Scudamore</a> and <a href=\"#person:josephine-whittern\" onclick=\"openPerson('josephine-whittern');return false;\">Josephine Elizabeth “Squiff” Whittern</a>, Eva grew up in the countryside just north-east of Bristol — surrounded by her Scudamore uncles’ market gardens at Mangotsfield and Bromley Farm, Downend.",
-      "This starter archive was launched from Eva’s December 2026 family notes — turning a handful of dates, nicknames, and family stories into a living map spanning Downend, Hambrook, Chipping Sodbury, Frampton Cotterell, Tetbury, Highworth, and even the Norman village of <strong>Upton Scudamore</strong> in Wiltshire."
+      "This archive began from Eva’s December 2026 family notes and now traces nine generations across South Gloucestershire, Bristol, Bath, and Wiltshire — from Frampton Cotterell feltmakers in <strong>1708</strong> and Yate hauliers in <strong>1791</strong> to Hawkesbury thatchers and the Norman village of <strong>Upton Scudamore</strong> (1086)."
     ],
     "certaintyNotes": [
       "<strong>Direct family details:</strong> Confirmed directly by Eva and corroborated by GRO birth registration (Sodbury, 1942) and local Downend/Bromley Heath family accounts."
@@ -597,7 +593,7 @@ const PEOPLE = [
     "certainty": "Certain",
     "dates": "20 Nov 1909 – 7 Nov 2006",
     "occupation": "Daughter of WWI Mesopotamia groom William Whittern; lived to age 96",
-    "summary": "Affectionately known as “Squiff”; born 20 November 1909 in the Keynsham registration district (the same district as Godfrey!), daughter of William Whittern (whose family came from Tetbury) and a widowed mother. Married Godfrey William Richard Scudamore in 1941, lived at The Old Mill, Hambrook, and died in Bristol on 7 November 2006 aged 96.",
+    "summary": "Affectionately known as “Squiff”; born 20 November 1909 in the Keynsham registration district (the same district as Godfrey!), daughter of William Whittern and a widowed mother — her distinctive name “Josephine Elizabeth” echoes her paternal grandmother Josephine Whittern of Luckington and great-grandmother Elizabeth Whittern of Hawkesbury. Married Godfrey Scudamore in 1941 and died in Bristol on 7 November 2006 aged 96.",
     "parents": [
       "william-whittern",
       "whittern-mother"
@@ -621,12 +617,12 @@ const PEOPLE = [
     },
     "story": [
       "<strong>Josephine Elizabeth Whittern</strong> — always affectionately known in the family as <strong>“Squiff”</strong> — was born on <strong>20 November 1909</strong>, registered in the <strong>Keynsham</strong> district (FreeBMD Q4 1909, Vol 5c, p. 484) — the exact same registration district where her future husband <a href=\"#person:godfrey-scudamore\" onclick=\"openPerson('godfrey-scudamore');return false;\">Godfrey Scudamore</a> had been born two years earlier.",
-      "Her father <a href=\"#person:william-whittern\" onclick=\"openPerson('william-whittern');return false;\">William Whittern</a> came from a Gloucestershire family rooted in <strong>Tetbury</strong> and served in the First World War as a groom tending horses in <strong>Mesopotamia</strong>. Her mother had been married before — a widow with older sons whom the family met later in life (including one who worked on a boat out of China and famously drank Ann’s bottle of cooking brandy in the wardrobe!).",
-      "Josephine married Godfrey in the summer of <strong>1941</strong> (Kingswood) and raised Eva and Nicholas at <strong>The Old Mill, Hambrook</strong>. She outlived Godfrey by more than four decades, dying in Bristol on <strong>7 November 2006</strong> just thirteen days before her 97th birthday."
+      "Her rare Victorian first and middle names — <strong>Josephine Elizabeth</strong> — proved to be a genealogical smoking gun: census research revealed a <strong>William Henry Whittern</strong> born in Q1 1880 at <strong>Luckington, Wiltshire</strong> (just five miles from Tetbury), whose mother was literally named <a href=\"#person:josephine-whittern-sr\" onclick=\"openPerson('josephine-whittern-sr');return false;\">Josephine</a> and whose Hawkesbury grandmother (who raised him in 1891) was named <a href=\"#person:elizabeth-whittern-1816\" onclick=\"openPerson('elizabeth-whittern-1816');return false;\">Elizabeth</a>!",
+      "Her father <a href=\"#person:william-whittern\" onclick=\"openPerson('william-whittern');return false;\">William Whittern</a> served in the First World War as a groom tending horses in <strong>Mesopotamia</strong>. Her mother had been married before — a widow with older sons whom the family met later in life (including one who worked on a boat out of China and famously drank Ann’s bottle of cooking brandy in the wardrobe!). Josephine married Godfrey in 1941, raised Eva and Nicholas at <strong>The Old Mill, Hambrook</strong>, and died in Bristol on <strong>7 November 2006</strong> aged 96."
     ],
     "certaintyNotes": [
       "<strong>100% Certain (vital dates & marriage):</strong> FreeBMD Birth Index (Q4 1909 Keynsham 5c/484, <em>Josephine E Whittern</em>), FreeBMD Marriage Index (Q3 1941 Kingswood 6a/805), and death record (7 Nov 2006, Bristol, DOB 20 Nov 1909).",
-      "<strong>Next £3 GRO PDF target:</strong> Ordering <code>Keynsham Q4 1909, Vol 5c, p. 484</code> will immediately reveal her mother’s full name (maiden and widowed surname) and William Whittern’s exact address and occupation in November 1909."
+      "<strong>Next £3 GRO PDF target:</strong> Ordering <code>Keynsham Q4 1909, Vol 5c, p. 484</code> will immediately confirm her mother’s full name (maiden and widowed surname) and William Whittern’s exact address and trade in November 1909."
     ],
     "records": [
       {
@@ -656,7 +652,7 @@ const PEOPLE = [
     "certainty": "Certain",
     "dates": "Apr 1870 – Aug 1928",
     "occupation": "Tailor — Chipping Sodbury, Gloucester, Bristol & Mangotsfield",
-    "summary": "Born Q2 1870 at Chipping Sodbury, fifth child of William Scudamore and Hannah Werrett (Generation 7 in the Frampton Cotterell Scudamore One-Name Study). A Tailor by trade; married Edith Clara Haskins in Highworth, Wiltshire in 1895; raised seven surviving children across Chipping Sodbury, Fishponds, and Mangotsfield; buried 13 August 1928 at St Mary’s, Yate.",
+    "summary": "Born Q2 1870 at Chipping Sodbury, son of tailor William Scudamore (FCL [91]) and Yate dressmaker Hannah Werrett — catalogued as FCL [153] (Generation 7) in the Frampton Cotterell Scudamore One-Name Study. Married Edith Clara Haskins in Highworth, Wiltshire in 1895; raised seven surviving children; buried 13 August 1928 at St Mary’s, Yate.",
     "parents": [
       "william-scudamore",
       "hannah-werrett"
@@ -665,13 +661,13 @@ const PEOPLE = [
       "edith-haskins"
     ],
     "siblingsText": [
+      "George & Blanche (b. c. 1860, Chipping Sodbury) — older half-siblings from William’s 1st marriage to Eliza",
+      "Mary Eliza Scudamore",
       "Herbert William Scudamore",
-      "Sidney Richard William Scudamore",
-      "Ada Mary Scudamore",
+      "Sidney William Richard Scudamore (FCL [152], b. c. 1866, Chipping Sodbury)",
+      "Adah Mary Scudamore",
       "Frank Scudamore",
-      "Amy Hannah Scudamore",
-      "William Scudamore",
-      "William Daniel Scudamore"
+      "William Scudamore (b. c. 1874 — mason’s labourer)"
     ],
     "childrenText": [
       "Norman Raleigh Werrett Scudamore (1896–1978)",
@@ -689,15 +685,15 @@ const PEOPLE = [
       "married": "Q4 (Oct–Dec) 1895, Highworth, Wiltshire (Vol 5a, p. 40) to Edith Clara Haskins",
       "died": "August 1928, Keynsham registration district (aged 58)",
       "buried": "13 August 1928, St Mary’s Church, Yate, Gloucestershire",
-      "occupation": "Tailor"
+      "oneNameStudyRef": "FCL [153] (Generation 7) — Frampton Cotterell Skidmore/Scudamore Study"
     },
     "story": [
-      "<strong>Albert William Scudamore</strong> was born in April 1870 at <strong>Chipping Sodbury</strong>, Gloucestershire — the fifth child of <a href=\"#person:william-scudamore\" onclick=\"openPerson('william-scudamore');return false;\">William Scudamore</a> and <a href=\"#person:hannah-werrett\" onclick=\"openPerson('hannah-werrett');return false;\">Hannah Werrett</a>. He is catalogued as <strong>Generation 7</strong> in Linda Moffatt &amp; Warren Skidmore’s <em>Skidmore and Scudamore Families of Frampton Cotterell</em> One-Name Study. <a href='http://www.skidmorefamilyhistory.com/THE%20SKIDMORE%20(SCUDAMORE)%20FAMILY%20OF%20FRAMPTON%20COTTERELL%202014.02%2001.pdf' target='_blank' rel='noopener' class='cite-link'>[One-Name Study ↗]</a>",
-      "Trained as a <strong>Tailor</strong> (a craft he later passed on to his eldest son Norman, a Master Tailor), Albert was living in Chipping Sodbury in 1871, and in Gloucester / Bristol by 1891. In the autumn of <strong>1895</strong> (Q4, Highworth, Wiltshire), aged 25, he married <a href=\"#person:edith-haskins\" onclick=\"openPerson('edith-haskins');return false;\">Edith Clara Haskins</a>.",
-      "Their first two children were born in Chipping Sodbury (1896–1898), followed by three in Bristol / Fishponds (1899–1903), before the family settled in <strong>Mangotsfield / Downend</strong> (Keynsham district), where Godfrey (1907), Curly (1909), and Adrian (1911) were born. Albert died in August 1928 aged 58 and was buried on <strong>13 August 1928</strong> at <strong>St Mary’s Church, Yate</strong>. A studio portrait of Albert at age 21 survives in Uncle Alex’s photograph collection."
+      "<strong>Albert William Scudamore</strong> (<code>FCL [153]</code>) was born in April 1870 at <strong>Chipping Sodbury</strong>, Gloucestershire — the son of tailor <a href=\"#person:william-scudamore\" onclick=\"openPerson('william-scudamore');return false;\">William Scudamore</a> and Yate dressmaker <a href=\"#person:hannah-werrett\" onclick=\"openPerson('hannah-werrett');return false;\">Hannah Werrett</a>. Tragically, his father died in <strong>1874</strong> when Albert was just four years old.",
+      "Following in his father’s footsteps as a <strong>Tailor</strong> (a craft he in turn passed on to his eldest son Norman, a Master Tailor), Albert married <a href=\"#person:edith-haskins\" onclick=\"openPerson('edith-haskins');return false;\">Edith Clara Haskins</a> in <strong>Highworth, Wiltshire</strong> in Q4 1895.",
+      "Their first two children were born in Chipping Sodbury (1896–1898), followed by three in Bristol / Fishponds (1899–1903), before the family settled in <strong>Mangotsfield / Downend</strong> (Keynsham district), where Godfrey (1907), Curly (1909), and Adrian (1911) were born. Albert died in August 1928 aged 58 and was buried on <strong>13 August 1928</strong> at <strong>St Mary’s Church, Yate</strong> — the very parish church where his mother Hannah had been baptised in 1841 and his grandparents Richard Werrett and Mary Kent had married in 1818!"
     ],
     "certaintyNotes": [
-      "<strong>100% Certain:</strong> Confirmed by GRO Birth Index (Q2 1870 Chipping Sodbury 6a/176, mmn Werrett), FreeBMD Marriage Index (Q4 1895 Highworth 5a/40 to Edith Clara Haskins), 1871–1911 Censuses, Yate St Mary burial (13 Aug 1928), and the Skidmore/Scudamore One-Name Study."
+      "<strong>100% Certain:</strong> Confirmed by GRO Birth Index (Q2 1870 Chipping Sodbury 6a/176, mmn Werrett), FreeBMD Marriage Index (Q4 1895 Highworth 5a/40), Yate St Mary burial (13 Aug 1928), and the Skidmore/Scudamore One-Name Study (<code>FCL [153]</code>)."
     ],
     "records": [
       {
@@ -747,16 +743,17 @@ const PEOPLE = [
       "born": "24 December 1871 (1939 Register)",
       "married": "Q4 (Oct–Dec) 1895, Highworth, Wiltshire (Vol 5a, p. 40) to Albert William Scudamore",
       "died": "1974 (aged 102)",
-      "residence1939": "No. 2 & 3 The Laurels, Dial Lane, Mangotsfield"
+      "residence1939": "No. 2 & 3 The Laurels, Dial Lane, Mangotsfield",
+      "candidateParents": "Thomas & Frances Hoskins (unconfirmed lead from Alex Scudamore photo archive)"
     },
     "story": [
       "<strong>Edith Clara Haskins</strong> was born on Christmas Eve — <strong>24 December 1871</strong> — and lived to see more than a full century of British history, passing away in <strong>1974 aged 102</strong>.",
       "In Q4 1895 she married <a href=\"#person:albert-scudamore\" onclick=\"openPerson('albert-scudamore');return false;\">Albert William Scudamore</a> in <strong>Highworth, Wiltshire</strong> (FreeBMD Vol 5a, p. 40, where her surname is clearly recorded as <strong>Haskins</strong>). After raising eight children across Chipping Sodbury, Fishponds, and Mangotsfield and losing Albert in 1928, Edith remained the anchor of the family home at <strong>No. 2 &amp; 3 The Laurels, Dial Lane, Mangotsfield</strong>, where six of her sons still lived alongside her in September 1939.",
-      "<strong>Open research clue:</strong> Researcher Lynn (who studied Uncle Alex’s 125-photo archive) noted that Edith’s exact parentage — tentatively linked to a <em>Thomas and Frances Hoskins/Haskins</em> — and the identity of a mystery relative named <em>“Cicley”</em> in Alex’s album remain to be locked in. Ordering the <strong>1895 Highworth marriage certificate</strong> (<code>Vol 5a, p. 40</code>) will name Edith’s father and his trade in one shot!"
+      "<strong>FreeBMD check &amp; open puzzle:</strong> An exhaustive FreeBMD birth search (1871–1872, exact and phonetic) found <em>no</em> <code>Edith Clara Haskins</code> or <code>Hoskins</code> registered in Wiltshire or Gloucestershire — confirming researcher Lynn’s observation (in Uncle Alex’s 125-photo archive) that Edith may have been registered under a different birth surname or slightly different given name (tentative lead: <em>Thomas &amp; Frances Hoskins</em>). Ordering the <strong>1895 Highworth marriage certificate</strong> (<code>Vol 5a, p. 40</code>) will name her father and trade definitively."
     ],
     "certaintyNotes": [
       "<strong>100% Certain (marriage, DOB & children):</strong> FreeBMD Marriage Index (Q4 1895 Highworth 5a/40, <em>Edith Clara Haskins</em>), 1939 Register (DOB 24 Dec 1871 at No. 2 &amp; 3 The Laurels, Mangotsfield), and mother’s maiden name <em>Haskins</em> on all eight children’s GRO birth entries.",
-      "<strong>Parents open:</strong> Highworth Q4 1895 marriage certificate (<code>5a/40</code>) is the cleanest next step to confirm her father."
+      "<strong>Parents open:</strong> Exhaustive FreeBMD 1871–1872 birth search found no <code>Edith Clara Haskins/Hoskins</code> in Glos/Wilts; Highworth Q4 1895 marriage certificate (<code>5a/40</code>) is the cleanest next unlock."
     ],
     "records": [
       {
@@ -778,16 +775,19 @@ const PEOPLE = [
   },
   {
     "id": "william-whittern",
-    "name": "William Whittern",
+    "name": "William (Henry?) Whittern",
     "knownAs": "William Whittern",
     "gen": 3,
     "relation": "Maternal Grandfather",
     "branch": "whittern",
     "certainty": "Very likely",
-    "dates": "fl. 1898–1918 · Tetbury & Keynsham",
+    "dates": "b. Q1 1880, Luckington (near Tetbury) · fl. 1918",
     "occupation": "First World War Groom in Mesopotamia (“War horse stuff”)",
-    "summary": "Father of Josephine Elizabeth “Squiff” Whittern (b. 20 Nov 1909, Keynsham). Remembered by Eva as coming from a Tetbury, Gloucestershire family and serving as a groom in Mesopotamia during the First World War (“War horse stuff”). Married a widow with older sons.",
-    "parents": [],
+    "summary": "Father of Josephine Elizabeth “Squiff” Whittern (b. 20 Nov 1909, Keynsham). Remembered by Eva as coming from a Tetbury-area family and serving as a WWI groom in Mesopotamia. Census & FreeBMD research identified an extraordinary match: William Henry Whittern (b. Q1 1880, Luckington — 5 miles from Tetbury), son of Walter & Josephine Whittern and raised in 1891 by his grandparents William & Elizabeth Whittern of Hawkesbury!",
+    "parents": [
+      "walter-whittern",
+      "josephine-whittern-sr"
+    ],
     "spouses": [
       "whittern-mother"
     ],
@@ -796,34 +796,49 @@ const PEOPLE = [
       "Josephine Elizabeth “Squiff” Whittern (20 Nov 1909 – 7 Nov 2006)"
     ],
     "vitals": {
-      "familyOrigins": "Tetbury, Gloucestershire (historic Whittern heartland alongside Hawkesbury)",
+      "candidateBirth": "Q1 (Jan–Mar) 1880, Malmesbury district (Luckington, Wilts — 5 mi SW of Tetbury), Vol 5a, p. 56",
+      "census1881": "Age 1, 4 Albert Terrace, Walcot, Bath (with parents Walter & Josephine Whittern)",
+      "census1891": "Age 11, Scholar, Hawkesbury, Glos (with grandparents William & Elizabeth W. Whittern)",
       "warService": "First World War — Groom in Mesopotamia (Remounts / Army Service Corps / Artillery)",
-      "daughterBorn": "20 November 1909, Keynsham registration district",
-      "candidateMarriages": "Chipping Sodbury Q4 1898 (6a/393, Ann Sprackman) or Q4 1909 (6a/485, Bertha Annie Newitt)"
+      "candidateMarriages": "Bristol Q3 1905 (6a/15, William Henry Whittern) · Chipping Sodbury Q4 1898 (6a/393) or Q4 1909 (6a/485)"
     },
     "story": [
-      "<strong>William Whittern</strong> was the father of <a href=\"#person:josephine-whittern\" onclick=\"openPerson('josephine-whittern');return false;\">Josephine Elizabeth “Squiff” Whittern</a> (born 20 November 1909 in Keynsham). Eva remembers two vivid facts about him: his family came from the Cotswold market town of <strong>Tetbury, Gloucestershire</strong>, and during the <strong>First World War</strong> he served as a <strong>groom in Mesopotamia</strong> — <em>“War horse stuff”</em>, tending the horses and mules that were the lifeblood of the British supply and artillery columns along the Tigris and Euphrates.",
-      "The rare Gloucestershire surname <strong>Whittern</strong> is tightly concentrated around <strong>Tetbury</strong> and neighbouring <strong>Hawkesbury</strong> (in Chipping Sodbury district, just ten miles away). FreeBMD reveals two prime Gloucestershire marriage candidates for William Whittern in Chipping Sodbury: <strong>Q4 1898</strong> to <em>Ann Sprackman</em> (<code>Vol 6a, p. 393</code>) and <strong>Q4 1909</strong> to <em>Bertha Annie Newitt</em> (<code>Vol 6a, p. 485</code> — the exact same quarter Squiff was born!).",
-      "<strong>Next step:</strong> Checking Squiff’s 1909 GRO birth entry (<code>Keynsham Q4 1909, Vol 5c, p. 484</code>) or the <strong>1911 Census</strong> for Josephine Whittern (aged 1) will immediately lock William’s exact birth year, birthplace, and wife’s name — opening the door to his WWI Medal Index Card and service record."
+      "<strong>William Whittern</strong> was the father of <a href=\"#person:josephine-whittern\" onclick=\"openPerson('josephine-whittern');return false;\">Josephine Elizabeth “Squiff” Whittern</a> (born 20 November 1909 in Keynsham). Eva remembers two vivid facts about him: his family came from the <strong>Tetbury</strong> area of Gloucestershire, and during the <strong>First World War</strong> he served as a <strong>groom in Mesopotamia</strong> — <em>“War horse stuff”</em>, tending the horses and mules of the British supply and artillery columns along the Tigris and Euphrates.",
+      "<strong>The “Josephine” smoking gun:</strong> Searching FreeBMD and FreeCEN for every <code>William Whittern</code> born in Gloucestershire and Wiltshire (1865–1890) turned up a jaw-dropping match: <strong>William Henry Whittern</strong>, born <strong>Q1 1880</strong> at <strong>Luckington, Wiltshire</strong> (Malmesbury district, <code>Vol 5a, p. 56</code> — just five miles south-west of Tetbury). In the <strong>1881 Census</strong> (Walcot, Bath), baby William H. (age 1) was living with his parents <a href=\"#person:walter-whittern\" onclick=\"openPerson('walter-whittern');return false;\">Walter Whittern</a> (b. Hawkesbury, Glos) and <a href=\"#person:josephine-whittern-sr\" onclick=\"openPerson('josephine-whittern-sr');return false;\">Josephine Whittern</a> (b. Luckington, Wilts) — and in the <strong>1891 Census</strong> (Hawkesbury, Glos), 11-year-old William H. was living with his grandparents <a href=\"#person:william-whittern-1815\" onclick=\"openPerson('william-whittern-1815');return false;\">William</a> and <a href=\"#person:elizabeth-whittern-1816\" onclick=\"openPerson('elizabeth-whittern-1816');return false;\">Elizabeth</a> Whittern!",
+      "That explains BOTH of Squiff’s given names — <strong>Josephine</strong> (after his mother) and <strong>Elizabeth</strong> (after the grandmother who raised him) — while placing him at age 29 when Squiff was born in 1909 and age 34–38 during WWI. Notably, FreeBMD also shows a <code>William Henry Whittern</code> marriage in <strong>Bristol Q3 1905</strong> (<code>Vol 6a, p. 15</code>), alongside two Chipping Sodbury <code>William Whittern</code> marriages (1898 &amp; 1909). Squiff’s 1909 GRO birth PDF (<code>Keynsham 5c/484</code>) or the 1911 Census will lock this link 100%."
     ],
     "certaintyNotes": [
-      "<strong>Very likely:</strong> Confirmed directly by Eva’s family memory and aligned with Josephine E. Whittern’s Keynsham Q4 1909 birth registration (<code>5c/484</code>) and Gloucestershire Whittern records.",
-      "<strong>Next target:</strong> 1911 Census household and/or GRO birth PDF <code>Keynsham Q4 1909, 5c/484</code>."
+      "<strong>Certain (as Eva’s grandfather):</strong> Confirmed by Eva’s direct family memory and Josephine E. Whittern’s Keynsham Q4 1909 birth registration (<code>5c/484</code>).",
+      "<strong>Very likely (match to William Henry Whittern, b. Q1 1880 Luckington):</strong> Rare given-name match via mother <em>Josephine</em> and grandmother <em>Elizabeth</em> + exact Tetbury/Hawkesbury/Luckington geography + ideal age (29 in 1909, 34–38 in WWI). Confirm via 1911 Census or 1909 GRO birth PDF."
     ],
     "records": [
+      {
+        "type": "FreeBMD Birth Index",
+        "date": "Q1 (Jan–Mar) 1880",
+        "source": "FreeBMD / GRO",
+        "ref": "Malmesbury, Vol 5a, p. 56",
+        "text": "Whittern, William Henry — Malmesbury registration district (covering Luckington, Wiltshire, 5 miles from Tetbury)."
+      },
+      {
+        "type": "1881 Census",
+        "date": "3 April 1881",
+        "source": "FreeCEN / TNA",
+        "ref": "RG11/2438, Folio 60, Page 23, Sched. 149 (4 Albert Terrace, Walcot, Bath)",
+        "text": "WHITTERN, Walter (25, Driver Wine & Spirits Trade, b. Hawkesbury, Glos); Josephine (22, Dressmaker, b. Luckington, Wilts); William H. (1, Son, b. Luckington, Wilts)."
+      },
+      {
+        "type": "1891 Census",
+        "date": "5 April 1891",
+        "source": "FreeCEN / TNA",
+        "ref": "RG12/1996, Folio 20, Page 3, Sched. 16 (Cottage, Hawkesbury, Chipping Sodbury)",
+        "text": "WHITTERN, William (76, Thatcher, b. Hawkesbury); Elizabeth W. (75, Wife, b. Upton on Severn, Worcs); William H. (11, Grandson, Scholar, b. Luckington, Wilts)."
+      },
       {
         "type": "Family Memory",
         "date": "Dec 2026",
         "source": "Eva (née Scudamore)",
         "ref": "Direct oral history",
         "text": "“Her father was William Whittern (he was a groom in the First World war in Mesopotamia. War horse stuff) family were from Tetbury.”"
-      },
-      {
-        "type": "FreeBMD Marriage Leads",
-        "date": "1898 / 1909",
-        "source": "FreeBMD / GRO",
-        "ref": "Chipping Sodbury 6a/393 (1898) · 6a/485 (1909)",
-        "text": "Two Chipping Sodbury marriages for William Whittern: Q4 1898 to Ann Sprackman (6a/393) and Q4 1909 to Bertha Annie Newitt (6a/485)."
       }
     ],
     "docScans": []
@@ -850,16 +865,16 @@ const PEOPLE = [
     ],
     "vitals": {
       "statusBeforeMarriage": "Widow (married before marrying William Whittern)",
-      "candidateNames": "Ann Sprackman (m. Q4 1898, Chipping Sodbury 6a/393) or Bertha Annie Newitt (m. Q4 1909, Chipping Sodbury 6a/485)",
+      "freebmdCheck": "Ann Sprackman (m. 1898) & Bertha Annie Newitt (m. 1909) showed no prior marriages; check Bristol Q3 1905 (6a/15) for William Henry Whittern!",
       "unlockRecord": "Josephine E. Whittern GRO birth PDF — Keynsham Q4 1909, Vol 5c, p. 484"
     },
     "story": [
       "Although her exact first name and maiden surname await confirmation from Squiff’s 1909 birth certificate, Eva preserved a wonderful, vivid family story about her maternal grandmother: <em>she had been married before and widowed</em> before marrying <a href=\"#person:william-whittern\" onclick=\"openPerson('william-whittern');return false;\">William Whittern</a>.",
       "Years later, the family reconnected with her older sons from that first marriage. Cousin David traced one of those half-brothers as <strong>crew on a boat sailing out of China</strong> (where he also worked) — and when he visited, he left an indelible family legend by <strong>drinking Ann’s bottle of cooking brandy hidden in the wardrobe</strong>, much to her disgust!",
-      "<strong>How to unlock her name immediately:</strong> A single £3 GRO PDF of Josephine E. Whittern’s birth (<code>Keynsham Q4 1909, Vol 5c, p. 484</code>) prints the mother’s full name, her previous married surname (as a widow), and her maiden surname — unlocking both her first marriage and the seafaring half-brothers in one go."
+      "<strong>FreeBMD elimination:</strong> Checking FreeBMD showed no prior marriages for either <em>Ann Sprackman</em> (b. 1878, m. 1898) or <em>Bertha Annie Newitt</em> (m. 1909) — pointing strongly toward checking the bride on <strong>William Henry Whittern’s Q3 1905 Bristol marriage</strong> (<code>Vol 6a, p. 15</code>) and ordering the £3 GRO PDF of Josephine E. Whittern’s birth (<code>Keynsham Q4 1909, Vol 5c, p. 484</code>), which will print her full name, previous married surname, and maiden surname in one go."
     ],
     "certaintyNotes": [
-      "<strong>Lead (name pending):</strong> Existence and widowhood confirmed directly by Eva’s family history; exact name awaits 1911 Census or GRO birth PDF <code>Keynsham Q4 1909, 5c/484</code>."
+      "<strong>Lead (name pending):</strong> Existence and widowhood confirmed directly by Eva’s family history; FreeBMD eliminated prior marriages for the 1898/1909 Chipping Sodbury brides; exact name awaits 1911 Census or GRO birth PDF <code>Keynsham Q4 1909, 5c/484</code>."
     ],
     "records": [
       {
@@ -874,46 +889,65 @@ const PEOPLE = [
   },
   {
     "id": "william-scudamore",
-    "name": "William Scudamore",
+    "name": "William Scudamore (born Skidmore)",
     "knownAs": "William Scudamore",
     "gen": 4,
     "relation": "Paternal Great-Grandfather",
     "branch": "scudamore",
     "certainty": "Certain",
-    "dates": "fl. 1850s–1880s · Frampton Cotterell & Chipping Sodbury",
-    "occupation": "Frampton Cotterell & Chipping Sodbury Scudamore clan (FCL [91])",
-    "summary": "Catalogued as FCL [91] in the Skidmore/Scudamore One-Name Study of Frampton Cotterell. After his first wife Eliza died in Q4 1862, he married Hannah Werrett in Q3 1863 at Chipping Sodbury and raised eight children including tailor Albert William Scudamore (1870–1928).",
-    "parents": [],
+    "dates": "1837 – 1874 · Frampton Cotterell & Chipping Sodbury",
+    "occupation": "Tailor — Frampton Cotterell & Chipping Sodbury (FCL [91])",
+    "summary": "Born 1837 in Frampton Cotterell as William Skidmore, son of feltmaker Luke Skidmore (1803–1861) and Ann Hale — catalogued as FCL [91] (Generation 6) in the Frampton Cotterell One-Name Study, which notes “William [91] took the surname Scudamore from the 1850s.” A Tailor by trade; after his 1st wife Eliza died in 1862, he married Yate dressmaker Hannah Werrett in 1863 and died young in 1874 aged 37.",
+    "parents": [
+      "luke-skidmore",
+      "ann-hale"
+    ],
     "spouses": [
       "hannah-werrett"
     ],
-    "siblingsText": [],
+    "siblingsText": [
+      "Elizabeth Skidmore (b. c. 1825, m. Ward)",
+      "Hannah Skidmore (b. c. 1829)",
+      "Mark Skidmore (b. c. 1832 — Shoemaker, m. Susan)",
+      "Luke Skidmore (b. c. 1839)",
+      "George Skidmore (b. c. 1842)",
+      "John Skidmore (b. c. 1844)"
+    ],
     "childrenText": [
-      "Herbert William Scudamore",
-      "Sidney Richard William Scudamore",
-      "Ada Mary Scudamore",
-      "Frank Scudamore",
-      "Albert William Scudamore (Apr 1870 – Aug 1928)",
-      "Amy Hannah Scudamore",
-      "William Scudamore",
-      "William Daniel Scudamore"
+      "George & Blanche (b. c. 1860, Chipping Sodbury — with 1st wife Eliza)",
+      "Mary Eliza, Herbert William, Sidney William Richard (FCL [152]), Adah Mary, Frank, Albert William (FCL [153], 1870–1928), William (b. c. 1874)"
     ],
     "vitals": {
-      "firstMarriage": "Eliza (died Q4 1862)",
+      "born": "1837, Frampton Cotterell, Gloucestershire (as William Skidmore)",
+      "died": "1874 (aged ~37)",
+      "occupation": "Tailor (1861 Census)",
+      "firstMarriage": "Eliza (b. c. 1831, West Street, Bristol; died Q4 1862)",
       "secondMarriage": "Q3 (Jul–Sep) 1863, Chipping Sodbury (Vol 6a, p. 337) to Hannah Werrett",
-      "oneNameStudyRef": "FCL [91] — Skidmore & Scudamore Families of Frampton Cotterell",
-      "heritage": "Frampton Cotterell (1680s+) · Westerleigh (15th c.) · Upton Scudamore, Wilts (1086 Domesday Book)"
+      "oneNameStudyRef": "FCL [91] (Generation 6) — “William [91] took the surname Scudamore from the 1850s”"
     },
     "story": [
-      "<strong>William Scudamore</strong> (catalogued as <strong>FCL [91]</strong> in Linda Moffatt &amp; Warren Skidmore’s published One-Name Study of Frampton Cotterell) lived and worked across <strong>Frampton Cotterell</strong> and <strong>Chipping Sodbury</strong> in South Gloucestershire. After the death of his first wife Eliza in Q4 1862, he married <a href=\"#person:hannah-werrett\" onclick=\"openPerson('hannah-werrett');return false;\">Hannah Werrett</a> of Chipping Sodbury in <strong>Q3 1863</strong> (FreeBMD Vol 6a, p. 337), and they raised eight children including <a href=\"#person:albert-scudamore\" onclick=\"openPerson('albert-scudamore');return false;\">Albert William Scudamore</a> (1870). <a href='http://www.skidmorefamilyhistory.com/THE%20SKIDMORE%20(SCUDAMORE)%20FAMILY%20OF%20FRAMPTON%20COTTERELL%202014.02%2001.pdf' target='_blank' rel='noopener' class='cite-link'>[Frampton Cotterell Study ↗]</a>",
-      "<strong>Why the name shifts between Skidmore &amp; Scudamore:</strong> At St Peter’s Church, Frampton Cotterell, the clergy customarily wrote the surname as <strong>Scudamore</strong> in every baptism, marriage, and burial right up to mid-1841, while neighbouring parishes wrote <strong>Skidmore</strong> — they are the exact same South Gloucestershire family of feltmakers, hatters, and tailors, documented in Frampton Cotterell from the 1680s–1690s and next door in <strong>Westerleigh</strong> from the 15th century.",
-      "<strong>Answering Eva’s “William the Conqueror” question:</strong> Warren Skidmore’s lifetime One-Name Study traces the Westerleigh and Frampton Cotterell Scudamores back as younger sons coming out of <strong>Upton Scudamore, Wiltshire</strong> — held in the <strong>1086 Domesday Book</strong> under William the Conqueror by <strong>Ralph</strong> (whose elder son <em>Reginald de Scudamore</em> inherited Upton Scudamore, while his younger son <em>Walter</em> founded the grand Herefordshire line at Holme Lacy &amp; Kentchurch Court). In the 14th century, <strong>Peter de Escudemore</strong> of Upton Scudamore held lands right in <strong>Frampton Cotterell and Westerleigh</strong>! While parish-register gaps in the 1600s mean the exact father-to-son link across that century isn’t charter-proven yet, Eva’s family really does belong to the historic West Country Scudamore clan — which is why Uncle Alex even visited and photographed Upton Scudamore Church in August 1935. <a href='http://www.skidmorefamilyhistory.com/page33.html' target='_blank' rel='noopener' class='cite-link'>[Reginald de Scudamore Branches ↗]</a>"
+      "<strong>William Scudamore</strong> (<code>FCL [91]</code>) was born in <strong>1837</strong> at <strong>Frampton Cotterell</strong>, Gloucestershire, the son of feltmaker <a href=\"#person:luke-skidmore\" onclick=\"openPerson('luke-skidmore');return false;\">Luke Skidmore</a> and <a href=\"#person:ann-hale\" onclick=\"openPerson('ann-hale');return false;\">Ann Hale</a>. In the <strong>1851 Census</strong> he was a 14-year-old scholar living with his parents at <strong>Goose Green, Frampton Cotterell</strong>.",
+      "Linda Moffatt’s published <em>Frampton Cotterell Skidmore &amp; Scudamore Tree</em> records a crucial family milestone right under his name: <strong>“WILLIAM [91] TOOK THE SURNAME SCUDAMORE FROM THE 1850s.”</strong> At St Peter’s, Frampton Cotterell, the parish clergy had always written the family’s baptisms as <em>Scudamore</em> until 1841, while civil censuses wrote <em>Skidmore</em>; William permanently adopted the historic <strong>Scudamore</strong> spelling for himself and his descendants!",
+      "By the <strong>1861 Census</strong>, William (aged 24, a <strong>Tailor</strong>) was living at <strong>Parsonage, Frampton Cotterell</strong> with his newly widowed mother Ann, his brother Mark (a shoemaker), his first wife <strong>Eliza</strong> (30, born West Street, Bristol), and their 1-year-old daughter <strong>Blanche</strong>. After Eliza died in Q4 1862, William married Yate dressmaker <a href=\"#person:hannah-werrett\" onclick=\"openPerson('hannah-werrett');return false;\">Hannah Werrett</a> in <strong>Q3 1863</strong> (Chipping Sodbury, <code>Vol 6a, p. 337</code>) — a tailor marrying a dressmaker! Together they had a large family including <a href=\"#person:albert-scudamore\" onclick=\"openPerson('albert-scudamore');return false;\">Albert William Scudamore</a> (1870) before William’s early death in <strong>1874</strong> aged just 37."
     ],
     "certaintyNotes": [
-      "<strong>100% Certain (marriage & children):</strong> FreeBMD Marriage Index (Q3 1863 Chipping Sodbury 6a/337 to Hannah Werrett), GRO birth indexes for children (mmn Werrett), and the Frampton Cotterell Skidmore/Scudamore One-Name Study (<code>FCL [91]</code>).",
-      "<strong>Next target:</strong> Ordering the <strong>Q3 1863 Chipping Sodbury marriage certificate</strong> (<code>Vol 6a, p. 337</code>) will name William’s father and connect him directly into the earlier Frampton Cotterell generations."
+      "<strong>100% Certain:</strong> Locked across 1851 Census (<code>HO107/1956 f.601 p.6</code>, Goose Green, son of Luke &amp; Ann Skidmore), 1861 Census (<code>RG9/1746 f.80 p.1</code>, Parsonage, Tailor age 24 with mother Ann, wife Eliza &amp; dau Blanche), FreeBMD Marriage (Q3 1863 Chipping Sodbury <code>6a/337</code> to Hannah Werrett), and Linda Moffatt’s Frampton Cotterell Tree (<code>FCL [91]</code>, 1837–1874)."
     ],
     "records": [
+      {
+        "type": "1851 Census",
+        "date": "30 March 1851",
+        "source": "FreeCEN / TNA",
+        "ref": "HO107/1956, Folio 601, Page 6, Sched. 24 (Goose Green, Frampton Cotterell)",
+        "text": "SKIDMORE, Luke (48, Felt Maker); Ann (53); Hannah (22); William (14, Scholar); Luke (12); George (9); John (7) — all born Frampton Cotterell."
+      },
+      {
+        "type": "1861 Census",
+        "date": "7 April 1861",
+        "source": "FreeCEN / TNA",
+        "ref": "RG9/1746, Folio 80, Page 1, Sched. 3 (Parsonage, Frampton Cotterell)",
+        "text": "SKIDMORE, Ann (Head, Wid, 65); Mark (29, Shoemaker) & family; William (Son, Mar, 24, Tailor, b. Frampton Cotterell); Eliza (Dau-in-law, 30, b. Bristol West St); Blanch (Grndau, 1, b. Chipping Sodbury)."
+      },
       {
         "type": "FreeBMD Marriage Index",
         "date": "Q3 (Jul–Sep) 1863",
@@ -923,10 +957,10 @@ const PEOPLE = [
       },
       {
         "type": "One-Name Study",
-        "date": "2014–2015",
-        "source": "Linda Moffatt & Warren Skidmore",
-        "ref": "Frampton Cotterell Scudamore/Skidmore Study (FCL [91])",
-        "text": "Documents William [91] Scudamore at Frampton Cotterell and Chipping Sodbury, his first wife Eliza (d. 1862Q4), his 1863 marriage to Hannah Werrett, and son Albert William7 Scudamore (b. 1870Q2)."
+        "date": "2015–2017",
+        "source": "Linda Moffatt — Frampton Cotterell Tree",
+        "ref": "FCL [91] (from p. 30)",
+        "text": "“William SCUDAMORE [91], FRAMPTON COTTERELL, VI, 1837–74 — WILLIAM [91] TOOK THE SURNAME SCUDAMORE FROM THE 1850s.”"
       }
     ],
     "docScans": []
@@ -939,38 +973,260 @@ const PEOPLE = [
     "relation": "Paternal Great-Grandmother",
     "branch": "werrett",
     "certainty": "Certain",
-    "dates": "b. c. 1844, Chipping Sodbury",
-    "occupation": "Wife of William Scudamore; mother of Albert William Scudamore",
-    "summary": "Born about 1844 at Chipping Sodbury, Gloucestershire, daughter of Richard Werrett. Married widower William Scudamore in Q3 1863 at Chipping Sodbury (FreeBMD Vol 6a, p. 337); her maiden name “Werrett” was proudly carried forward as a middle name by her grandson Norman Raleigh Werrett Scudamore (1896–1978).",
+    "dates": "bap. 8 Aug 1841, Yate, Gloucestershire",
+    "occupation": "Dress Maker — Eggshell Common, Yate & Chipping Sodbury",
+    "summary": "Baptised 8 August 1841 at St Mary’s Church, Yate, Gloucestershire, daughter of Yate haulier Richard Werrett (b. c. 1791) and Mary Kent (b. c. 1796). Recorded as a 20-year-old Dress Maker at Eggshell Common, Yate in the 1861 Census alongside her dressmaker sisters Mercy and Sarah Ann; married widower and tailor William Scudamore in Q3 1863 at Chipping Sodbury.",
     "parents": [
-      "richard-werrett"
+      "richard-werrett",
+      "mary-kent"
     ],
     "spouses": [
       "william-scudamore"
     ],
-    "siblingsText": [],
+    "siblingsText": [
+      "Mercy Werrett (bap. 8 Jul 1821, St Mary’s, Yate) — Dress Maker",
+      "Hannah Werrett (bap. 19 Oct 1823, St Mary’s, Yate) — older sister, died before 1841",
+      "Sarah Anne Werrett (bap. 29 Jan 1843, St Mary’s, Yate) — Dress Maker"
+    ],
     "childrenText": [
-      "Herbert William, Sidney Richard William, Ada Mary, Frank, Albert William (1870), Amy Hannah, William, and William Daniel Scudamore"
+      "Mary Eliza, Herbert William, Sidney William Richard (FCL [152]), Adah Mary, Frank, Albert William (1870–1928), William (b. c. 1874)"
     ],
     "vitals": {
-      "born": "c. 1844, Chipping Sodbury, Gloucestershire",
-      "father": "Richard Werrett of Chipping Sodbury",
+      "baptised": "8 August 1841, St Mary’s Church, Yate, Gloucestershire (FreeREG Entry 691)",
+      "parents": "Richard Werrett (Labourer / Haulier) & Mary Kent (m. 27 Jan 1818, Yate)",
+      "census1861": "Age 20, Unmarried, Dress Maker, Eggshell Common, Yate (RG9/1746 f.51 p.13)",
       "married": "Q3 (Jul–Sep) 1863, Chipping Sodbury (Vol 6a, p. 337) to William Scudamore"
     },
     "story": [
-      "<strong>Hannah Werrett</strong> was born around <strong>1844</strong> in the historic Cotswold-edge market town of <strong>Chipping Sodbury</strong>, Gloucestershire, the daughter of <a href=\"#person:richard-werrett\" onclick=\"openPerson('richard-werrett');return false;\">Richard Werrett</a>.",
-      "In Q3 1863, aged about 19, she married <a href=\"#person:william-scudamore\" onclick=\"openPerson('william-scudamore');return false;\">William Scudamore</a> at Chipping Sodbury (FreeBMD Vol 6a, p. 337). Their fifth child <a href=\"#person:albert-scudamore\" onclick=\"openPerson('albert-scudamore');return false;\">Albert William Scudamore</a> (born April 1870) carried the family line to Downend — and Albert honoured his mother by giving his own eldest son the middle name <strong>Werrett</strong> (<em>Norman Raleigh Werrett Scudamore</em>, 1896–1978)."
+      "<strong>Hannah Werrett</strong> was baptised on <strong>8 August 1841</strong> at <strong>St Mary’s Church, Yate</strong>, Gloucestershire (Entry 691), the daughter of Yate labourer and haulier <a href=\"#person:richard-werrett\" onclick=\"openPerson('richard-werrett');return false;\">Richard Werrett</a> and <a href=\"#person:mary-kent\" onclick=\"openPerson('mary-kent');return false;\">Mary Kent</a>. She was named after an older sister Hannah (baptised in October 1823) who had died young.",
+      "In the <strong>1861 Census</strong>, Hannah (aged 20) was living with her elderly parents at <strong>Eggshell Common, Yate</strong>, working as a <strong>Dress Maker</strong> alongside her sisters Mercy (39) and Sarah Ann (17) — all three sisters plying the needle under one roof! Two years later, in <strong>Q3 1863</strong>, she married Frampton Cotterell <strong>Tailor</strong> <a href=\"#person:william-scudamore\" onclick=\"openPerson('william-scudamore');return false;\">William Scudamore</a> at Chipping Sodbury (<code>Vol 6a, p. 337</code>).",
+      "Her son <a href=\"#person:albert-scudamore\" onclick=\"openPerson('albert-scudamore');return false;\">Albert William Scudamore</a> (1870–1928) was buried back at Hannah’s baptismal church of <strong>St Mary’s, Yate</strong>, and honoured his mother’s family by giving his own eldest son the middle name <strong>Werrett</strong> (<em>Norman Raleigh Werrett Scudamore</em>, 1896–1978)."
     ],
     "certaintyNotes": [
-      "<strong>100% Certain:</strong> Confirmed by FreeBMD Marriage Index (Q3 1863 Chipping Sodbury 6a/337), GRO Birth Index for son Albert William (Q2 1870 Chipping Sodbury 6a/176, mmn Werrett), and the Frampton Cotterell Skidmore/Scudamore One-Name Study."
+      "<strong>100% Certain:</strong> Confirmed by St Mary’s Yate Parish Register baptism (8 Aug 1841, FreeREG Entry 691), 1861 Census (<code>RG9/1746 f.51 p.13</code>, Eggshell Common, Yate — age 20, Dress Maker), FreeBMD Marriage Index (Q3 1863 Chipping Sodbury <code>6a/337</code>), and GRO Birth Index for son Albert William (Q2 1870, mmn Werrett)."
     ],
     "records": [
+      {
+        "type": "Parish Baptism",
+        "date": "8 August 1841",
+        "source": "St Mary’s Church, Yate (FreeREG)",
+        "ref": "Parish Register, Entry 691",
+        "text": "Hannah WERRETT, daughter of Richard WERRETT (Labourer) & Mary, abode: Of this parish (Yate)."
+      },
+      {
+        "type": "1861 Census",
+        "date": "7 April 1861",
+        "source": "FreeCEN / TNA",
+        "ref": "RG9/1746, Folio 51, Page 13, Sched. 45 (Eggshell Common, Yate)",
+        "text": "WERRETT, Richard (70, Haulier, b. Yate); Mary (65, b. Yate); Mercy (39, Dress Maker); Hannah (20, Dress Maker); Sarah Ann (17, Dress Maker); Albert (11, Nephew, Scholar) — all born Yate."
+      },
       {
         "type": "FreeBMD Marriage Index",
         "date": "Q3 (Jul–Sep) 1863",
         "source": "FreeBMD / GRO",
         "ref": "Chipping Sodbury, Vol 6a, p. 337",
         "text": "WERRETT, Hannah & SCUDAMORE, William."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "walter-whittern",
+    "name": "Walter Whittern",
+    "knownAs": "Walter Whittern",
+    "gen": 4,
+    "relation": "Maternal Great-Grandfather",
+    "branch": "whittern",
+    "certainty": "Very likely",
+    "dates": "b. c. 1856, Hawkesbury, Gloucestershire",
+    "occupation": "Driver in the Wine & Spirits Trade — Walcot, Bath",
+    "summary": "Born about 1856 in Hawkesbury, Gloucestershire (son of Hawkesbury thatcher William Whittern and Elizabeth W., and brother of machine smith Thomas Henry Whittern, b. 1858). Recorded in the 1881 Census at 4 Albert Terrace, Walcot, Bath as a 25-year-old Driver in the Wine & Spirits Trade with his wife Josephine (b. Luckington, Wilts) and 1-year-old son William Henry Whittern.",
+    "parents": [
+      "william-whittern-1815",
+      "elizabeth-whittern-1816"
+    ],
+    "spouses": [
+      "josephine-whittern-sr"
+    ],
+    "siblingsText": [
+      "Thomas Henry Whittern (23 May 1858, Hawkesbury – Q3 1930, Bristol) — Machine Smith; m. Marion Jane Orr (1885, Bristol)"
+    ],
+    "childrenText": [
+      "William Henry Whittern (b. Q1 1880, Luckington, Wiltshire)"
+    ],
+    "vitals": {
+      "born": "c. 1856, Hawkesbury, Gloucestershire",
+      "occupation": "Driver, Wine & Spirits Trade (1881 Census)",
+      "residence1881": "4 Albert Terrace, Walcot, Bath, Somerset (RG11/2438 f.60 p.23)",
+      "wife": "Josephine (b. c. 1859, Luckington, Wiltshire)"
+    },
+    "story": [
+      "<strong>Walter Whittern</strong> was born around <strong>1856</strong> in the Cotswold-edge parish of <strong>Hawkesbury, Gloucestershire</strong> — just ten miles from Tetbury — the son of Hawkesbury thatcher <a href=\"#person:william-whittern-1815\" onclick=\"openPerson('william-whittern-1815');return false;\">William Whittern</a> and <a href=\"#person:elizabeth-whittern-1816\" onclick=\"openPerson('elizabeth-whittern-1816');return false;\">Elizabeth W.</a> (and older brother of <em>Thomas Henry Whittern</em>, born 23 May 1858 at Hawkesbury).",
+      "In the <strong>1881 Census</strong>, Walter (aged 25) was working in <strong>Bath</strong> as a <strong>Driver in the Wine &amp; Spirits Trade</strong>, living at <strong>4 Albert Terrace, Walcot</strong> with his 22-year-old wife <a href=\"#person:josephine-whittern-sr\" onclick=\"openPerson('josephine-whittern-sr');return false;\">Josephine</a> (a dressmaker from Luckington, Wiltshire) and their 1-year-old son <a href=\"#person:william-whittern\" onclick=\"openPerson('william-whittern');return false;\">William Henry Whittern</a>. Notably, Walter’s horse-driving trade in 1881 foreshadows his son’s WWI service as a groom with war horses in Mesopotamia!"
+    ],
+    "certaintyNotes": [
+      "<strong>Certain (census identity):</strong> 1881 Census (<code>RG11/2438 f.60 p.23</code>, Walcot, Bath) and 1891 Census showing his son William H. (age 11, b. Luckington) living as grandson with William &amp; Elizabeth Whittern in Hawkesbury (<code>RG12/1996 f.20 p.3</code>).",
+      "<strong>Very likely (link to Eva’s tree):</strong> Anchored by the extraordinarily rare given-name pairing of wife <em>Josephine</em> and mother <em>Elizabeth</em> (mirroring granddaughter <em>Josephine Elizabeth “Squiff” Whittern</em>) plus exact Tetbury/Hawkesbury/Luckington geography."
+    ],
+    "records": [
+      {
+        "type": "1881 Census",
+        "date": "3 April 1881",
+        "source": "FreeCEN / TNA",
+        "ref": "RG11/2438, Folio 60, Page 23, Sched. 149 (4 Albert Terrace, Walcot, Bath)",
+        "text": "WHITTERN, Walter (Head, Mar, 25, Driver Wine & Spirits Trade, b. Hawkesbury, Glos); Josephine (Wife, Mar, 22, Dressmaker, b. Luckington, Wilts); William H. (Son, 1, b. Luckington, Wilts); Henry W. Telling (Boarder, 4, b. Bristol); Fanny Telling (Visitor, 26, Laundress, b. Luckington, Wilts)."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "josephine-whittern-sr",
+    "name": "Josephine Whittern (née ?)",
+    "knownAs": "Josephine Whittern",
+    "gen": 4,
+    "relation": "Maternal Great-Grandmother",
+    "branch": "whittern",
+    "certainty": "Very likely",
+    "dates": "b. c. 1859, Luckington, Wiltshire",
+    "occupation": "Dressmaker — Luckington, Wiltshire & Walcot, Bath",
+    "summary": "Born about 1859 in Luckington, Wiltshire (just five miles from Tetbury). Married Hawkesbury-born Walter Whittern; recorded in the 1881 Census at 4 Albert Terrace, Walcot, Bath as a 22-year-old Dressmaker with 1-year-old son William Henry Whittern — and the namesake of granddaughter Josephine Elizabeth “Squiff” Whittern (1909–2006)!",
+    "parents": [],
+    "spouses": [
+      "walter-whittern"
+    ],
+    "siblingsText": [
+      "Possible sister or kinswoman: Fanny Telling (age 26, b. Luckington, Wilts, Laundress — visiting the household in 1881)"
+    ],
+    "childrenText": [
+      "William Henry Whittern (b. Q1 1880, Luckington, Wiltshire)"
+    ],
+    "vitals": {
+      "born": "c. 1859, Luckington, Wiltshire",
+      "occupation": "Dressmaker (1881 Census)",
+      "residence1881": "4 Albert Terrace, Walcot, Bath, Somerset (RG11/2438 f.60 p.23)",
+      "maidenNameClue": "Visitor Fanny Telling (26, b. Luckington) and boarder Henry W. Telling (4) in 1881 Census"
+    },
+    "story": [
+      "<strong>Josephine</strong> was born around <strong>1859</strong> in the picturesque Cotswold-border village of <strong>Luckington, Wiltshire</strong> (five miles south-west of Tetbury). By 1880 she had married <a href=\"#person:walter-whittern\" onclick=\"openPerson('walter-whittern');return false;\">Walter Whittern</a> of nearby Hawkesbury, and their son <a href=\"#person:william-whittern\" onclick=\"openPerson('william-whittern');return false;\">William Henry Whittern</a> was born in Luckington in Q1 1880.",
+      "In the <strong>1881 Census</strong>, Josephine (aged 22) was working as a <strong>Dressmaker</strong> at 4 Albert Terrace, Walcot, Bath — with a Luckington-born visitor <em>Fanny Telling</em> (26) and 4-year-old boarder <em>Henry W. Telling</em> staying in the house (a strong clue to check if Josephine’s maiden surname was <em>Telling</em>!). Her rare Victorian first name <strong>Josephine</strong> was almost certainly passed down to her granddaughter <a href=\"#person:josephine-whittern\" onclick=\"openPerson('josephine-whittern');return false;\">Josephine Elizabeth “Squiff” Whittern</a> in 1909."
+    ],
+    "certaintyNotes": [
+      "<strong>Very likely:</strong> Confirmed as mother of William Henry Whittern (b. Q1 1880 Luckington) in the 1881 Census (<code>RG11/2438 f.60 p.23</code>); linked to Eva’s tree via the rare given name <em>Josephine</em> and Tetbury/Luckington/Hawkesbury geography."
+    ],
+    "records": [
+      {
+        "type": "1881 Census",
+        "date": "3 April 1881",
+        "source": "FreeCEN / TNA",
+        "ref": "RG11/2438, Folio 60, Page 23, Sched. 149 (4 Albert Terrace, Walcot, Bath)",
+        "text": "WHITTERN, Josephine — Wife, Married, 22, Dressmaker, born Luckington, Wiltshire."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "luke-skidmore",
+    "name": "Luke Skidmore",
+    "knownAs": "Luke Skidmore",
+    "gen": 5,
+    "relation": "Paternal 2× Great-Grandfather",
+    "branch": "scudamore",
+    "certainty": "Certain",
+    "dates": "1803 – 1861 · Frampton Cotterell, Gloucestershire",
+    "occupation": "Felt Maker (Hatter) — Goose Green, Frampton Cotterell",
+    "summary": "Born 1803 in Frampton Cotterell, son of George Skidmore [20] (1773–1849) and his first wife Ann. A Felt Maker (hatter) in Frampton Cotterell’s famous hatting industry; married Ann Hale; recorded at Goose Green, Frampton Cotterell in the 1851 Census with wife Ann and children Hannah, William (age 14), Luke, George, and John; died in 1861 just before the April census.",
+    "parents": [
+      "george-skidmore-20",
+      "ann-skidmore-20"
+    ],
+    "spouses": [
+      "ann-hale"
+    ],
+    "siblingsText": [
+      "George Skidmore [47] (b. 1793, Frampton Cotterell; m. Hester Bryant 1816 — hatter of Brockridge & Goose Green)",
+      "Giles Skidmore (b. 1802; m. Mary Grant)",
+      "Brother (1805–1889; m. Leah Drew)"
+    ],
+    "childrenText": [
+      "Elizabeth Skidmore (b. c. 1825, m. Ward)",
+      "Hannah Skidmore (b. c. 1829)",
+      "Mark Skidmore (b. c. 1832 — Shoemaker)",
+      "William Scudamore [91] (1837–1874 — Tailor; took surname Scudamore in the 1850s)",
+      "Luke Skidmore (b. c. 1839)",
+      "George Skidmore (b. c. 1842)",
+      "John Skidmore (b. c. 1844)"
+    ],
+    "vitals": {
+      "born": "1803, Frampton Cotterell, Gloucestershire",
+      "died": "early 1861 (between Jan and Apr 1861; wife Ann recorded as Widow on 7 Apr 1861)",
+      "occupation": "Felt Maker (1851 Census)",
+      "residence1851": "Goose Green, Frampton Cotterell (HO107/1956 f.601 p.6)",
+      "married": "Ann Hale (Frampton Cotterell Tree, Generation V)"
+    },
+    "story": [
+      "<strong>Luke Skidmore</strong> was born in <strong>1803</strong> in <strong>Frampton Cotterell</strong>, Gloucestershire — Generation V in Linda Moffatt’s <em>Frampton Cotterell Skidmore &amp; Scudamore Tree</em>, son of <a href=\"#person:george-skidmore-20\" onclick=\"openPerson('george-skidmore-20');return false;\">George Skidmore [20]</a> and his first wife <a href=\"#person:ann-skidmore-20\" onclick=\"openPerson('ann-skidmore-20');return false;\">Ann</a>.",
+      "Luke worked as a <strong>Felt Maker</strong> — part of the famous Frampton Cotterell and Watley’s End hat-making industry that employed dozens of Skidmores across the 18th and 19th centuries. He married <a href=\"#person:ann-hale\" onclick=\"openPerson('ann-hale');return false;\">Ann Hale</a>, and in the <strong>1851 Census</strong> the couple were living at <strong>Goose Green, Frampton Cotterell</strong> with five of their children, including 14-year-old <a href=\"#person:william-scudamore\" onclick=\"openPerson('william-scudamore');return false;\">William</a> (who would later become a tailor and adopt the Scudamore spelling). Luke died in <strong>1861</strong>, shortly before the April census."
+    ],
+    "certaintyNotes": [
+      "<strong>100% Certain:</strong> Confirmed by 1851 Census (<code>HO107/1956 f.601 p.6</code>, Goose Green, Frampton Cotterell — Luke 48 Felt Maker, Ann 53, William 14), 1861 Census (<code>RG9/1746 f.80 p.1</code>, widow Ann with son William 24 Tailor &amp; wife Eliza), and Linda Moffatt’s <em>Frampton Cotterell Tree</em> (<code>1803–61, m. Ann HALE</code>)."
+    ],
+    "records": [
+      {
+        "type": "1851 Census",
+        "date": "30 March 1851",
+        "source": "FreeCEN / TNA",
+        "ref": "HO107/1956, Folio 601, Page 6, Sched. 24 (Goose Green, Frampton Cotterell)",
+        "text": "SKIDMORE, Luke (Head, 48, Felt Maker, b. Frampton Cotterell); Ann (Wife, 53); Hannah (22); William (14, Scholar); Luke (12, Scholar); George (9); John (7)."
+      },
+      {
+        "type": "One-Name Study",
+        "date": "2015–2017",
+        "source": "Linda Moffatt — Frampton Cotterell Tree",
+        "ref": "Generation V (1803–61)",
+        "text": "Documents Luke Skidmore (1803–1861) and wife Ann Hale of Frampton Cotterell, parents of William Scudamore [91] (1837–1874)."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "ann-hale",
+    "name": "Ann Skidmore (née Hale)",
+    "knownAs": "Ann Hale",
+    "gen": 5,
+    "relation": "Paternal 2× Great-Grandmother",
+    "branch": "scudamore",
+    "certainty": "Certain",
+    "dates": "c. 1796 – aft. 1861 · Frampton Cotterell",
+    "occupation": "Wife of feltmaker Luke Skidmore; matriarch at Parsonage, Frampton Cotterell",
+    "summary": "Born about 1796–1798 in Frampton Cotterell, Gloucestershire; maiden surname Hale (per the Frampton Cotterell Skidmore/Scudamore One-Name Study). Wife of feltmaker Luke Skidmore (1803–1861); recorded as a 65-year-old widow at Parsonage, Frampton Cotterell in the 1861 Census surrounded by three of her grown children — Elizabeth Ward, Mark (shoemaker), and William (tailor) — and their young families.",
+    "parents": [],
+    "spouses": [
+      "luke-skidmore"
+    ],
+    "siblingsText": [],
+    "childrenText": [
+      "Elizabeth (c. 1825), Hannah (c. 1829), Mark (c. 1832), William Scudamore [91] (1837–1874), Luke (c. 1839), George (c. 1842), John (c. 1844)"
+    ],
+    "vitals": {
+      "born": "c. 1796–1798, Frampton Cotterell, Gloucestershire",
+      "maidenName": "Hale (Frampton Cotterell One-Name Study)",
+      "residence1851": "Goose Green, Frampton Cotterell (age 53)",
+      "residence1861": "Parsonage, Frampton Cotterell (Widow, age 65)"
+    },
+    "story": [
+      "<strong>Ann Hale</strong> was born around <strong>1796–1798</strong> in <strong>Frampton Cotterell</strong> and married local feltmaker <a href=\"#person:luke-skidmore\" onclick=\"openPerson('luke-skidmore');return false;\">Luke Skidmore</a> (1803–1861), raising at least seven children in the village.",
+      "On census night in April <strong>1861</strong>, newly widowed Ann (aged 65) was presiding over a lively multi-generational household at <strong>Parsonage, Frampton Cotterell</strong> — sheltering her married daughter Elizabeth Ward (with 1-year-old grandson John W. Ward from Shoreditch), her shoemaker son Mark and daughter-in-law Susan (with baby Ann), and her tailor son <a href=\"#person:william-scudamore\" onclick=\"openPerson('william-scudamore');return false;\">William</a> with his first wife Eliza and 1-year-old granddaughter Blanche."
+    ],
+    "certaintyNotes": [
+      "<strong>100% Certain:</strong> Confirmed by 1851 Census (<code>HO107/1956 f.601 p.6</code>), 1861 Census (<code>RG9/1746 f.80 p.1</code>), and Linda Moffatt’s <em>Frampton Cotterell One-Name Study</em> (<code>Ann (Hale) Skidmore</code>)."
+    ],
+    "records": [
+      {
+        "type": "1861 Census",
+        "date": "7 April 1861",
+        "source": "FreeCEN / TNA",
+        "ref": "RG9/1746, Folio 80, Page 1, Sched. 3 (Parsonage, Frampton Cotterell)",
+        "text": "SKIDMORE, Ann — Head, Widow, 65, born Frampton Cotterell; living with dau Elizabeth Ward, sons Mark (Shoemaker) & William (Tailor), daughters-in-law Susan & Eliza, and three 1-year-old grandchildren."
       }
     ],
     "docScans": []
@@ -983,32 +1239,603 @@ const PEOPLE = [
     "relation": "Paternal 2× Great-Grandfather",
     "branch": "werrett",
     "certainty": "Certain",
-    "dates": "fl. 1840s · Chipping Sodbury",
-    "occupation": "Father of Hannah Werrett (b. c. 1844, Chipping Sodbury)",
-    "summary": "Resident of Chipping Sodbury, Gloucestershire; father of Hannah Werrett (b. c. 1844), documented in the Skidmore/Scudamore One-Name Study.",
+    "dates": "c. 1791 – aft. 1861 · Yate, Gloucestershire",
+    "occupation": "Labourer (1821–1843) & Haulier (1861) — Eggshell Common, Yate",
+    "summary": "Born about 1791 in Yate, Gloucestershire. Married Mary Kent by banns at St Mary’s Church, Yate on 27 January 1818; worked as a labourer and later a haulier at Eggshell Common, Yate, where he was recorded aged 70 in the 1861 Census alongside his wife Mary (65) and their three dressmaker daughters Mercy, Hannah, and Sarah Ann.",
     "parents": [],
-    "spouses": [],
+    "spouses": [
+      "mary-kent"
+    ],
     "siblingsText": [],
     "childrenText": [
-      "Hannah Werrett (b. c. 1844, Chipping Sodbury)"
+      "Mercy Werrett (bap. 8 Jul 1821, Yate) — Dress Maker",
+      "Hannah Werrett (bap. 19 Oct 1823, Yate) — died before 1841",
+      "Hannah Werrett (bap. 8 Aug 1841, Yate) — Dress Maker; m. William Scudamore 1863",
+      "Sarah Anne Werrett (bap. 29 Jan 1843, Yate) — Dress Maker"
     ],
     "vitals": {
-      "residence": "Chipping Sodbury, Gloucestershire",
-      "daughter": "Hannah Werrett (b. c. 1844, m. William Scudamore 1863)"
+      "born": "c. 1791, Yate, Gloucestershire (age 70 in 1861 Census)",
+      "married": "27 January 1818, St Mary’s Church, Yate (by banns, consent of parents) to Mary Kent",
+      "occupation": "Labourer (1821–1843 baptisms) · Haulier (1861 Census)",
+      "residence1861": "Eggshell Common, Yate, Chipping Sodbury (RG9/1746 f.51 p.13)"
     },
     "story": [
-      "<strong>Richard Werrett</strong> of <strong>Chipping Sodbury</strong>, Gloucestershire, is documented in the Skidmore/Scudamore One-Name Study as the father of <a href=\"#person:hannah-werrett\" onclick=\"openPerson('hannah-werrett');return false;\">Hannah Werrett</a> (born c. 1844, Chipping Sodbury). Census research for Chipping Sodbury (1841–1861) will reveal his occupation, wife, and earlier South Gloucestershire Werrett roots."
+      "<strong>Richard Werrett</strong> was born around <strong>1791</strong> in <strong>Yate, Gloucestershire</strong> — right next door to Chipping Sodbury. On <strong>27 January 1818</strong>, described as a bachelor of the parish, he married <a href=\"#person:mary-kent\" onclick=\"openPerson('mary-kent');return false;\">Mary Kent</a> at <strong>St Mary’s Church, Yate</strong> by banns, with Thomas and Martha Burnell as witnesses (both Richard and Mary signing with their mark <code>X</code>).",
+      "Across the next quarter-century, St Mary’s baptism registers record Richard as a Yate <strong>Labourer</strong> at the christenings of his daughters Mercy (1821), Hannah (1823), a second <a href=\"#person:hannah-werrett\" onclick=\"openPerson('hannah-werrett');return false;\">Hannah</a> (8 August 1841), and Sarah Anne (1843). By the <strong>1861 Census</strong>, aged 70, Richard had become a <strong>Haulier</strong> at <strong>Eggshell Common, Yate</strong> — living with Mary (65), their three unmarried dressmaker daughters, and an 11-year-old nephew Albert Werrett."
     ],
     "certaintyNotes": [
-      "<strong>Certain (paternity):</strong> Documented in the Skidmore/Scudamore One-Name Study from Chipping Sodbury marriage and census records."
+      "<strong>100% Certain:</strong> Confirmed by St Mary’s Yate Parish Register marriage (27 Jan 1818, FreeREG Entry 15), daughters’ Yate baptisms (1821, 1823, 1841, 1843), and 1861 Census (<code>RG9/1746 f.51 p.13</code>, Eggshell Common, Yate — distinguished cleanly from a contemporary Yate farmer Richard Werrett of Goose Green, b. c. 1789)."
+    ],
+    "records": [
+      {
+        "type": "Parish Marriage",
+        "date": "27 January 1818",
+        "source": "St Mary’s Church, Yate (FreeREG)",
+        "ref": "Parish Register, Entry 15",
+        "text": "Richard WERRETT (Bachelor, otp) & Mary KENT (Spinster, otp), by banns with consent of parents. Witnesses: Thomas Burnell, Martha Burnell. Bride & Groom sign X."
+      },
+      {
+        "type": "1861 Census",
+        "date": "7 April 1861",
+        "source": "FreeCEN / TNA",
+        "ref": "RG9/1746, Folio 51, Page 13, Sched. 45 (Eggshell Common, Yate)",
+        "text": "WERRETT, Richard (Head, Mar, 70, Haulier, b. Yate); Mary (Wife, 65, b. Yate); Mercy (39, Dress Maker); Hannah (20, Dress Maker); Sarah Ann (17, Dress Maker); Albert (11, Nephew, Scholar)."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "mary-kent",
+    "name": "Mary Werrett (née Kent)",
+    "knownAs": "Mary Kent",
+    "gen": 5,
+    "relation": "Paternal 2× Great-Grandmother",
+    "branch": "werrett",
+    "certainty": "Certain",
+    "dates": "c. 1796 – aft. 1861 · Yate, Gloucestershire",
+    "occupation": "Haulier’s Wife — Eggshell Common, Yate",
+    "summary": "Born about 1796 in Yate, Gloucestershire. Married Richard Werrett at St Mary’s Church, Yate on 27 January 1818; mother of Mercy (1821), Hannah (1823), Hannah (1841 — who married William Scudamore), and Sarah Anne (1843); recorded aged 65 at Eggshell Common, Yate in the 1861 Census.",
+    "parents": [],
+    "spouses": [
+      "richard-werrett"
+    ],
+    "siblingsText": [],
+    "childrenText": [
+      "Mercy Werrett (bap. 8 Jul 1821, Yate)",
+      "Hannah Werrett (bap. 19 Oct 1823, Yate)",
+      "Hannah Werrett (bap. 8 Aug 1841, Yate) — m. William Scudamore 1863",
+      "Sarah Anne Werrett (bap. 29 Jan 1843, Yate)"
+    ],
+    "vitals": {
+      "born": "c. 1796, Yate, Gloucestershire (age 65 in 1861 Census)",
+      "married": "27 January 1818, St Mary’s Church, Yate (FreeREG Entry 15) to Richard Werrett",
+      "residence1861": "Eggshell Common, Yate (age 65, Haulier’s Wife)"
+    },
+    "story": [
+      "<strong>Mary Kent</strong> was born around <strong>1796</strong> in <strong>Yate, Gloucestershire</strong> and married fellow Yate parishioner <a href=\"#person:richard-werrett\" onclick=\"openPerson('richard-werrett');return false;\">Richard Werrett</a> at <strong>St Mary’s Church, Yate</strong> on <strong>27 January 1818</strong>. She raised a family of skilled needlewomen — all three of her surviving daughters at Eggshell Common in 1861 (Mercy, <a href=\"#person:hannah-werrett\" onclick=\"openPerson('hannah-werrett');return false;\">Hannah</a>, and Sarah Ann) were recorded as Dress Makers."
+    ],
+    "certaintyNotes": [
+      "<strong>100% Certain:</strong> Confirmed by St Mary’s Yate marriage register (27 Jan 1818, FreeREG Entry 15), daughters’ Yate baptisms (1821–1843), and 1861 Census (<code>RG9/1746 f.51 p.13</code>)."
+    ],
+    "records": [
+      {
+        "type": "Parish Marriage",
+        "date": "27 January 1818",
+        "source": "St Mary’s Church, Yate (FreeREG)",
+        "ref": "Parish Register, Entry 15",
+        "text": "Mary KENT (Spinster, otp) married Richard WERRETT (Bachelor, otp) by banns."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "william-whittern-1815",
+    "name": "William Whittern",
+    "knownAs": "William Whittern",
+    "gen": 5,
+    "relation": "Maternal 2× Great-Grandfather",
+    "branch": "whittern",
+    "certainty": "Very likely",
+    "dates": "c. 1815 – aft. 1891 · Hawkesbury, Gloucestershire",
+    "occupation": "Thatcher — Hawkesbury, Gloucestershire",
+    "summary": "Born about 1815 in Hawkesbury, Gloucestershire — probably the William Whittern born 1816 to Thomas Whittern (b. 1781, Hawkesbury) and Deborah Cook. A traditional Cotswold Thatcher at Hawkesbury; father of Walter (b. c. 1856) and Thomas Henry (b. 1858); recorded aged 76 in the 1891 Census at Hawkesbury with his wife Elizabeth W. (75) and 11-year-old grandson William Henry Whittern.",
+    "parents": [
+      "thomas-whittern-1781"
+    ],
+    "spouses": [
+      "elizabeth-whittern-1816"
+    ],
+    "siblingsText": [
+      "Probable siblings (children of Thomas Whittern & Deborah Cook): Richard (1806), Ruth (1808), Maria (1810), Elizabeth (1813), Mary (1818), John (1821)"
+    ],
+    "childrenText": [
+      "Walter Whittern (b. c. 1856, Hawkesbury) — Driver, Wine & Spirits Trade",
+      "Thomas Henry Whittern (23 May 1858, Hawkesbury – 1930, Bristol) — Machine Smith"
+    ],
+    "vitals": {
+      "born": "c. 1815, Hawkesbury, Gloucestershire (age 76 in 1891 Census)",
+      "occupation": "Thatcher (1891 Census)",
+      "residence1891": "Cottage, Hawkesbury, Chipping Sodbury (RG12/1996 f.20 p.3)",
+      "wife": "Elizabeth W. (b. c. 1816, Upton-on-Severn, Worcestershire)"
+    },
+    "story": [
+      "<strong>William Whittern</strong> was born around <strong>1815</strong> in the Cotswold-edge village of <strong>Hawkesbury, Gloucestershire</strong> — ten miles west of Tetbury and five miles from Luckington — and spent his life in the timeless rural craft of a <strong>Thatcher</strong>.",
+      "In the <strong>1891 Census</strong>, aged 76 and still listed as a Thatcher, William was living in a cottage at <strong>Hawkesbury</strong> with his 75-year-old wife <a href=\"#person:elizabeth-whittern-1816\" onclick=\"openPerson('elizabeth-whittern-1816');return false;\">Elizabeth W.</a> (born Upton-on-Severn, Worcestershire) and raising his 11-year-old grandson <a href=\"#person:william-whittern\" onclick=\"openPerson('william-whittern');return false;\">William Henry Whittern</a> (born 1880 in Luckington, Wiltshire). His birth year and Hawkesbury parish align closely with <em>William Whittern/Whitters</em> (b. 1816), son of <a href=\"#person:thomas-whittern-1781\" onclick=\"openPerson('thomas-whittern-1781');return false;\">Thomas Whittern</a> (1781) and Deborah Cook."
+    ],
+    "certaintyNotes": [
+      "<strong>Certain (census identity):</strong> 1891 Census (<code>RG12/1996 f.20 p.3</code>, Hawkesbury — William 76 Thatcher, Elizabeth W. 75, grandson William H. 11 b. Luckington) and corroborated by brother Thomas Henry Whittern’s 1858 Hawkesbury birth (father William Whittern).",
+      "<strong>Very likely (link to Eva’s tree):</strong> Through grandson William Henry Whittern (b. 1880 Luckington, mother Josephine)."
+    ],
+    "records": [
+      {
+        "type": "1891 Census",
+        "date": "5 April 1891",
+        "source": "FreeCEN / TNA",
+        "ref": "RG12/1996, Folio 20, Page 3, Sched. 16 (Cottage, Hawkesbury, Chipping Sodbury)",
+        "text": "WHITTERN, William (Head, Mar, 76, Thatcher, b. Hawkesbury, Glos); Elizabeth W. (Wife, Mar, 75, b. Upton on Severn, Worcs); William H. (Grandson, 11, Scholar, b. Luckington, Wilts)."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "elizabeth-whittern-1816",
+    "name": "Elizabeth W. Whittern (née ?)",
+    "knownAs": "Elizabeth Whittern",
+    "gen": 5,
+    "relation": "Maternal 2× Great-Grandmother",
+    "branch": "whittern",
+    "certainty": "Very likely",
+    "dates": "c. 1816 – aft. 1891 · Upton-on-Severn & Hawkesbury",
+    "occupation": "Wife of Hawkesbury thatcher William Whittern; raised grandson William H. Whittern",
+    "summary": "Born about 1816 in Upton-on-Severn, Worcestershire. Wife of Hawkesbury thatcher William Whittern (b. c. 1815); recorded aged 75 in the 1891 Census at Hawkesbury caring for 11-year-old grandson William Henry Whittern — and likely the namesake of great-granddaughter Josephine Elizabeth “Squiff” Whittern (1909–2006)!",
+    "parents": [],
+    "spouses": [
+      "william-whittern-1815"
+    ],
+    "siblingsText": [],
+    "childrenText": [
+      "Walter Whittern (b. c. 1856, Hawkesbury)",
+      "Thomas Henry Whittern (1858–1930)"
+    ],
+    "vitals": {
+      "born": "c. 1816, Upton-on-Severn, Worcestershire (age 75 in 1891 Census)",
+      "residence1891": "Cottage, Hawkesbury, Chipping Sodbury (RG12/1996 f.20 p.3)"
+    },
+    "story": [
+      "<strong>Elizabeth W. Whittern</strong> was born around <strong>1816</strong> in the Severn riverside town of <strong>Upton-on-Severn, Worcestershire</strong>, and married Cotswold thatcher <a href=\"#person:william-whittern-1815\" onclick=\"openPerson('william-whittern-1815');return false;\">William Whittern</a> of Hawkesbury, Gloucestershire. In 1891, aged 75, she and William were raising their 11-year-old grandson <a href=\"#person:william-whittern\" onclick=\"openPerson('william-whittern');return false;\">William Henry Whittern</a> — making her a warm candidate for the middle name <em>Elizabeth</em> in <strong>Josephine Elizabeth “Squiff” Whittern</strong> (1909)."
+    ],
+    "certaintyNotes": [
+      "<strong>Very likely:</strong> Confirmed in 1891 Census (<code>RG12/1996 f.20 p.3</code>, Hawkesbury, age 75, b. Upton-on-Severn, Worcs) with grandson William H. Whittern."
+    ],
+    "records": [
+      {
+        "type": "1891 Census",
+        "date": "5 April 1891",
+        "source": "FreeCEN / TNA",
+        "ref": "RG12/1996, Folio 20, Page 3, Sched. 16 (Cottage, Hawkesbury)",
+        "text": "WHITTERN, Elizabeth W. — Wife, Married, 75, born Upton on Severn, Worcestershire."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "george-skidmore-20",
+    "name": "George Skidmore [FCL 20]",
+    "knownAs": "George Skidmore",
+    "gen": 6,
+    "relation": "Paternal 3× Great-Grandfather",
+    "branch": "scudamore",
+    "certainty": "Certain",
+    "dates": "1773 – 1849 · Frampton Cotterell, Gloucestershire",
+    "occupation": "Generation IV patriarch of the Frampton Cotterell Skidmore/Scudamore branch (pp. 22–39)",
+    "summary": "Born 1773 and died 1849 in Frampton Cotterell — Generation IV (FCL [20]) in Linda Moffatt’s Frampton Cotterell Skidmore/Scudamore Tree (pp. 19 & 22–39). Married 1st Ann (mother of George [47], Giles, and Luke Skidmore, 1803–1861), and 2nd Ann Hemmings in 1806 at St Paul’s, Bristol.",
+    "parents": [
+      "daniel-skidmore-11",
+      "hannah-wigmore"
+    ],
+    "spouses": [
+      "ann-skidmore-20"
+    ],
+    "siblingsText": [
+      "Daniel Skidmore [23] (1772–1839, m. Ann Holder 1788 Frampton Cotterell)",
+      "James Skidmore (b. 1775)",
+      "William Scudamore [25] (c. 1780–1841)"
+    ],
+    "childrenText": [
+      "George Skidmore [47] (b. 1793, m. Hester Bryant 1816 — hatter of Brockridge & Goose Green)",
+      "Giles Skidmore (b. 1802, m. Mary Grant)",
+      "Luke Skidmore (1803–1861, m. Ann Hale — Felt Maker of Goose Green)",
+      "Further children born 1805–1808+ (incl. m. Leah Drew)"
+    ],
+    "vitals": {
+      "born": "1773, Frampton Cotterell, Gloucestershire",
+      "died": "1849 (aged ~76)",
+      "firstMarriage": "Ann (d. c. 1805, Frampton Cotterell)",
+      "secondMarriage": "1806, St Paul’s Church, Bristol to Ann Hemmings",
+      "oneNameStudyRef": "FCL [20] (Generation IV) — Frampton Cotterell Tree, pp. 19 & 22–39"
+    },
+    "story": [
+      "<strong>George Skidmore [20]</strong> (1773–1849) is one of the great patriarchs of the South Gloucestershire <strong>Frampton Cotterell</strong> Skidmore/Scudamore clan — his descendants alone fill eighteen full pages (pp. 22–39) of Linda Moffatt’s published One-Name Study tree! <a href='http://www.skidmorefamilyhistory.com/FRAMPTON%20COTTERELL%20TREE%202017%2009%2003.pdf' target='_blank' rel='noopener' class='cite-link'>[Frampton Cotterell Tree ↗]</a>",
+      "With his first wife <a href=\"#person:ann-skidmore-20\" onclick=\"openPerson('ann-skidmore-20');return false;\">Ann</a>, George had sons including George [47] (b. 1793), Giles (b. 1802), and our ancestor <a href=\"#person:luke-skidmore\" onclick=\"openPerson('luke-skidmore');return false;\">Luke Skidmore</a> (1803–1861). After Ann’s death, George remarried <em>Ann Hemmings</em> at St Paul’s, Bristol in 1806 and lived until 1849."
+    ],
+    "certaintyNotes": [
+      "<strong>Certain (as Luke’s father):</strong> Documented in Linda Moffatt’s published <em>Frampton Cotterell Tree</em> (<code>FCL [20]</code>, 1773–1849, pp. 19 &amp; 22–39).",
+      "<strong>Note on his own father:</strong> On p. 19 of the Frampton Cotterell Tree, Linda Moffatt places a <code>?</code> on the link from <a href=\"#person:daniel-skidmore-11\" onclick=\"openPerson('daniel-skidmore-11');return false;\">Daniel Skidmore [11]</a> to George [20] (as Daniel [11] had a son George baptised 1778 while George [20] was born c. 1773) — so Daniel [11] and earlier generations are honestly rated <em>Very likely</em>."
     ],
     "records": [
       {
         "type": "One-Name Study",
-        "date": "2014–2015",
-        "source": "Linda Moffatt — Frampton Cotterell Study",
-        "ref": "Entry for William [91] Scudamore",
-        "text": "“he married secondly Hannah Werrett (born about 1844 at Chipping Sodbury, daughter of Richard Werrett...”"
+        "date": "2015–2017",
+        "source": "Linda Moffatt — Frampton Cotterell Tree",
+        "ref": "Page 19 & Pages 22–39 (FCL [20])",
+        "text": "George SKIDMORE [20], IV, 1773–1849, m. 1. Ann ______, m. 2. Ann HEMMINGS (1806, Bristol St Paul); father of Luke (1803–1861, m. Ann Hale)."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "ann-skidmore-20",
+    "name": "Ann Skidmore (1st wife of George [20])",
+    "knownAs": "Ann Skidmore",
+    "gen": 6,
+    "relation": "Paternal 3× Great-Grandmother",
+    "branch": "scudamore",
+    "certainty": "Certain",
+    "dates": "d. c. 1805 · Frampton Cotterell",
+    "occupation": "First wife of George Skidmore [20]; mother of Luke Skidmore (1803–1861)",
+    "summary": "First wife of George Skidmore [20] (1773–1849) of Frampton Cotterell; mother of his older children including George [47] (1793), Giles (1802), and feltmaker Luke Skidmore (1803–1861). Died before George’s second marriage to Ann Hemmings in 1806.",
+    "parents": [],
+    "spouses": [
+      "george-skidmore-20"
+    ],
+    "siblingsText": [],
+    "childrenText": [
+      "George Skidmore [47] (b. 1793)",
+      "Giles Skidmore (b. 1802)",
+      "Luke Skidmore (1803–1861)"
+    ],
+    "vitals": {
+      "died": "before 1806 (when George Skidmore [20] remarried Ann Hemmings at St Paul’s, Bristol)",
+      "residence": "Frampton Cotterell, Gloucestershire"
+    },
+    "story": [
+      "<strong>Ann</strong> was the first wife of <a href=\"#person:george-skidmore-20\" onclick=\"openPerson('george-skidmore-20');return false;\">George Skidmore [20]</a> of Frampton Cotterell and the mother of our ancestor <a href=\"#person:luke-skidmore\" onclick=\"openPerson('luke-skidmore');return false;\">Luke Skidmore</a> (born 1803). She passed away around 1805, shortly before George remarried Ann Hemmings at St Paul’s, Bristol in 1806."
+    ],
+    "certaintyNotes": [
+      "<strong>Certain:</strong> Documented in Linda Moffatt’s <em>Frampton Cotterell Tree</em> (p. 19) as first wife of George Skidmore [20]."
+    ],
+    "records": [
+      {
+        "type": "One-Name Study",
+        "date": "2015–2017",
+        "source": "Linda Moffatt — Frampton Cotterell Tree",
+        "ref": "Page 19 (FCL [20])",
+        "text": "George SKIDMORE [20] (1773–1849) m. 1. Ann ______ (mother of pre-1806 children including Luke, b. 1803)."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "thomas-whittern-1781",
+    "name": "Thomas Whittern",
+    "knownAs": "Thomas Whittern",
+    "gen": 6,
+    "relation": "Maternal 3× Great-Grandfather",
+    "branch": "whittern",
+    "certainty": "Lead",
+    "dates": "b. 27 Dec 1781, Hawkesbury, Gloucestershire",
+    "occupation": "Hawkesbury Whittern patriarch (son of William Whittern & Elizabeth Shellard)",
+    "summary": "Born 27 December 1781 in Hawkesbury, Gloucestershire, son of William Whittern (b. c. 1750) and Elizabeth Shellard. Married Deborah Cook on 15 December 1805 at St Philip & St Jacob, Bristol, and had a son William born 1816 — a prime candidate for Hawkesbury thatcher William Whittern (b. c. 1815).",
+    "parents": [],
+    "spouses": [],
+    "siblingsText": [
+      "Elizabeth, Susanna, Richard, John Whittern (children of William Whittern & Elizabeth Shellard of Hawkesbury)"
+    ],
+    "childrenText": [
+      "Richard (1806–1824), Ruth (1808), Maria (1810–1861), Elizabeth (1813–1890), William (b. 1816), Mary (1818–1821), John (1821–1892)"
+    ],
+    "vitals": {
+      "born": "27 December 1781, Hawkesbury, Gloucestershire",
+      "parents": "William Whittern (b. c. 1750) & Elizabeth Shellard (b. c. 1751)",
+      "married": "15 December 1805, St Philip & St Jacob, Bristol to Deborah Cook (1784–1826)",
+      "familySearchId": "LVGL-83B"
+    },
+    "story": [
+      "<strong>Thomas Whittern</strong> was born on <strong>27 December 1781</strong> in <strong>Hawkesbury, Gloucestershire</strong> — the son of <em>William Whittern</em> and <em>Elizabeth Shellard</em> — and married <strong>Deborah Cook</strong> on <strong>15 December 1805</strong> at St Philip &amp; St Jacob, Bristol. Among their seven children was a son <strong>William</strong> born in <strong>1816</strong> — an exact match in name, parish, and birth year for our Hawkesbury thatcher <a href=\"#person:william-whittern-1815\" onclick=\"openPerson('william-whittern-1815');return false;\">William Whittern</a> (aged 76 in 1891, b. c. 1815 Hawkesbury). Checking the 1841/1851 Hawkesbury censuses and William’s marriage record will confirm this link."
+    ],
+    "certaintyNotes": [
+      "<strong>Lead:</strong> Thomas Whittern’s 1781 Hawkesbury birth, 1805 Bristol marriage to Deborah Cook, and 1816 son William are documented in parish transcriptions (FamilySearch <code>LVGL-83B</code>); linking his 1816 son William to Hawkesbury thatcher William Whittern (b. c. 1815) awaits 1841–1851 census / marriage verification."
+    ],
+    "records": [
+      {
+        "type": "Parish Index",
+        "date": "1781 / 1805 / 1816",
+        "source": "England Births & Christenings / Marriages (FamilySearch LVGL-83B)",
+        "ref": "Hawkesbury, Glos & Bristol St Philip & St Jacob",
+        "text": "Thomas Whittern (b. 27 Dec 1781, Hawkesbury, son of William Whittern & Elizabeth Shellard) m. Deborah Cook (15 Dec 1805, Bristol St Philip & St Jacob); son William baptised 1816."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "daniel-skidmore-11",
+    "name": "Daniel Skidmore [FCL 11]",
+    "knownAs": "Daniel Skidmore",
+    "gen": 7,
+    "relation": "Paternal 4× Great-Grandfather",
+    "branch": "scudamore",
+    "certainty": "Very likely",
+    "dates": "c. 1746 – bef. 1787 · Frampton Cotterell & Iron Acton",
+    "occupation": "Generation III of the Frampton Cotterell & Iron Acton Skidmore/Scudamore family",
+    "summary": "Son of Daniel Skidmore [5] (1712–1784) and Elizabeth Mursely of Frampton Cotterell; catalogued as FCL [11] (Generation III) in the Frampton Cotterell Tree (pp. 1 & 19–40). Married 1st Jane (d. 1769) and 2nd Hannah Wigmore in 1772 at Frampton Cotterell; died before 1787.",
+    "parents": [
+      "daniel-skidmore-5",
+      "elizabeth-mursely"
+    ],
+    "spouses": [
+      "hannah-wigmore"
+    ],
+    "siblingsText": [
+      "Edward Skidmore [8] (1737–c. 1769)",
+      "William Skidmore [9] (1738–1791, m. Eleanor Haynes 1763)",
+      "John Skidmore [10] (1741–1802, m. 1. Hannah Clark 1766, m. 2. Sarah)",
+      "Betty Skidmore (b. 1746, m. Robert Stratford)"
+    ],
+    "childrenText": [
+      "Daniel Skidmore [23] (1772–1839, m. Ann Holder 1788)",
+      "George Skidmore [20] (1773–1849 — linked with ? in Frampton Cotterell Tree p. 19)",
+      "James (b. 1775), George (b. 1778), William Scudamore [25] (c. 1780–1841)"
+    ],
+    "vitals": {
+      "born": "c. 1746, Frampton Cotterell, Gloucestershire",
+      "died": "before 1787 (when widow Hannah remarried William Clements at Iron Acton)",
+      "firstMarriage": "Jane (d. 1769)",
+      "secondMarriage": "1772, Frampton Cotterell to Hannah Wigmore",
+      "oneNameStudyRef": "FCL [11] (Generation III) — Frampton Cotterell Tree, pp. 1 & 19–40"
+    },
+    "story": [
+      "<strong>Daniel Skidmore [11]</strong> lived in <strong>Frampton Cotterell</strong> and adjoining <strong>Iron Acton</strong> in the mid-18th century — Generation III in Linda Moffatt’s published <em>Frampton Cotterell Tree</em>. After his first wife Jane died in 1769, Daniel married <a href=\"#person:hannah-wigmore\" onclick=\"openPerson('hannah-wigmore');return false;\">Hannah Wigmore</a> at Frampton Cotterell in <strong>1772</strong>. He died before 1787, when Hannah remarried William Clements at Iron Acton.",
+      "<strong>Honest certainty note:</strong> On page 19 of the <em>Frampton Cotterell Tree</em>, Linda Moffatt places <a href=\"#person:george-skidmore-20\" onclick=\"openPerson('george-skidmore-20');return false;\">George Skidmore [20]</a> (1773–1849) under Daniel [11] with a cautious <code>?</code> (since Daniel also had a son George baptised in 1778). Accordingly, Daniel [11] and his parents/grandparents are rated <em>Very likely</em> rather than 100% Certain."
+    ],
+    "certaintyNotes": [
+      "<strong>Very likely:</strong> Documented in Linda Moffatt’s <em>Frampton Cotterell Tree</em> (pp. 1 &amp; 19) as Generation III heading the <code>pp. 19–40</code> branch that contains George [20] (1773–1849), with a <code>?</code> flag on George [20]’s exact baptismal fit."
+    ],
+    "records": [
+      {
+        "type": "One-Name Study",
+        "date": "2015–2017",
+        "source": "Linda Moffatt — Frampton Cotterell Tree",
+        "ref": "Page 1 & Page 19 (FCL [11])",
+        "text": "Daniel SKIDMORE [11], III, d. before 1787, of Frampton Cotterell & Iron Acton; m. 1. Jane (d. 1769), m. 2. Hannah WIGMORE (1772, Frampton Cotterell)."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "hannah-wigmore",
+    "name": "Hannah Skidmore (née Wigmore)",
+    "knownAs": "Hannah Wigmore",
+    "gen": 7,
+    "relation": "Paternal 4× Great-Grandmother",
+    "branch": "scudamore",
+    "certainty": "Very likely",
+    "dates": "fl. 1772–1787 · Frampton Cotterell & Iron Acton",
+    "occupation": "Wife of Daniel Skidmore [11]; later married William Clements (1787, Iron Acton)",
+    "summary": "Married Daniel Skidmore [11] in 1772 at Frampton Cotterell; after Daniel’s death, married William Clements in 1787 at Iron Acton, Gloucestershire.",
+    "parents": [],
+    "spouses": [
+      "daniel-skidmore-11"
+    ],
+    "siblingsText": [],
+    "childrenText": [
+      "George Skidmore [20] (1773–1849, tentative link per Frampton Cotterell Tree p. 19)",
+      "James (1775), George (1778), William Scudamore [25] (c. 1780–1841)"
+    ],
+    "vitals": {
+      "firstMarriage": "1772, Frampton Cotterell to Daniel Skidmore [11]",
+      "secondMarriage": "1787, Iron Acton, Gloucestershire to William Clements"
+    },
+    "story": [
+      "<strong>Hannah Wigmore</strong> married <a href=\"#person:daniel-skidmore-11\" onclick=\"openPerson('daniel-skidmore-11');return false;\">Daniel Skidmore [11]</a> at <strong>Frampton Cotterell</strong> in <strong>1772</strong> — one of several marriages linking the local Wigmore and Skidmore families of South Gloucestershire. Following Daniel’s death, she remarried William Clements at neighbouring <strong>Iron Acton</strong> in 1787."
+    ],
+    "certaintyNotes": [
+      "<strong>Very likely:</strong> Documented in Linda Moffatt’s <em>Frampton Cotterell Tree</em> (p. 19); inherits the <code>?</code> caveat on George [20]’s exact parentage."
+    ],
+    "records": [
+      {
+        "type": "One-Name Study",
+        "date": "2015–2017",
+        "source": "Linda Moffatt — Frampton Cotterell Tree",
+        "ref": "Page 19 (FCL [11])",
+        "text": "Hannah WIGMORE m. 1. Daniel SKIDMORE [11] (1772, Frampton Cotterell); m. 2. William CLEMENTS (1787, Iron Acton)."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "daniel-skidmore-5",
+    "name": "Daniel Skidmore [FCL 5]",
+    "knownAs": "Daniel Skidmore",
+    "gen": 8,
+    "relation": "Paternal 5× Great-Grandfather",
+    "branch": "scudamore",
+    "certainty": "Very likely",
+    "dates": "bap. 24 Feb 1711/12 – 1784 · Frampton Cotterell",
+    "occupation": "Generation II of the Frampton Cotterell Skidmore/Scudamore family",
+    "summary": "Baptised 24 February 1711/12 at Frampton Cotterell, son of feltmaker William Skidmore [2] (d. 1754) and Hester Price (m. 1708). Married 1st Elizabeth Mursely in 1735 and 2nd Joan Wigmore in 1751; father of Edward [8], William [9], John [10], Betty, and Daniel [11]; died 1784.",
+    "parents": [
+      "william-skidmore-2",
+      "hester-price"
+    ],
+    "spouses": [
+      "elizabeth-mursely"
+    ],
+    "siblingsText": [
+      "Ann Skidmore (1704–1705 — from father’s 1st marriage to Elizabeth)",
+      "William Skidmore (bap. 3 Apr 1709, Frampton Cotterell)",
+      "James Skidmore (bap. 25 Dec 1714 – bur. 11 Mar 1719/20 as “James Chidmore”)"
+    ],
+    "childrenText": [
+      "Edward Skidmore [8] (1737–c. 1769)",
+      "William Skidmore [9] (1738–1791, m. Eleanor Haynes 1763)",
+      "John Skidmore [10] (1741–1802)",
+      "Betty Skidmore (b. 1746)",
+      "Daniel Skidmore [11] (d. before 1787)"
+    ],
+    "vitals": {
+      "baptised": "24 February 1711/12, Frampton Cotterell, Gloucestershire",
+      "died": "1784 (aged 72)",
+      "firstMarriage": "1735, Frampton Cotterell to Elizabeth Mursely",
+      "secondMarriage": "1751, Frampton Cotterell to Joan Wigmore",
+      "oneNameStudyRef": "FCL [5] (Generation II) — Frampton Cotterell Tree, p. 1"
+    },
+    "story": [
+      "<strong>Daniel Skidmore [5]</strong> was baptised on <strong>24 February 1711/12</strong> at <strong>St Peter’s, Frampton Cotterell</strong>, the son of feltmaker <a href=\"#person:william-skidmore-2\" onclick=\"openPerson('william-skidmore-2');return false;\">William Skidmore [2]</a> and <a href=\"#person:hester-price\" onclick=\"openPerson('hester-price');return false;\">Hester Price</a>. In <strong>1735</strong> he married <a href=\"#person:elizabeth-mursely\" onclick=\"openPerson('elizabeth-mursely');return false;\">Elizabeth Mursely</a>, raising five children including <a href=\"#person:daniel-skidmore-11\" onclick=\"openPerson('daniel-skidmore-11');return false;\">Daniel [11]</a> before remarrying Joan Wigmore in 1751. He lived to age 72, dying in <strong>1784</strong>."
+    ],
+    "certaintyNotes": [
+      "<strong>Certain (as father of Daniel [11]):</strong> Documented in St Peter’s Frampton Cotterell parish registers and Linda Moffatt’s <em>Frampton Cotterell Study</em> (p. 1, <code>FCL [5]</code>).",
+      "<strong>Very likely (overall line):</strong> Inherits the <code>?</code> note between Daniel [11] and George [20]."
+    ],
+    "records": [
+      {
+        "type": "One-Name Study",
+        "date": "2014–2017",
+        "source": "Linda Moffatt & Warren Skidmore",
+        "ref": "Frampton Cotterell Study & Tree, p. 1 (FCL [5])",
+        "text": "5. DANIEL, baptised 24 February 1711/2 (son of William and Hester [Price] Skidmore); 1712–1784; m. 1. Elizabeth MURSELY 1735, m. 2. Joan WIGMORE 1751."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "elizabeth-mursely",
+    "name": "Elizabeth Skidmore (née Mursely)",
+    "knownAs": "Elizabeth Mursely",
+    "gen": 8,
+    "relation": "Paternal 5× Great-Grandmother",
+    "branch": "scudamore",
+    "certainty": "Very likely",
+    "dates": "fl. 1735–1750 · Frampton Cotterell",
+    "occupation": "First wife of Daniel Skidmore [5] (1712–1784)",
+    "summary": "Married Daniel Skidmore [5] in 1735 at Frampton Cotterell, Gloucestershire; mother of Edward [8] (1737), William [9] (1738), John [10] (1741), Betty (1746), and Daniel [11]. Died before Daniel’s second marriage in 1751.",
+    "parents": [],
+    "spouses": [
+      "daniel-skidmore-5"
+    ],
+    "siblingsText": [],
+    "childrenText": [
+      "Edward [8] (1737), William [9] (1738), John [10] (1741), Betty (1746), Daniel [11]"
+    ],
+    "vitals": {
+      "married": "1735, Frampton Cotterell to Daniel Skidmore [5]",
+      "died": "before 1751, Frampton Cotterell"
+    },
+    "story": [
+      "<strong>Elizabeth Mursely</strong> married <a href=\"#person:daniel-skidmore-5\" onclick=\"openPerson('daniel-skidmore-5');return false;\">Daniel Skidmore [5]</a> in <strong>1735</strong> at <strong>Frampton Cotterell</strong> and was the mother of his five children, including <a href=\"#person:daniel-skidmore-11\" onclick=\"openPerson('daniel-skidmore-11');return false;\">Daniel [11]</a>."
+    ],
+    "certaintyNotes": [
+      "<strong>Very likely:</strong> Documented in Linda Moffatt’s <em>Frampton Cotterell Tree</em> (p. 1); inherits the <code>?</code> note between Daniel [11] and George [20]."
+    ],
+    "records": [
+      {
+        "type": "One-Name Study",
+        "date": "2015–2017",
+        "source": "Linda Moffatt — Frampton Cotterell Tree",
+        "ref": "Page 1 (FCL [5])",
+        "text": "Daniel [5] (1712–1784) m. 1. Elizabeth MURSELY 1735, Frampton Cotterell."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "william-skidmore-2",
+    "name": "William Skidmore [FCL 2]",
+    "knownAs": "William Skidmore",
+    "gen": 9,
+    "relation": "Paternal 6× Great-Grandfather",
+    "branch": "scudamore",
+    "certainty": "Very likely",
+    "dates": "c. 1680 – 1754 · Frampton Cotterell, Gloucestershire",
+    "occupation": "Feltmaker — Frampton Cotterell (Generation I co-founder of the parish line)",
+    "summary": "Generation I co-patriarch (FCL [2]) of the Frampton Cotterell Skidmore/Scudamore clan alongside Edward Skidmore [1] (first recorded 1695). A Feltmaker of Frampton Cotterell; married 1st Elizabeth, and 2nd Hester Price in 1708 at Frampton Cotterell; father of Daniel Skidmore [5] (1712–1784); died 1754.",
+    "parents": [],
+    "spouses": [
+      "hester-price"
+    ],
+    "siblingsText": [
+      "Probable brother or kinsman: Edward Skidmore [1] (fl. 1695–1719, voted at Frampton Cotterell 1710, m. Ann d. 1749)"
+    ],
+    "childrenText": [
+      "Ann (1704–1705 — by 1st wife Elizabeth)",
+      "William (bap. 3 Apr 1709)",
+      "Daniel Skidmore [5] (bap. 24 Feb 1711/12 – 1784)",
+      "James (bap. 25 Dec 1714 – bur. 11 Mar 1719/20 as “James Chidmore”)"
+    ],
+    "vitals": {
+      "born": "c. 1680 (likely South Gloucestershire / Westerleigh area)",
+      "died": "1754, Frampton Cotterell, Gloucestershire",
+      "occupation": "Feltmaker (earliest documented hatter in the Frampton Cotterell line!)",
+      "firstMarriage": "Elizabeth",
+      "secondMarriage": "1708, Frampton Cotterell to Hester Price",
+      "oneNameStudyRef": "FCL [2] (Generation I) — Frampton Cotterell Tree, p. 1"
+    },
+    "story": [
+      "<strong>William Skidmore [2]</strong> (died <strong>1754</strong>) stands at the head of Generation I in Linda Moffatt &amp; Warren Skidmore’s <em>Skidmore and Scudamore Families of Frampton Cotterell</em> alongside his kinsman Edward Skidmore [1] (first noticed in 1695). Crucially, William is documented as a <strong>Feltmaker of Frampton Cotterell</strong> — launching a 150-year family tradition of hatmaking and tailoring that passed down through his descendants right to feltmaker <a href=\"#person:luke-skidmore\" onclick=\"openPerson('luke-skidmore');return false;\">Luke Skidmore</a> (1803–1861) and tailors <a href=\"#person:william-scudamore\" onclick=\"openPerson('william-scudamore');return false;\">William</a> (1837) and <a href=\"#person:albert-scudamore\" onclick=\"openPerson('albert-scudamore');return false;\">Albert William Scudamore</a> (1870)!",
+      "After his first wife Elizabeth, William married <a href=\"#person:hester-price\" onclick=\"openPerson('hester-price');return false;\">Hester Price</a> at <strong>Frampton Cotterell</strong> in <strong>1708</strong>. Their children baptised at St Peter’s included William (1709), our ancestor <a href=\"#person:daniel-skidmore-5\" onclick=\"openPerson('daniel-skidmore-5');return false;\">Daniel [5]</a> (24 February 1711/12), and James (1714–1720, buried under the phonetic Gloucestershire dialect spelling <em>“James Chidmore”</em>!).",
+      "<strong>The deeper medieval horizon:</strong> Warren Skidmore’s One-Name Study notes that the Frampton Cotterell Skidmores almost certainly moved three miles west from adjoining <strong>Westerleigh</strong> (where Skidmores are documented from the 15th century, and where <em>Thomas Skidmore</em> emigrated to Boston in 1636) — itself a branch of the Norman <strong>Scudamores of Upton Scudamore, Wiltshire</strong> (1086 Domesday Book), whose 14th-century heir <em>Peter de Escudemore</em> held lands right in Frampton Cotterell and Westerleigh."
+    ],
+    "certaintyNotes": [
+      "<strong>Certain (as Generation I patriarch &amp; father of Daniel [5]):</strong> Documented in Frampton Cotterell parish registers and Linda Moffatt’s <em>Frampton Cotterell Study &amp; Tree</em> (p. 1, <code>FCL [2]</code>).",
+      "<strong>Very likely (overall line):</strong> Inherits the <code>?</code> note between Daniel [11] and George [20]."
+    ],
+    "records": [
+      {
+        "type": "One-Name Study",
+        "date": "2014–2017",
+        "source": "Linda Moffatt & Warren Skidmore",
+        "ref": "Frampton Cotterell Study & Tree, p. 1 (FCL [2])",
+        "text": "William SKIDMORE [2], Generation I, ?–1754, feltmaker of Frampton Cotterell; m. 1. Elizabeth ______, m. 2. Hester PRICE (1708, Frampton Cotterell). Father of Daniel [5] (bap. 24 Feb 1711/12)."
+      }
+    ],
+    "docScans": []
+  },
+  {
+    "id": "hester-price",
+    "name": "Hester Skidmore (née Price)",
+    "knownAs": "Hester Price",
+    "gen": 9,
+    "relation": "Paternal 6× Great-Grandmother",
+    "branch": "scudamore",
+    "certainty": "Very likely",
+    "dates": "fl. 1708–1714 · Frampton Cotterell, Gloucestershire",
+    "occupation": "Second wife of feltmaker William Skidmore [2]",
+    "summary": "Married feltmaker William Skidmore [2] in 1708 at Frampton Cotterell, Gloucestershire; mother of William (1709), Daniel [5] (1712–1784), and James (1714–1720).",
+    "parents": [],
+    "spouses": [
+      "william-skidmore-2"
+    ],
+    "siblingsText": [],
+    "childrenText": [
+      "William (bap. 3 Apr 1709)",
+      "Daniel Skidmore [5] (bap. 24 Feb 1711/12 – 1784)",
+      "James (bap. 25 Dec 1714 – bur. 11 Mar 1719/20)"
+    ],
+    "vitals": {
+      "married": "1708, Frampton Cotterell, Gloucestershire to William Skidmore [2]"
+    },
+    "story": [
+      "<strong>Hester Price</strong> married feltmaker <a href=\"#person:william-skidmore-2\" onclick=\"openPerson('william-skidmore-2');return false;\">William Skidmore [2]</a> at <strong>Frampton Cotterell</strong> in <strong>1708</strong> — the earliest named maternal ancestor in the archive so far! Her three sons William (1709), <a href=\"#person:daniel-skidmore-5\" onclick=\"openPerson('daniel-skidmore-5');return false;\">Daniel [5]</a> (1712), and James (1714) were all baptised at St Peter’s, Frampton Cotterell."
+    ],
+    "certaintyNotes": [
+      "<strong>Very likely:</strong> Documented in Frampton Cotterell parish registers and Linda Moffatt’s <em>Frampton Cotterell Study</em> (p. 1); inherits the <code>?</code> note between Daniel [11] and George [20]."
+    ],
+    "records": [
+      {
+        "type": "One-Name Study",
+        "date": "2014–2017",
+        "source": "Linda Moffatt & Warren Skidmore",
+        "ref": "Frampton Cotterell Study & Tree, p. 1 (FCL [2])",
+        "text": "William SKIDMORE [2] m. 2. Hester PRICE, 1708, Frampton Cotterell."
       }
     ],
     "docScans": []
@@ -1065,13 +1892,31 @@ const PLACES = [
     "name": "St Mary’s Church, Yate",
     "lat": 51.5408,
     "lon": -2.4163,
-    "branch": "scudamore",
-    "dates": "1928",
+    "branch": "werrett",
+    "dates": "1818–1928",
     "address": "Church Road, Yate, South Gloucestershire",
     "people": [
+      "richard-werrett",
+      "mary-kent",
+      "hannah-werrett",
       "albert-scudamore"
     ],
-    "desc": "Parish church where Godfrey’s father, tailor Albert William Scudamore (1870–1928), was buried on 13 August 1928."
+    "desc": "Parish church spanning three generations: where Richard Werrett married Mary Kent (27 Jan 1818), where their daughter Hannah Werrett was baptised (8 Aug 1841), and where Hannah’s son tailor Albert William Scudamore was buried (13 Aug 1928)!"
+  },
+  {
+    "id": "eggshell-common-yate",
+    "name": "Eggshell Common, Yate",
+    "lat": 51.5465,
+    "lon": -2.4085,
+    "branch": "werrett",
+    "dates": "1861",
+    "address": "Eggshell Common, Yate, South Gloucestershire",
+    "people": [
+      "richard-werrett",
+      "mary-kent",
+      "hannah-werrett"
+    ],
+    "desc": "Home of Yate haulier Richard Werrett (70) and Mary Kent (65) in the 1861 Census, together with their three dressmaker daughters Mercy (39), Hannah (20), and Sarah Ann (17)."
   },
   {
     "id": "chipping-sodbury",
@@ -1079,28 +1924,37 @@ const PLACES = [
     "lat": 51.5378,
     "lon": -2.3935,
     "branch": "werrett",
-    "dates": "1844–1898",
+    "dates": "1860–1898",
     "address": "Chipping Sodbury, South Gloucestershire",
     "people": [
       "william-scudamore",
       "hannah-werrett",
-      "richard-werrett",
       "albert-scudamore"
     ],
-    "desc": "Historic market town where Hannah Werrett was born (c. 1844, daughter of Richard Werrett), where William Scudamore married Hannah in Q3 1863, and where Albert William Scudamore was born in April 1870."
+    "desc": "Historic Cotswold-edge market town where William Scudamore married Hannah Werrett in Q3 1863 and where tailor Albert William Scudamore was born in April 1870."
   },
   {
     "id": "frampton-cotterell",
-    "name": "St Peter’s, Frampton Cotterell",
+    "name": "Frampton Cotterell (St Peter’s, Goose Green & Parsonage)",
     "lat": 51.5416,
     "lon": -2.4876,
     "branch": "scudamore",
-    "dates": "1680s–1860s",
+    "dates": "1695–1861",
     "address": "Frampton Cotterell, South Gloucestershire",
     "people": [
+      "william-skidmore-2",
+      "hester-price",
+      "daniel-skidmore-5",
+      "elizabeth-mursely",
+      "daniel-skidmore-11",
+      "hannah-wigmore",
+      "george-skidmore-20",
+      "ann-skidmore-20",
+      "luke-skidmore",
+      "ann-hale",
       "william-scudamore"
     ],
-    "desc": "South Gloucestershire parish where the Scudamore / Skidmore clan of feltmakers, hatters, and tailors is documented from the 1680s–1690s (recorded as Scudamore at St Peter’s until 1841), home of William Scudamore (FCL [91])."
+    "desc": "Six-generation heartland of the Skidmore/Scudamore feltmakers, hatters, and tailors (1695–1861) — from William Skidmore [2] & Hester Price (m. 1708) to feltmaker Luke Skidmore & Ann Hale at Goose Green (1851) and Parsonage (1861), where son William [91] adopted the Scudamore spelling."
   },
   {
     "id": "highworth-wiltshire",
@@ -1117,6 +1971,52 @@ const PLACES = [
     "desc": "Wiltshire market town where Albert William Scudamore married Edith Clara Haskins in Q4 1895 (FreeBMD Vol 5a, p. 40)."
   },
   {
+    "id": "hawkesbury-glos",
+    "name": "Hawkesbury, Gloucestershire",
+    "lat": 51.5842,
+    "lon": -2.327,
+    "branch": "whittern",
+    "dates": "1781–1891",
+    "address": "Hawkesbury, South Gloucestershire (10 miles west of Tetbury)",
+    "people": [
+      "thomas-whittern-1781",
+      "william-whittern-1815",
+      "elizabeth-whittern-1816",
+      "walter-whittern",
+      "william-whittern"
+    ],
+    "desc": "Ancestral Cotswold-edge parish of the Whittern family — birthplace of Thomas Whittern (1781), thatcher William Whittern (c. 1815), and Walter Whittern (c. 1856), and home to 11-year-old William Henry Whittern with his grandparents in the 1891 Census."
+  },
+  {
+    "id": "luckington-wilts",
+    "name": "Luckington, Wiltshire",
+    "lat": 51.5646,
+    "lon": -2.2389,
+    "branch": "whittern",
+    "dates": "1859–1880",
+    "address": "Luckington, Wiltshire (5 miles SW of Tetbury)",
+    "people": [
+      "josephine-whittern-sr",
+      "william-whittern"
+    ],
+    "desc": "Wiltshire border village five miles from Tetbury — birthplace of Josephine Whittern (c. 1859) and her son William Henry Whittern (Q1 1880, Malmesbury 5a/56)."
+  },
+  {
+    "id": "walcot-bath",
+    "name": "4 Albert Terrace, Walcot, Bath",
+    "lat": 51.391,
+    "lon": -2.3578,
+    "branch": "whittern",
+    "dates": "1881",
+    "address": "4 Albert Terrace, Walcot, Bath, Somerset",
+    "people": [
+      "walter-whittern",
+      "josephine-whittern-sr",
+      "william-whittern"
+    ],
+    "desc": "Bath home in the 1881 Census of Walter Whittern (25, Driver in Wine & Spirits Trade), his wife Josephine (22, Dressmaker), and their 1-year-old son William Henry Whittern."
+  },
+  {
     "id": "tetbury",
     "name": "Tetbury, Gloucestershire",
     "lat": 51.6366,
@@ -1128,7 +2028,7 @@ const PLACES = [
       "william-whittern",
       "josephine-whittern"
     ],
-    "desc": "Cotswold market town remembered by Eva as the ancestral home of her maternal grandfather William Whittern’s family — right beside Hawkesbury in the historic heartland of the Whittern surname."
+    "desc": "Cotswold market town remembered by Eva as the home district of her maternal grandfather William Whittern’s family — just five miles north-east of Luckington and ten miles from Hawkesbury."
   },
   {
     "id": "upton-scudamore",
@@ -1139,6 +2039,7 @@ const PLACES = [
     "dates": "1086 & Aug 1935",
     "address": "St Mary the Virgin Church, Upton Scudamore, Warminster, Wiltshire",
     "people": [
+      "william-skidmore-2",
       "william-scudamore",
       "godfrey-scudamore"
     ],
@@ -1157,7 +2058,13 @@ const MIGRATIONS = [
     "from": "frampton-cotterell",
     "to": "chipping-sodbury",
     "branch": "scudamore",
-    "label": "William Scudamore: Frampton Cotterell → Chipping Sodbury (m. Hannah Werrett 1863)"
+    "label": "William Scudamore [91]: Frampton Cotterell (1837–61) → Chipping Sodbury (m. Hannah Werrett 1863)"
+  },
+  {
+    "from": "eggshell-common-yate",
+    "to": "chipping-sodbury",
+    "branch": "werrett",
+    "label": "Hannah Werrett: Eggshell Common, Yate (1841–61) → Chipping Sodbury (1863)"
   },
   {
     "from": "chipping-sodbury",
@@ -1172,42 +2079,82 @@ const MIGRATIONS = [
     "label": "Edith Clara Haskins: Highworth, Wilts (m. 1895) → Mangotsfield, Bristol"
   },
   {
+    "from": "hawkesbury-glos",
+    "to": "luckington-wilts",
+    "branch": "whittern",
+    "label": "Walter Whittern: Hawkesbury (c. 1856) → Luckington, Wilts (son William H. b. 1880)"
+  },
+  {
+    "from": "luckington-wilts",
+    "to": "walcot-bath",
+    "branch": "whittern",
+    "label": "Walter & Josephine Whittern: Luckington (1880) → Walcot, Bath (1881 Census)"
+  },
+  {
     "from": "tetbury",
     "to": "old-mill-hambrook",
     "branch": "whittern",
-    "label": "Whittern family: Tetbury → Keynsham (1909) & The Old Mill, Hambrook (1941)"
+    "label": "Whittern family: Tetbury / Hawkesbury → Keynsham (1909) & The Old Mill, Hambrook (1941)"
   }
 ];
 
 const ORAL_STORIES = [
   {
+    "title": "From Feltmakers to Tailors: How William Skidmore [91] Took the Name Scudamore (1708–1874)",
+    "quote": "“WILLIAM [91] TOOK THE SURNAME SCUDAMORE FROM THE 1850s.” — Linda Moffatt, Frampton Cotterell Skidmore & Scudamore Tree",
+    "teller": "Archival Breakthrough (1851/1861 Censuses & One-Name Study)",
+    "verified": "Cross-referencing the 1851 and 1861 Frampton Cotterell censuses with Linda Moffatt’s One-Name Study unlocked five full generations in one sweep! William Scudamore [91] (1837–1874, Tailor) was born William Skidmore at Frampton Cotterell to feltmaker Luke Skidmore (1803–1861) and Ann Hale of Goose Green — tracing back through George Skidmore [20] (1773–1849), Daniel [11], and Daniel [5] (1712–1784) to feltmaker William Skidmore [2] (d. 1754) and Hester Price (m. 1708)!",
+    "people": [
+      "william-scudamore",
+      "luke-skidmore",
+      "ann-hale",
+      "george-skidmore-20",
+      "william-skidmore-2"
+    ]
+  },
+  {
+    "title": "The “Josephine” Clue: Tracing the Whitterns to Luckington, Bath & Hawkesbury (1781–1891)",
+    "quote": "“Her father was William Whittern (he was a groom in the First World war in Mesopotamia. War horse stuff) family were from Tetbury.”",
+    "teller": "Eva (née Scudamore) + 1881 & 1891 Censuses",
+    "verified": "Squiff’s distinctive given names — Josephine Elizabeth Whittern (b. 20 Nov 1909, Keynsham 5c/484) — unlocked a remarkable 3-generation trail right beside Tetbury: William Henry Whittern (b. Q1 1880, Luckington, Wilts — 5 miles from Tetbury) was the son of Hawkesbury-born driver Walter Whittern and Luckington dressmaker Josephine (1881 Bath Census), and was raised in 1891 at Hawkesbury by his grandparents William (76, Thatcher) and Elizabeth Whittern!",
+    "people": [
+      "josephine-whittern",
+      "william-whittern",
+      "walter-whittern",
+      "josephine-whittern-sr",
+      "william-whittern-1815"
+    ]
+  },
+  {
     "title": "“The Scudamores go back to William the Conqueror!” — Upton Scudamore (1086)",
     "quote": "“The Scudamores go back to William the Conquerer! Though that was probably the wealthy ones not my family!”",
     "teller": "Eva (née Scudamore)",
-    "verified": "Eva may have been selling her own branch short! Albert William Scudamore (1870) is Generation 7 in the published Frampton Cotterell Scudamore/Skidmore One-Name Study, which traces the South Gloucestershire clan back to the 1680s–1690s (and adjoining Westerleigh to the 1400s) — stemming from younger sons of Upton Scudamore, Wiltshire, held in the 1086 Domesday Book under William the Conqueror by Ralph (whose 14th-century descendant Peter de Escudemore held lands right in Frampton Cotterell and Westerleigh). Uncle Alex Scudamore even made a pilgrimage to photograph Upton Scudamore Church in August 1935!",
+    "verified": "Eva may have been selling her own branch short! Now traced back to feltmaker William Skidmore [2] (m. 1708, Frampton Cotterell), her South Gloucestershire clan stems from the neighbouring Westerleigh Skidmores (documented from the 1400s) — younger sons out of Upton Scudamore, Wiltshire, held in the 1086 Domesday Book under William the Conqueror by Ralph (whose 14th-century descendant Peter de Escudemore held lands right in Frampton Cotterell and Westerleigh). Uncle Alex even photographed Upton Scudamore Church in August 1935!",
     "people": [
       "eva",
       "godfrey-scudamore",
       "albert-scudamore",
-      "william-scudamore"
+      "william-scudamore",
+      "william-skidmore-2"
     ]
   },
   {
-    "title": "War Horses in Mesopotamia — William Whittern of Tetbury",
-    "quote": "“Squiff was born on 20 November I think 1909. Her father was William Whittern (he was a groom in the First World war in Mesopotamia. War horse stuff) family were from Tetbury.”",
-    "teller": "Eva (née Scudamore)",
-    "verified": "FreeBMD locks Squiff’s birth right on cue: Josephine E. Whittern, Q4 1909, Keynsham (Vol 5c, p. 484) — exact DOB 20 November 1909 (d. 7 Nov 2006, aged 96). Tetbury and nearby Hawkesbury are the historic heartland of the rare Gloucestershire surname Whittern, and FreeBMD shows two prime Chipping Sodbury marriages for William Whittern (Q4 1898 to Ann Sprackman, 6a/393; Q4 1909 to Bertha Annie Newitt, 6a/485). The 1911 Census / 1909 GRO birth PDF will unlock his exact age for his WWI Mesopotamia service record.",
+    "title": "The Yate Haulier & His Three Dressmaker Daughters (1818–1863)",
+    "quote": "Richard Werrett (70, Haulier) & Mary (65) — with daughters Mercy (39), Hannah (20), and Sarah Ann (17), all Dress Makers at Eggshell Common, Yate.",
+    "teller": "1861 Census & St Mary’s Yate Parish Register",
+    "verified": "FreeCEN and FreeREG unlocked Hannah Werrett’s full Yate family: her parents Richard Werrett (b. c. 1791, Yate) and Mary Kent (b. c. 1796, Yate) married at St Mary’s, Yate on 27 January 1818; Hannah was baptised there on 8 August 1841; and in 1861 all three daughters were Dress Makers — explaining why Hannah met and married Frampton Cotterell Tailor William Scudamore in 1863, and why their son Albert William Scudamore was buried back at St Mary’s, Yate in 1928!",
     "people": [
-      "josephine-whittern",
-      "william-whittern",
-      "eva"
+      "hannah-werrett",
+      "richard-werrett",
+      "mary-kent",
+      "albert-scudamore"
     ]
   },
   {
     "title": "The Widow’s Seafaring Sons & the Cooking Brandy in the Wardrobe",
     "quote": "“Her mother was married before, a widow and they met her sons later, cousin David traced one as crew on a boat out of China and I think he worked there. He drank Ann’s bottle of cooking brandy in the wardrobe, much to her disgust!”",
     "teller": "Eva (née Scudamore)",
-    "verified": "A priceless piece of family oral history preserved verbatim! Because pre-1911 GRO birth indexes didn’t print mothers’ maiden names, ordering the £3 GRO PDF of Josephine E. Whittern’s birth (Keynsham Q4 1909, Vol 5c, p. 484) will reveal her mother’s full name, her first married surname (as a widow), and the surname of those seafaring half-brothers.",
+    "verified": "A priceless piece of family oral history preserved verbatim! FreeBMD checks eliminated prior marriages for the 1898/1909 Chipping Sodbury brides, so ordering the £3 GRO PDF of Josephine E. Whittern’s birth (Keynsham Q4 1909, Vol 5c, p. 484) will reveal her mother’s full name, previous married surname (as a widow), and the surname of those seafaring half-brothers.",
     "people": [
       "whittern-mother",
       "josephine-whittern",
@@ -1388,8 +2335,8 @@ function certBadge(cert) {
 // =========================================================================
 // VIEWS 1 & 2: PEOPLE (GENERATION LIST) & NATIVE GENEALOGY TREE WORKSPACE
 // =========================================================================
-const MAX_GEN = 5;
-const FAN_MAX_DEPTH = 5; // Keeps radial fan crisp; click 'Center fan here' on outer wedges to unfold Gen 10–19!
+const MAX_GEN = 9;
+const FAN_MAX_DEPTH = 8; // Keeps radial fan crisp; click 'Center fan here' on outer wedges to unfold Gen 10–19!
 
 const GEN_TITLES = {
   "1": {
@@ -1406,11 +2353,27 @@ const GEN_TITLES = {
   },
   "4": {
     "title": "Great-grandparents",
-    "sub": "Chipping Sodbury & Frampton Cotterell"
+    "sub": "Frampton Cotterell · Yate · Bath & Luckington"
   },
   "5": {
     "title": "2× Great-grandparents",
-    "sub": "Early 19th-Century Gloucestershire"
+    "sub": "Feltmakers, Hauliers & Cotswold Thatchers (1791–1861)"
+  },
+  "6": {
+    "title": "3× Great-grandparents",
+    "sub": "Georgian Frampton Cotterell & Hawkesbury (1773–1849)"
+  },
+  "7": {
+    "title": "4× Great-grandparents",
+    "sub": "Mid-18th-Century Frampton Cotterell & Iron Acton"
+  },
+  "8": {
+    "title": "5× Great-grandparents",
+    "sub": "Early 18th-Century Frampton Cotterell (1712–1784)"
+  },
+  "9": {
+    "title": "6× Great-grandparents",
+    "sub": "William Skidmore [2] & Hester Price (m. 1708)"
   }
 };
 
@@ -1424,7 +2387,23 @@ const SEG_NAMES = {
   "whittern-mother": "Mrs. Whittern",
   "william-scudamore": "Wm. Scudamore",
   "hannah-werrett": "Hannah Werrett",
-  "richard-werrett": "Richard Werrett"
+  "walter-whittern": "Walter Whittern",
+  "josephine-whittern-sr": "Josephine",
+  "luke-skidmore": "Luke Skidmore",
+  "ann-hale": "Ann Hale",
+  "richard-werrett": "Richard Werrett",
+  "mary-kent": "Mary Kent",
+  "william-whittern-1815": "Wm. Whittern",
+  "elizabeth-whittern-1816": "Elizabeth W.",
+  "george-skidmore-20": "George [20]",
+  "ann-skidmore-20": "Ann",
+  "thomas-whittern-1781": "Thos. Whittern",
+  "daniel-skidmore-11": "Daniel [11]",
+  "hannah-wigmore": "Hannah Wigmore",
+  "daniel-skidmore-5": "Daniel [5]",
+  "elizabeth-mursely": "Eliz. Mursely",
+  "william-skidmore-2": "Wm. Skidmore [2]",
+  "hester-price": "Hester Price"
 };
 
 const BIRTH_INFO = {
@@ -1455,14 +2434,82 @@ const BIRTH_INFO = {
     "d": 24,
     "approx": false
   },
-  "william-whittern": null,
-  "whittern-mother": null,
-  "william-scudamore": null,
-  "hannah-werrett": {
-    "y": 1844,
+  "william-whittern": {
+    "y": 1880,
+    "m": 2,
     "approx": true
   },
-  "richard-werrett": null
+  "whittern-mother": null,
+  "william-scudamore": {
+    "y": 1837,
+    "approx": false
+  },
+  "hannah-werrett": {
+    "y": 1841,
+    "m": 8,
+    "d": 8,
+    "approx": false
+  },
+  "walter-whittern": {
+    "y": 1856,
+    "approx": true
+  },
+  "josephine-whittern-sr": {
+    "y": 1859,
+    "approx": true
+  },
+  "luke-skidmore": {
+    "y": 1803,
+    "approx": false
+  },
+  "ann-hale": {
+    "y": 1796,
+    "approx": true
+  },
+  "richard-werrett": {
+    "y": 1791,
+    "approx": true
+  },
+  "mary-kent": {
+    "y": 1796,
+    "approx": true
+  },
+  "william-whittern-1815": {
+    "y": 1815,
+    "approx": true
+  },
+  "elizabeth-whittern-1816": {
+    "y": 1816,
+    "approx": true
+  },
+  "george-skidmore-20": {
+    "y": 1773,
+    "approx": false
+  },
+  "ann-skidmore-20": null,
+  "thomas-whittern-1781": {
+    "y": 1781,
+    "m": 12,
+    "d": 27,
+    "approx": false
+  },
+  "daniel-skidmore-11": {
+    "y": 1746,
+    "approx": true
+  },
+  "hannah-wigmore": null,
+  "daniel-skidmore-5": {
+    "y": 1712,
+    "m": 2,
+    "d": 24,
+    "approx": false
+  },
+  "elizabeth-mursely": null,
+  "william-skidmore-2": {
+    "y": 1680,
+    "approx": true
+  },
+  "hester-price": null
 };
 
 function getDirectChild(parentId) {
@@ -3041,10 +4088,10 @@ function escapeXml(str) {
 function generateKmlString() {
   const folderDefs = [
     { key: 'eva',       name: 'Eva & Parents — Hambrook & Downend (1907–2006)', style: '#style-eva' },
-    { key: 'scudamore', name: 'Scudamore — Downend, Chipping Sodbury & Upton Scudamore', style: '#style-scudamore' },
+    { key: 'scudamore', name: 'Scudamore & Skidmore — Frampton Cotterell, Downend & Upton Scudamore (1680s–1970s)', style: '#style-scudamore' },
     { key: 'haskins',   name: 'Haskins — Highworth & Wiltshire (1871–1974)', style: '#style-haskins' },
-    { key: 'werrett',   name: 'Werrett — Chipping Sodbury (c. 1844)', style: '#style-werrett' },
-    { key: 'whittern',  name: 'Whittern — Tetbury & Gloucestershire', style: '#style-whittern' }
+    { key: 'werrett',   name: 'Werrett & Kent — Yate & Chipping Sodbury (1791–1863)', style: '#style-werrett' },
+    { key: 'whittern',  name: 'Whittern — Hawkesbury, Luckington, Tetbury & Bath (1781–1918)', style: '#style-whittern' }
   ];
 
   const foldersXml = folderDefs.map(f => {
@@ -3073,8 +4120,8 @@ function generateKmlString() {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>The Scudamore &amp; Whittern Family — Ancestral Places</name>
-    <description>${PLACES.length} ancestral locations across Gloucestershire, Bristol, and Wiltshire traced across 5 generations (plus Upton Scudamore, 1086).</description>
+    <name>The Scudamore &amp; Whittern Family — Ancestral Places (1708–2006)</name>
+    <description>${PLACES.length} ancestral locations across Gloucestershire, Bristol, Bath, and Wiltshire traced across 9 generations (plus Upton Scudamore, 1086).</description>
     <Style id="style-eva"><IconStyle><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon></IconStyle><LineStyle><color>ff0074e3</color><width>2.5</width></LineStyle></Style>
     <Style id="style-scudamore"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon></IconStyle><LineStyle><color>ffe8731a</color><width>2.5</width></LineStyle></Style>
     <Style id="style-haskins"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ltblu-circle.png</href></Icon></IconStyle><LineStyle><color>ff6b7900</color><width>2.5</width></LineStyle></Style>

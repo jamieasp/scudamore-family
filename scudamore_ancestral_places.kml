@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>The Scudamore &amp; Whittern Family — Ancestral Places</name>
-    <description>9 ancestral locations across Gloucestershire, Bristol, and Wiltshire traced across 5 generations (plus Upton Scudamore, 1086).</description>
+    <name>The Scudamore &amp; Whittern Family — Ancestral Places (1708–2006)</name>
+    <description>13 ancestral locations across Gloucestershire, Bristol, Bath, and Wiltshire traced across 9 generations (plus Upton Scudamore, 1086).</description>
     <Style id="style-eva"><IconStyle><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon></IconStyle></Style>
     <Style id="style-scudamore"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon></IconStyle></Style>
     <Style id="style-haskins"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ltblu-circle.png</href></Icon></IconStyle></Style>
@@ -18,7 +18,7 @@
       </Placemark>
     </Folder>
     <Folder>
-      <name>Scudamore — Downend, Chipping Sodbury &amp; Upton Scudamore</name>
+      <name>Scudamore &amp; Skidmore — Frampton Cotterell, Downend &amp; Upton Scudamore (1680s–1970s)</name>
       <Placemark>
         <name>The Laurels, Dial Lane, Mangotsfield</name>
         <styleUrl>#style-scudamore</styleUrl>
@@ -32,15 +32,9 @@
         <Point><coordinates>-2.5028,51.5015,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>St Mary’s Church, Yate</name>
+        <name>Frampton Cotterell (St Peter’s, Goose Green &amp; Parsonage)</name>
         <styleUrl>#style-scudamore</styleUrl>
-        <description>1928 — Church Road, Yate, South Gloucestershire. Parish church where Godfrey’s father, tailor Albert William Scudamore (1870–1928), was buried on 13 August 1928.</description>
-        <Point><coordinates>-2.4163,51.5408,0</coordinates></Point>
-      </Placemark>
-      <Placemark>
-        <name>St Peter’s, Frampton Cotterell</name>
-        <styleUrl>#style-scudamore</styleUrl>
-        <description>1680s–1860s — Frampton Cotterell, South Gloucestershire. South Gloucestershire parish where the Scudamore / Skidmore clan of feltmakers, hatters, and tailors is documented from the 1680s–1690s (recorded as Scudamore at St Peter’s until 1841), home of William Scudamore (FCL [91]).</description>
+        <description>1695–1861 — Frampton Cotterell, South Gloucestershire. Six-generation heartland of the Skidmore/Scudamore feltmakers, hatters, and tailors (1695–1861) — from William Skidmore [2] &amp; Hester Price (m. 1708) to feltmaker Luke Skidmore &amp; Ann Hale at Goose Green (1851) and Parsonage (1861), where son William [91] adopted the Scudamore spelling.</description>
         <Point><coordinates>-2.4876,51.5416,0</coordinates></Point>
       </Placemark>
       <Placemark>
@@ -60,20 +54,50 @@
       </Placemark>
     </Folder>
     <Folder>
-      <name>Werrett — Chipping Sodbury (c. 1844)</name>
+      <name>Werrett &amp; Kent — Yate &amp; Chipping Sodbury (1791–1863)</name>
+      <Placemark>
+        <name>St Mary’s Church, Yate</name>
+        <styleUrl>#style-werrett</styleUrl>
+        <description>1818–1928 — Church Road, Yate, South Gloucestershire. Parish church spanning three generations: where Richard Werrett married Mary Kent (27 Jan 1818), where their daughter Hannah Werrett was baptised (8 Aug 1841), and where Hannah’s son tailor Albert William Scudamore was buried (13 Aug 1928)!</description>
+        <Point><coordinates>-2.4163,51.5408,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Eggshell Common, Yate</name>
+        <styleUrl>#style-werrett</styleUrl>
+        <description>1861 — Eggshell Common, Yate, South Gloucestershire. Home of Yate haulier Richard Werrett (70) and Mary Kent (65) in the 1861 Census, together with their three dressmaker daughters Mercy (39), Hannah (20), and Sarah Ann (17).</description>
+        <Point><coordinates>-2.4085,51.5465,0</coordinates></Point>
+      </Placemark>
       <Placemark>
         <name>Chipping Sodbury</name>
         <styleUrl>#style-werrett</styleUrl>
-        <description>1844–1898 — Chipping Sodbury, South Gloucestershire. Historic market town where Hannah Werrett was born (c. 1844, daughter of Richard Werrett), where William Scudamore married Hannah in Q3 1863, and where Albert William Scudamore was born in April 1870.</description>
+        <description>1860–1898 — Chipping Sodbury, South Gloucestershire. Historic Cotswold-edge market town where William Scudamore married Hannah Werrett in Q3 1863 and where tailor Albert William Scudamore was born in April 1870.</description>
         <Point><coordinates>-2.3935,51.5378,0</coordinates></Point>
       </Placemark>
     </Folder>
     <Folder>
-      <name>Whittern — Tetbury &amp; Gloucestershire</name>
+      <name>Whittern — Hawkesbury, Luckington, Tetbury &amp; Bath (1781–1918)</name>
+      <Placemark>
+        <name>Hawkesbury, Gloucestershire</name>
+        <styleUrl>#style-whittern</styleUrl>
+        <description>1781–1891 — Hawkesbury, South Gloucestershire (10 miles west of Tetbury). Ancestral Cotswold-edge parish of the Whittern family — birthplace of Thomas Whittern (1781), thatcher William Whittern (c. 1815), and Walter Whittern (c. 1856), and home to 11-year-old William Henry Whittern with his grandparents in the 1891 Census.</description>
+        <Point><coordinates>-2.327,51.5842,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Luckington, Wiltshire</name>
+        <styleUrl>#style-whittern</styleUrl>
+        <description>1859–1880 — Luckington, Wiltshire (5 miles SW of Tetbury). Wiltshire border village five miles from Tetbury — birthplace of Josephine Whittern (c. 1859) and her son William Henry Whittern (Q1 1880, Malmesbury 5a/56).</description>
+        <Point><coordinates>-2.2389,51.5646,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>4 Albert Terrace, Walcot, Bath</name>
+        <styleUrl>#style-whittern</styleUrl>
+        <description>1881 — 4 Albert Terrace, Walcot, Bath, Somerset. Bath home in the 1881 Census of Walter Whittern (25, Driver in Wine &amp; Spirits Trade), his wife Josephine (22, Dressmaker), and their 1-year-old son William Henry Whittern.</description>
+        <Point><coordinates>-2.3578,51.391,0</coordinates></Point>
+      </Placemark>
       <Placemark>
         <name>Tetbury, Gloucestershire</name>
         <styleUrl>#style-whittern</styleUrl>
-        <description>1800s–1910s — Tetbury, Cotswolds, Gloucestershire. Cotswold market town remembered by Eva as the ancestral home of her maternal grandfather William Whittern’s family — right beside Hawkesbury in the historic heartland of the Whittern surname.</description>
+        <description>1800s–1910s — Tetbury, Cotswolds, Gloucestershire. Cotswold market town remembered by Eva as the home district of her maternal grandfather William Whittern’s family — just five miles north-east of Luckington and ten miles from Hawkesbury.</description>
         <Point><coordinates>-2.1592,51.6366,0</coordinates></Point>
       </Placemark>
     </Folder>
@@ -85,9 +109,14 @@
         <LineString><tessellate>1</tessellate><coordinates>-2.2015,51.2335,0 -2.4876,51.5416,0</coordinates></LineString>
       </Placemark>
       <Placemark>
-        <name>William Scudamore: Frampton Cotterell → Chipping Sodbury (m. Hannah Werrett 1863)</name>
+        <name>William Scudamore [91]: Frampton Cotterell (1837–61) → Chipping Sodbury (m. Hannah Werrett 1863)</name>
         <styleUrl>#style-scudamore</styleUrl>
         <LineString><tessellate>1</tessellate><coordinates>-2.4876,51.5416,0 -2.3935,51.5378,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Hannah Werrett: Eggshell Common, Yate (1841–61) → Chipping Sodbury (1863)</name>
+        <styleUrl>#style-werrett</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-2.4085,51.5465,0 -2.3935,51.5378,0</coordinates></LineString>
       </Placemark>
       <Placemark>
         <name>Albert William Scudamore: Chipping Sodbury (1870) → Mangotsfield &amp; Downend (1907–1928)</name>
@@ -100,7 +129,17 @@
         <LineString><tessellate>1</tessellate><coordinates>-1.7115,51.6305,0 -2.495,51.491,0</coordinates></LineString>
       </Placemark>
       <Placemark>
-        <name>Whittern family: Tetbury → Keynsham (1909) &amp; The Old Mill, Hambrook (1941)</name>
+        <name>Walter Whittern: Hawkesbury (c. 1856) → Luckington, Wilts (son William H. b. 1880)</name>
+        <styleUrl>#style-whittern</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-2.327,51.5842,0 -2.2389,51.5646,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Walter &amp; Josephine Whittern: Luckington (1880) → Walcot, Bath (1881 Census)</name>
+        <styleUrl>#style-whittern</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-2.2389,51.5646,0 -2.3578,51.391,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Whittern family: Tetbury / Hawkesbury → Keynsham (1909) &amp; The Old Mill, Hambrook (1941)</name>
         <styleUrl>#style-whittern</styleUrl>
         <LineString><tessellate>1</tessellate><coordinates>-2.1592,51.6366,0 -2.5178,51.5096,0</coordinates></LineString>
       </Placemark>
